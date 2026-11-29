@@ -25,7 +25,7 @@ posted. Check the official page before applying because deadlines and funding ca
 
 **Jump to a city in 2e / 按城市跳转：** [Beijing 北京](#beijing-北京) · [Shanghai 上海](#shanghai-上海) · [Guangzhou 广州](#guangzhou-广州) · [Shenzhen 深圳](#shenzhen-深圳) · [Hangzhou 杭州](#hangzhou-杭州) · [Hong Kong 香港](#hong-kong-香港)
 
-**Industry roles / 企业机会：** see [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md).
+**Industry roles / 企业机会：** see [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md); full-time roles by city / 五城全职岗位: [section 4b](INDUSTRY_OPPORTUNITIES.md#4b-china-full-time-ai-roles-in-five-cities-fall-2027-start).
 
 *Last updated 26 November 2026.*
 

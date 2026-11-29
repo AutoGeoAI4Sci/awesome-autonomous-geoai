@@ -731,6 +731,7 @@ Company and industry opportunities now live in their own file: **[INDUSTRY_OPPOR
 - [Big Tech AI/ML Research Internships](INDUSTRY_OPPORTUNITIES.md#1-big-tech-aiml-research-internships)
 - [Companies in the United States](INDUSTRY_OPPORTUNITIES.md#2-companies-in-the-united-states)
 - [Companies in China](INDUSTRY_OPPORTUNITIES.md#3-companies-in-china) and [China: Top-PhD Hiring Programs and Industry Labs](INDUSTRY_OPPORTUNITIES.md#4-china-top-phd-hiring-programs-and-industry-labs)
+- [China: Full-Time AI Roles in Five Cities (Fall 2027 Start)](INDUSTRY_OPPORTUNITIES.md#4b-china-full-time-ai-roles-in-five-cities-fall-2027-start)
 - [Companies in Europe, Canada, Japan, and Remote](INDUSTRY_OPPORTUNITIES.md#5-companies-in-europe-canada-japan-and-remote)
 - [Research Institutes and Fellowship Programs](INDUSTRY_OPPORTUNITIES.md#6-research-institutes-and-fellowship-programs)
 - [Reality Capture and Spatial Computing Company Map](INDUSTRY_OPPORTUNITIES.md#7-reality-capture-and-spatial-computing-company-map)
