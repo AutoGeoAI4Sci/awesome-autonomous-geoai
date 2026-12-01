@@ -22,6 +22,7 @@ covering theory, models, datasets, software, and applications in geospatial inte
 | **[Research Positioning](RESEARCH_POSITIONING_ZH.md)** | Chinese working notes on the dissertation and research entry points | 中文推演稿：博士代表作与研究入口 |
 | **[Postdoc Opportunities](POSTDOC_OPPORTUNITIES.md)** | Postdoc shortlists: geo-focused, AI-focused, Mainland China and Hong Kong, and fellowship schemes | 博士后机会清单：Geo 线、AI 线、中国大陆与香港、资助计划 |
 | **[Industry and Company Opportunities](INDUSTRY_OPPORTUNITIES.md)** | Internships, hiring programs, and company profiles in the United States, China, and elsewhere, with a company index | 企业与产业机会：中美及其他地区的实习、校招计划和公司介绍，附公司索引 |
+| **[Paper Library](https://github.com/rayford295/papers-rayford-selected)** | Papers I collect and read closely, grouped into AI foundations, spatial intelligence, and disaster intelligence | 论文库：我收集和精读的论文，按 AI 基础、空间智能、灾害智能分类整理 |
 
 ## Contents
 
@@ -530,6 +531,8 @@ This list is **not exhaustive**, and **community contributions and suggestions a
 
 A curated list of representative papers related to computer vision, GeoAI, and remote sensing,
 with an emphasis on **CVPR and top-tier computer vision workshops**.
+
+> 📚 For the full set of papers I collect and read closely, with notes on why each one matters, see the **[Paper Library](https://github.com/rayford295/papers-rayford-selected)**.
 
 ---
 
