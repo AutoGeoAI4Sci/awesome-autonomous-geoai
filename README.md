@@ -22,6 +22,7 @@ covering theory, models, datasets, software, and applications in geospatial inte
 | **[Research Positioning](RESEARCH_POSITIONING_ZH.md)** | Chinese working notes on the dissertation and research entry points | 中文推演稿：博士代表作与研究入口 |
 | **[Postdoc Opportunities](POSTDOC_OPPORTUNITIES.md)** | Postdoc shortlists: geo-focused, AI-focused, Mainland China and Hong Kong, and fellowship schemes | 博士后机会清单：Geo 线、AI 线、中国大陆与香港、资助计划 |
 | **[Industry and Company Opportunities](INDUSTRY_OPPORTUNITIES.md)** | Internships, hiring programs, and company profiles in the United States, China, and elsewhere, with a company index | 企业与产业机会：中美及其他地区的实习、校招计划和公司介绍，附公司索引 |
+| **[Startup Opportunities](STARTUP_OPPORTUNITIES_ZH.md)** | Chinese survey of US and China startup paths: YC, MiraclePlus, NSF I-Corps and SBIR, Hong Kong, and visa notes | 中美初创机会调研：YC、奇绩创坛、NSF 资助、香港计划与身份合规 |
 | **[Paper Library](https://github.com/rayford295/papers-rayford-selected)** | Papers I collect and read closely, grouped into AI foundations, spatial intelligence, and disaster intelligence | 论文库：我收集和精读的论文，按 AI 基础、空间智能、灾害智能分类整理 |
 
 ## Contents
@@ -50,6 +51,7 @@ covering theory, models, datasets, software, and applications in geospatial inte
   - [Post-Disaster Imagery: Where to Look First](#post-disaster-imagery-where-to-look-first)
 - [Internships & Companies](INDUSTRY_OPPORTUNITIES.md) (separate file)
 - [Postdoc Opportunities](POSTDOC_OPPORTUNITIES.md) (separate file)
+- [Startup Opportunities](STARTUP_OPPORTUNITIES_ZH.md) (separate file, Chinese)
 - [Miscellaneous](#miscellaneous)
 - [Relevant Awesome Lists](#relevant-awesome-lists)
 - [Funding and Grants](#funding-and-grants)
