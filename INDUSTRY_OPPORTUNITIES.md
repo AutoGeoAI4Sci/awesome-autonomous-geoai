@@ -11,6 +11,7 @@
 | # | Section | 内容 | Entries |
 |---|---|---|---|
 | 1 | [Big Tech AI/ML Research Internships](#1-big-tech-aiml-research-internships) | 大厂 AI 研究实习入口（Google DeepMind、Microsoft、NVIDIA 等） | 10 |
+| 1b | [United States: Current AI Research Openings for a 2027 PhD](#1b-united-states-current-ai-research-openings-for-a-2027-phd) | 美国 AI 研究岗当前机会（Google Earth AI、Amazon 博后等），附 STEM OPT 提醒 | 6 |
 | 2 | [Companies in the United States](#2-companies-in-the-united-states) | 美国的 GeoAI、空间智能和气候风险公司 | 13 |
 | 3 | [Companies in China](#3-companies-in-china) | 中国的空间智能、遥感和基础模型公司 | 5 |
 | 4 | [China: Top-PhD Hiring Programs and Industry Labs](#4-china-top-phd-hiring-programs-and-industry-labs) | 中国头部企业顶尖博士校招计划和产业研究院 | 14 |
@@ -97,6 +98,21 @@ Entry points for research internships and student-researcher roles at large AI l
 | Adobe Research | ML, computer vision, generative AI, HCI | https://research.adobe.com/ |
 
 How to apply as a student: reproduce a published method, build one project that answers a specific research question, and keep your CV, GitHub, and project documentation ready before contacting labs.
+
+## 1b. United States: Current AI Research Openings for a 2027 PhD
+
+*美国 AI 研究岗的当前机会，面向 2027 年毕业的博士（2026 年 12 月 8 日核查；多为第三方转载，投之前去官网确认）。*
+
+Openings found on 8 December 2026. Most were read on job aggregators, so confirm each on the employer's own site. For an F-1 graduate, check whether the degree's CIP code on the I-20 is STEM-designated before relying on the 24-month STEM OPT extension; Geographic Information Science and Cartography (45.0702) is on the STEM list, while plain Geography (45.0701) is not.
+
+| Employer and Role / 公司与岗位 | Direction / 方向 | Status / 状态 |
+| --- | --- | --- |
+| Google, Research Scientist, Earth AI (Mountain View) | Geospatial foundation models and agents; training and tuning Gemini models for geospatial reasoning. Asks for a quantitative PhD, publications, and about two years leading a research agenda; geospatial data experience preferred | Posted September to October 2026 on aggregators; reported pay $141k–$252k. [Google Careers](https://www.google.com/about/careers/applications/jobs/results/?q=Earth%20AI) |
+| Amazon Postdoctoral Science Program | One-year industry postdocs, PhD within two years of the start; areas include computer vision, machine learning, and agentic AI (an "Agentic AI" postdoc was listed in 2026) | Rolling; contact postdoc-interest@amazon.com. [Program](https://www.amazon.science/postdoctoral-science-program) |
+| Niantic Spatial, Research Scientist (Embodied AI; 3D Reconstruction) | Spatial representations for embodied AI and the Large Geospatial Model; geospatial visual localization | London roles posted September to October 2026 with visa sponsorship; the embodied-AI role closed 11 November. Watch for US roles. [Careers](https://jobs.ashbyhq.com/niantic-spatial) |
+| Microsoft AI for Good Lab, Senior Research Scientist (ML, Geospatial AI) | Geospatial ML for disaster early warning, food and water security, conservation | A Nairobi post was listed through 22 December 2026; the Redmond and Strasbourg post may be from 2025. [Microsoft Careers](https://jobs.careers.microsoft.com/global/en/search?q=AI%20for%20Good) |
+| NVIDIA, Earth-2 | Scientific ML for weather and climate digital twins (engineering track) | Listed in February 2026; check current requisitions. [NVIDIA Jobs](https://jobs.nvidia.com/) |
+| 2027 AI new-grad list (speedyapply) | Daily-updated list of 2027 AI/ML new-grad and internship postings | [GitHub](https://github.com/speedyapply/2027-AI-College-Jobs) |
 
 ---
 
@@ -726,7 +742,7 @@ Recheck in spring: Horizon Robotics (closed 30 October), DiDi 未来精英 (clos
 
 | Employer and Team / 公司与团队 | Roles and Direction / 岗位与方向 | Recruitment / 招聘信息 |
 | --- | --- | --- |
-| Shanghai AI Laboratory / 上海人工智能实验室 | Channels: 北极星计划, 校招 and 星启计划, 社会招聘. Direction tags include 安全可信AI, 评测专项, AI for Science, 大模型, 物理智能 | [O] The campus FAQ states one graduation window, January 2026 to September 2028, for domestic and overseas graduates. No deadline shown. [Join](https://www.shlab.org.cn/joinus) · [Campus](https://www.shlab.org.cn/joinus/campus) |
+| Shanghai AI Laboratory / 上海人工智能实验室 | Channels: 北极星计划, 校招 and 星启计划, 社会招聘. Direction tags include 安全可信AI, 评测专项, AI for Science, 大模型, 物理智能 ; the Agent Systems Center lists PhD algorithm roles that ask for model or agent evaluation experience (posted 23 September 2026) | [O] The campus FAQ states one graduation window, January 2026 to September 2028, for domestic and overseas graduates. No deadline shown. [Join](https://www.shlab.org.cn/joinus) · [Campus](https://www.shlab.org.cn/joinus/campus) |
 | StepFun / 阶跃星辰 | StepStar 顶尖人才计划 (large models, multimodal, agents) and the 2027 campus drive. Beijing and Shanghai | [R] Listed deadline 1 July 2027. [Repost](https://campus.niuqizp.com/job-vYU5nzt5L.html) |
 | MiniMax / 稀宇科技 | Top Talent Program and 2027 Campus Recruitment. Multimodal foundation models for text, speech, and video | [O] Top Talent is open all year "regardless of graduation date or degree". City not stated on the page. [Careers](https://www.minimax.io/careers) |
 | Pinduoduo / 拼多多 | 云弧计划: 大模型算法工程师, AI Infra研发工程师 | [O] for the 2027 campus program; [R] for the 云弧 roles and the listed window of 8 May 2026 to 30 April 2027. [Campus](https://careers.pddglobalhr.com/campus) |
@@ -737,6 +753,8 @@ Recheck in spring: Horizon Robotics (closed 30 October), DiDi 未来精英 (clos
 | Bilibili / 哔哩哔哩 | 算法工程师（多模态理解方向）【2027届】. The duties center on evaluation benchmarks for video-generation models | [R] Listed window 3 August to 31 December 2026. [Posting](https://jobs.bilibili.com/campus/resume?position=29906) |
 | Hesai / 禾赛科技 | 数据算法工程师 (spatial intelligence, 3D reconstruction, 4D generation), 计算机视觉算法工程师（三维重建方向）. Shanghai and Hangzhou | [R] Early batch closed 31 August 2026. Recheck in spring. [Portal](https://kwh0jtf778.jobs.feishu.cn/229043/) |
 | SenseTime / 商汤科技 | 无限原力 early batch: 模型研究, AI Infra, 模型应用开发. No SenseEarth or remote-sensing posting was found | [R] Closed 13 September 2026. Recheck in spring. [Careers](https://hr.sensetime.com/) |
+| AgiBot / 智元机器人 | 2027 优才计划 (top-talent track): embodied and physical intelligence, for PhDs graduating September 2026 to December 2027. Shanghai, Beijing, Shenzhen | [R] No deadline published; apply early. [Repost](https://www.wondercv.com/xiaozhao/agibot-elite-plan-2027-shanghai-beijing-shenzhen-ph-11529-df2566/) |
+| Geosophon / 时空智子大数据 | 2027 autumn drive: 高级算法工程师, 智能体工程师. Spatiotemporal big data; offices in Beijing, Shanghai, Guangzhou, Ningbo, Wuhan | [R] Reposted autumn 2026. [Repost](https://hicv.cn/xiaozhao/geosophon-2025-campus-recruitment-17210-b24adb) |
 | Momenta | Mstar 顶尖人才计划: 世界模型算法工程师, 端到端大模型算法工程师. Shanghai among five cities | [R] Autumn window reported as 25 July to 25 September 2026. [Repost](https://campus.niuqizp.com/job-vs85znNMz.html) |
 | Shanghai Qi Zhi Institute / 上海期智研究院 | Categories: 高级研究员, 研究员, 工程师 | [O] Category list only, undated. [Join](https://sqz.ac.cn/joinus) |
 
