@@ -20,6 +20,7 @@ covering theory, models, datasets, software, and applications in geospatial inte
 | **[Research Philosophy](RESEARCH_PHILOSOPHY.md)** | Vision, ambition, and guiding research principles | 研究愿景与原则 |
 | **[Research Philosophy Summary](RESEARCH_PHILOSOPHY_SUMMARY_ZH.md)** | Chinese summary of the core research view, the GeoAI framework, and paper positioning | 中文提炼版：核心科研观、GeoAI 框架与论文定位 |
 | **[Research Positioning](RESEARCH_POSITIONING_ZH.md)** | Chinese working notes on the dissertation and research entry points | 中文推演稿：博士代表作与研究入口 |
+| **[Career Overview](CAREER_OVERVIEW_ZH.md)** | One-page Chinese overview: AI postdocs, Geo postdocs, AI jobs, Geo jobs, each split US and China, plus a deadline timeline | 出路总览：AI 博后、Geo 博后、AI 岗位、Geo 岗位，分中美，附时间表 |
 | **[Postdoc Opportunities](POSTDOC_OPPORTUNITIES.md)** | Postdoc shortlists: geo-focused, AI-focused, Mainland China and Hong Kong, and fellowship schemes | 博士后机会清单：Geo 线、AI 线、中国大陆与香港、资助计划 |
 | **[Industry and Company Opportunities](INDUSTRY_OPPORTUNITIES.md)** | Internships, hiring programs, and company profiles in the United States, China, and elsewhere, with a company index | 企业与产业机会：中美及其他地区的实习、校招计划和公司介绍，附公司索引 |
 | **[Startup Opportunities](STARTUP_OPPORTUNITIES_ZH.md)** | Chinese survey of US and China startup paths: YC, MiraclePlus, NSF I-Corps and SBIR, Hong Kong, and visa notes | 中美初创机会调研：YC、奇绩创坛、NSF 资助、香港计划与身份合规 |
@@ -50,6 +51,7 @@ covering theory, models, datasets, software, and applications in geospatial inte
 - [Datasets and Data Sources](#datasets-and-data-sources)
   - [Post-Disaster Imagery: Where to Look First](#post-disaster-imagery-where-to-look-first)
 - [Internships & Companies](INDUSTRY_OPPORTUNITIES.md) (separate file)
+- [Career Overview](CAREER_OVERVIEW_ZH.md) (one-page overview, Chinese)
 - [Postdoc Opportunities](POSTDOC_OPPORTUNITIES.md) (separate file)
 - [Startup Opportunities](STARTUP_OPPORTUNITIES_ZH.md) (separate file, Chinese)
 - [Miscellaneous](#miscellaneous)
