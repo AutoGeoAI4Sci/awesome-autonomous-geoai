@@ -17,7 +17,7 @@ posted. Check the official page before applying because deadlines and funding ca
 | 2 | [Mainland China & Hong Kong](#mainland-china--hong-kong-top-tier-postdoctoral-opportunities-in-ai-geoai-and-spatial-intelligence) | 中国大陆与香港的 AI、GeoAI 与空间智能博士后 | see 2a–2e |
 | 2a | [Elite Postdoctoral Fellowship Schemes](#elite-postdoctoral-fellowship-schemes--顶尖博士后资助计划) | 资助计划：JRFS、水木学者、博雅、博新、上海纽约等 | 7 |
 | 2b | [AI Platforms, Vision, and Spatial Intelligence](#entrepreneurial-priority-ai-platforms-vision-and-spatial-intelligence--第一优先级创业潜力ai-平台视觉与空间智能) | 第一优先级：AI 平台、视觉与空间智能 | 15 |
-| 2c | [Applied AI and AI for Science](#applied-ai-and-ai-for-science--第二优先级应用-ai-与科学智能) | 第二优先级：应用 AI 与科学智能 | 11 |
+| 2c | [Applied AI and AI for Science](#applied-ai-and-ai-for-science--第二优先级应用-ai-与科学智能) | 第二优先级：应用 AI 与科学智能 | 12 |
 | 2d | [GeoAI, Remote Sensing, and Disaster Intelligence](#geoai-remote-sensing-and-disaster-intelligence--第三优先级geoai遥感与地理灾害) | 第三优先级：GeoAI、遥感与地理灾害 | 20 |
 | 2e | [CS, AI, and Computer Vision Postdocs in Six Cities](#cs-ai-and-computer-vision-postdocs-in-six-cities) | 六城 CS、AI 与计算机视觉博士后 | 27 |
 | 3 | [AI-Focused](#ai-focused-computer-science--machine-learning) | 计算机与机器学习方向的博士后项目（以欧美为主） | 25 |
@@ -27,7 +27,7 @@ posted. Check the official page before applying because deadlines and funding ca
 
 **Industry roles / 企业机会：** see [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md); full-time roles by city / 五城全职岗位: [section 4b](INDUSTRY_OPPORTUNITIES.md#4b-china-full-time-ai-roles-in-five-cities-fall-2027-start).
 
-*Last updated 26 November 2026.*
+*Last updated 8 December 2026.*
 
 ---
 
@@ -144,6 +144,8 @@ potential.*
   https://imccms.tongji.edu.cn/info/1073/1217.htm · https://imccms.tongji.edu.cn/info/1117/1215.htm
 - **HKUST(GZ) AI Thrust — Hao Liu Group** *(1–2 postdoc openings for Spring/Fall 2027; checked 26 November 2026)* — Agentic data science, LLMs as urban agents, urban foundation models, and extreme-weather and flood forecasting (EvoDS, ClimAgent, USTBench, UniExtreme); a close match for agentic GeoAI with a climate or disaster application. Applicants send a CV, research statement, representative work, and preferred start date<br>中文：香港科技大学（广州）人工智能学域刘浩课题组：数据科学智能体、城市智能体、城市基础模型，以及极端天气和洪水预测；与"智能体 + 气候或灾害应用"的 GeoAI 方向高度契合。2027 年春/秋季招 1–2 名博士后，需提交简历、研究陈述、代表作和期望入职日期<br>
   https://raymondhliu.github.io/
+- **HKUST(GZ) AI Thrust — Other Faculty Matching GeoAI and Agents** *(the thrust's December 2026 call is for PhD students; ask each PI about a postdoc by email; only Menglin Yang states that the group also welcomes postdocs; checked 8 December 2026)* — Hao Wang (spatial intelligence, multimodal agents, 3D reconstruction); Menglin Yang (personalized agents with retrieval, memory, and skills; agentic world models); Zhidan Liu (mobile agents, urban computing, intelligent transportation); Shuxin Zhong (spatiotemporal data mining, radar nowcasting in operational use; joins early 2027); Xiaowen Chu (machine-learning weather forecasting, causal inference); Ziteng Cui (robust perception in disaster-rescue and adverse-weather scenes, 3D vision; joins early 2027); Yixin Wu (security of multimodal models and agents); Sihong Xie (reliable agent systems)<br>中文：香港科技大学（广州）人工智能学域其他对口导师：2026 年 12 月的招生启事招的是博士生，博后需逐一发邮件询问，只有杨萌林写明欢迎博士后。王浩（空间智能、多模态智能体、三维重建）、杨萌林（个性化智能体的检索、记忆与技能，Agentic World Model）、刘志丹（移动智能体、城市计算与智能交通）、钟舒馨（时空数据挖掘、雷达短临降水，2027 年初入职）、褚晓文（AI 天气预报、因果推断）、崔子藤（灾害救援与恶劣天气下的鲁棒感知、三维视觉，2027 年初入职）、吴怡欣（多模态大模型与智能体安全）、谢思泓（可靠智能体系统）<br>
+  https://facultyprofiles.hkust-gz.edu.cn/
 - **Tsinghua University Electronic Engineering — FIB Lab (Yong Li)** *(standing postdoc call; page undated, checked 26 November 2026)* — Urban science and computing: urban LLM agents, cross-view urban multimodal models (UrbanMLLM, UrbanLLaVA), and human mobility under extreme events. The call states a minimum of ¥500k per year for qualified candidates and recommends applying for the Shuimu and national innovative-talent schemes<br>中文：清华大学电子工程系城市科学与计算研究中心（李勇）：城市 LLM 智能体、跨视角城市多模态模型，以及极端事件下的人群移动。招聘页写明长期有效，符合要求者最低年薪 50 万元，并推荐申请水木学者和博新计划<br>
   https://fi.ee.tsinghua.edu.cn/joinus
 - **The Chinese University of Hong Kong — Xiangyu Yue (IE / MMLab)** *(postdoc opportunities stated on homepage; undated, checked 26 November 2026)* — Multimodal AI, agentic AI, embodied AI, and "AI + X"; a route into agent methods for applicants bringing a geospatial application<br>中文：香港中文大学岳翔宇（信息工程系 / MMLab）：多模态 AI、智能体 AI、具身智能和 "AI + X"；主页写明有博士后机会，适合带着地理空间应用去做智能体方法的申请人<br>
