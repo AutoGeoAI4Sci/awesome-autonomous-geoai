@@ -20,7 +20,8 @@ covering theory, models, datasets, software, and applications in geospatial inte
 | **[Research Philosophy](RESEARCH_PHILOSOPHY.md)** | Vision, ambition, and guiding research principles | 研究愿景与原则 |
 | **[Research Philosophy Summary](RESEARCH_PHILOSOPHY_SUMMARY_ZH.md)** | Chinese summary of the core research view, the GeoAI framework, and paper positioning | 中文提炼版：核心科研观、GeoAI 框架与论文定位 |
 | **[Research Positioning](RESEARCH_POSITIONING_ZH.md)** | Chinese working notes on the dissertation and research entry points | 中文推演稿：博士代表作与研究入口 |
-| **[Postdoc Opportunities](POSTDOC_OPPORTUNITIES.md)** | Postdoc shortlists: geo-focused, AI-focused, Mainland China and Hong Kong, and fellowship schemes | 博士后机会清单：Geo 线、AI 线、中国大陆与香港、资助计划 |
+| **[Career Overview](CAREER_OVERVIEW_ZH.md)** | One-page Chinese overview: AI postdocs, Geo postdocs, AI jobs, Geo jobs, each split US and China, plus a deadline timeline | 出路总览：AI 博后、Geo 博后、AI 岗位、Geo 岗位，分中美，附时间表 |
+| **[Postdoc Opportunities](POSTDOC_OPPORTUNITIES.md)** | Postdoc shortlists in two lines, AI and Geo, each split US and China, plus fellowship schemes and a deadline table | 博士后机会清单：AI 博后、Geo 博后，各分中美，附资助计划和截止表 |
 | **[Industry and Company Opportunities](INDUSTRY_OPPORTUNITIES.md)** | Internships, hiring programs, and company profiles in the United States, China, and elsewhere, with a company index | 企业与产业机会：中美及其他地区的实习、校招计划和公司介绍，附公司索引 |
 | **[Startup Opportunities](STARTUP_OPPORTUNITIES_ZH.md)** | Chinese survey of US and China startup paths: YC, MiraclePlus, NSF I-Corps and SBIR, Hong Kong, and visa notes | 中美初创机会调研：YC、奇绩创坛、NSF 资助、香港计划与身份合规 |
 | **[Paper Library](https://github.com/rayford295/papers-rayford-selected)** | Papers I collect and read closely, grouped into AI foundations, spatial intelligence, and disaster intelligence | 论文库：我收集和精读的论文，按 AI 基础、空间智能、灾害智能分类整理 |
@@ -50,6 +51,7 @@ covering theory, models, datasets, software, and applications in geospatial inte
 - [Datasets and Data Sources](#datasets-and-data-sources)
   - [Post-Disaster Imagery: Where to Look First](#post-disaster-imagery-where-to-look-first)
 - [Internships & Companies](INDUSTRY_OPPORTUNITIES.md) (separate file)
+- [Career Overview](CAREER_OVERVIEW_ZH.md) (one-page overview, Chinese)
 - [Postdoc Opportunities](POSTDOC_OPPORTUNITIES.md) (separate file)
 - [Startup Opportunities](STARTUP_OPPORTUNITIES_ZH.md) (separate file, Chinese)
 - [Miscellaneous](#miscellaneous)
@@ -749,10 +751,11 @@ The postdoc list now lives in its own file: **[POSTDOC_OPPORTUNITIES.md](POSTDOC
 
 博士后机会清单已单独放在 **[POSTDOC_OPPORTUNITIES.md](POSTDOC_OPPORTUNITIES.md)**。
 
-- [Geo-Focused (GIScience · Remote Sensing · Earth Systems)](POSTDOC_OPPORTUNITIES.md#geo-focused-giscience--remote-sensing--earth-systems)
-- [Mainland China & Hong Kong: AI, GeoAI, and Spatial Intelligence](POSTDOC_OPPORTUNITIES.md#mainland-china--hong-kong-top-tier-postdoctoral-opportunities-in-ai-geoai-and-spatial-intelligence), including [CS, AI, and Computer Vision Postdocs in Six Cities](POSTDOC_OPPORTUNITIES.md#cs-ai-and-computer-vision-postdocs-in-six-cities)
-- [AI-Focused (Computer Science · Machine Learning)](POSTDOC_OPPORTUNITIES.md#ai-focused-computer-science--machine-learning)
-- [Open-Discipline Fellowships (Fit Either Track)](POSTDOC_OPPORTUNITIES.md#open-discipline-fellowships-fit-either-track)
+- [1A. AI Postdocs · US and International](POSTDOC_OPPORTUNITIES.md#1a-ai--united-states-and-international--美国及海外)
+- [1B. AI Postdocs · Mainland China and Hong Kong](POSTDOC_OPPORTUNITIES.md#1b-ai--mainland-china-and-hong-kong--中国大陆与香港), including [CS, AI, and Computer Vision Postdocs in Six Cities](POSTDOC_OPPORTUNITIES.md#cs-ai-and-computer-vision-postdocs-in-six-cities)
+- [2A. Geo Postdocs · US and International](POSTDOC_OPPORTUNITIES.md#2a-geo--united-states-and-international--美国及海外)
+- [2B. Geo Postdocs · Mainland China and Hong Kong](POSTDOC_OPPORTUNITIES.md#2b-geo--mainland-china-and-hong-kong--中国大陆与香港)
+- [3. Fellowship Schemes for Either Line](POSTDOC_OPPORTUNITIES.md#3-fellowship-schemes-for-either-line--博后资助计划两条线通用)
 
 ---
 
