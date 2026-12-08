@@ -2,28 +2,32 @@
 
 *Part of [Awesome Autonomous GeoAI](README.md). 博士后机会清单，从主 README 中单独拆出。*
 
-*Curated top-tier postdoctoral opportunities for GeoAI researchers, organized into two
-tracks — **geo-focused** (GIScience, remote sensing, Earth systems) and **AI-focused**
-(computer science, machine learning) — plus a focused **China** shortlist of top
-universities, national research institutes, and major AI laboratories. Each track lists
-institutions and programs first, then the job boards or lab pages where new openings are
-posted. Check the official page before applying because deadlines and funding can change.*
+*Curated postdoctoral opportunities for GeoAI researchers, organized into two lines,
+**AI postdocs** (computer science, machine learning, agents) and **Geo postdocs**
+(GIScience, remote sensing, Earth systems, urban and disaster AI), each split into the
+United States and international, and Mainland China and Hong Kong. Fellowship schemes that
+fund either line come last. Check the official page before applying because deadlines and
+funding can change.*
+
+*按两条线整理：**AI 博后**和 **Geo 博后**，每条线分美国及海外、中国大陆与香港；两条线都能用的资助计划放在最后。*
 
 ## Contents
 
 | # | Section | 内容 | Entries |
 |---|---|---|---|
-| 1 | [Geo-Focused](#geo-focused-giscience--remote-sensing--earth-systems) | GIScience、遥感、地球系统方向的博士后项目和招聘渠道（以欧美为主） | 14 |
-| 2 | [Mainland China & Hong Kong](#mainland-china--hong-kong-top-tier-postdoctoral-opportunities-in-ai-geoai-and-spatial-intelligence) | 中国大陆与香港的 AI、GeoAI 与空间智能博士后 | see 2a–2e |
-| 2a | [Elite Postdoctoral Fellowship Schemes](#elite-postdoctoral-fellowship-schemes--顶尖博士后资助计划) | 资助计划：JRFS、水木学者、博雅、博新、上海纽约等 | 7 |
-| 2b | [AI Platforms, Vision, and Spatial Intelligence](#entrepreneurial-priority-ai-platforms-vision-and-spatial-intelligence--第一优先级创业潜力ai-平台视觉与空间智能) | 第一优先级：AI 平台、视觉与空间智能 | 15 |
-| 2c | [Applied AI and AI for Science](#applied-ai-and-ai-for-science--第二优先级应用-ai-与科学智能) | 第二优先级：应用 AI 与科学智能 | 12 |
-| 2d | [GeoAI, Remote Sensing, and Disaster Intelligence](#geoai-remote-sensing-and-disaster-intelligence--第三优先级geoai遥感与地理灾害) | 第三优先级：GeoAI、遥感与地理灾害 | 20 |
-| 2e | [CS, AI, and Computer Vision Postdocs in Six Cities](#cs-ai-and-computer-vision-postdocs-in-six-cities) | 六城 CS、AI 与计算机视觉博士后 | 27 |
-| 3 | [AI-Focused](#ai-focused-computer-science--machine-learning) | 计算机与机器学习方向的博士后项目（以欧美为主） | 25 |
-| 4 | [Open-Discipline Fellowships](#open-discipline-fellowships-fit-either-track) | 不限学科的博士后奖学金 | 7 |
+| 1A | [AI · US and International](#1a-ai--united-states-and-international--美国及海外) | AI 博后：美国及海外的计算机、机器学习、数据科学项目 | 25 |
+| 1B | [AI · China and Hong Kong](#1b-ai--mainland-china-and-hong-kong--中国大陆与香港) | AI 博后：中国大陆与香港 | 45 |
+| | ↳ [AI Platforms, Vision, and Foundation Models](#ai-platforms-vision-and-foundation-models--ai-平台视觉与基础模型) | AI 平台、视觉与基础模型 | 10 |
+| | ↳ [Agents, Trustworthy AI, and AI + X](#agents-trustworthy-ai-and-ai--x--智能体可信-ai-与-ai--x) | 智能体、可信 AI 与 AI + X | 8 |
+| | ↳ [CS, AI, and Computer Vision Postdocs in Six Cities](#cs-ai-and-computer-vision-postdocs-in-six-cities) | 六城 CS、AI 与计算机视觉博士后 | 27 |
+| 2A | [Geo · US and International](#2a-geo--united-states-and-international--美国及海外) | Geo 博后：美国及海外的 GIScience、遥感、地球系统 | 14 |
+| 2B | [Geo · China and Hong Kong](#2b-geo--mainland-china-and-hong-kong--中国大陆与香港) | Geo 博后：中国大陆与香港 | 30 |
+| | ↳ [Spatial Intelligence, Urban AI, and Climate Agents](#spatial-intelligence-urban-ai-and-climate-agents--空间智能城市-ai-与气候智能体) | 空间智能、城市 AI 与气候智能体 | 10 |
+| | ↳ [GeoAI, Remote Sensing, and Disaster Intelligence](#geoai-remote-sensing-and-disaster-intelligence--geoai遥感与地理灾害) | GeoAI、遥感与地理灾害 | 20 |
+| 3A | [China and Hong Kong Schemes](#3a-china-and-hong-kong-schemes--中国与香港资助计划) | 资助计划：JRFS、水木、博雅、博新、上海纽约等 | 7 |
+| 3B | [Open-Discipline Fellowships](#3b-open-discipline-fellowships--不限学科的海外奖学金) | 不限学科的海外博后奖学金 | 7 |
 
-**Jump to a city in 2e / 按城市跳转：** [Beijing 北京](#beijing-北京) · [Shanghai 上海](#shanghai-上海) · [Guangzhou 广州](#guangzhou-广州) · [Shenzhen 深圳](#shenzhen-深圳) · [Hangzhou 杭州](#hangzhou-杭州) · [Hong Kong 香港](#hong-kong-香港)
+**Jump to a city in 1B / 按城市跳转：** [Beijing 北京](#beijing-北京) · [Shanghai 上海](#shanghai-上海) · [Guangzhou 广州](#guangzhou-广州) · [Shenzhen 深圳](#shenzhen-深圳) · [Hangzhou 杭州](#hangzhou-杭州) · [Hong Kong 香港](#hong-kong-香港)
 
 **Industry roles / 企业机会：** see [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md); full-time roles by city / 五城全职岗位: [section 4b](INDUSTRY_OPPORTUNITIES.md#4b-china-full-time-ai-roles-in-five-cities-fall-2027-start).
 
@@ -34,6 +38,7 @@ posted. Check the official page before applying because deadlines and funding ca
 | Date / 日期 | Opening / 机会 | Track / 线 |
 | --- | --- | --- |
 | Now, rolling / 现在，随到随审 | Cornell CEE hurricane-risk postdoc; HKUST(GZ) Hao Liu group (spring or fall 2027) | Geo |
+| Now, by email / 现在，发邮件 | HKUST(GZ) AI Thrust, eight faculty: Hao Wang, Menglin Yang, Yixin Wu, Sihong Xie (AI, 1B); Zhidan Liu, Shuxin Zhong, Xiaowen Chu, Ziteng Cui (Geo, 2B) | AI / Geo |
 | Early December 2026 / 12 月初 | NUS internal deadline for the Schmidt AI in Science Fellowship (Biljecki lab) | Geo / AI |
 | 30 December 2026 | HKU iEarth / AI-enabled Earth Observation | Geo |
 | 31 December 2026 | CUHK-Shenzhen GeoAI and urban posts; PKU "AI+X" (Tengjiao Wang); HKU Junshi Xu (listing date); CUHK-Shenzhen Tin Lun Lam | Geo / AI |
@@ -48,38 +53,63 @@ Closed this cycle / 本轮已截止: Columbia DSI (1 December 2026), Singapore N
 
 ---
 
-### Geo-Focused (GIScience · Remote Sensing · Earth Systems)
 
-- **Columbia University, Data Science Institute — Postdoctoral Fellows Program (2027–2029)** *(closed 1 December 2026; watch for the 2028 cohort call next autumn)* — Two-year, in-person fellowship for researchers advancing data science and AI across disciplines; strong GeoAI alignment through the **Smart Cities** and **AI for Science and Engineering** centers. Applicants should select two participating centers and may identify 2–5 potential faculty mentors. Eligibility: PhD awarded, with degree conferral within three years; annual salary is **$90,000**, with research and IT allowances and housing support (subject to availability). Fellows start 1 September 2027
-  https://datascience.columbia.edu/postdoctoral-fellows-program
-- **Cornell University, School of Civil & Environmental Engineering — Postdoctoral Associate** *(current opening)* — One-year postdoctoral position, with possible renewal for a total of two years, developing computational models of escalating regional hurricane disaster risk, multi-stakeholder interactions, insurance markets, and public-policy interventions; applications are reviewed immediately until the position is filled
-  https://academicjobsonline.org/ajo/jobs/32321
-- **National University of Singapore — Urban Analytics Lab (Filip Biljecki), Department of Architecture** *(current call: two external fellowship schemes)* — The lab will host and support applications that fit its urban informatics and GeoAI agenda through (1) the **Singapore NRF Postdoctoral Award**: up to four years with a personal research grant, for STEM PhDs, open to all nationalities, **deadline 30 October 2026, now closed**; and (2) the **Eric & Wendy Schmidt AI in Science Postdoctoral Fellowship**: up to two years, for researchers with a non-computer-science PhD who want to bring AI into their field (NUS is one of nine host universities), **internal NUS deadline early December 2026**. Both are for researchers within three years of their PhD, full-time and based in Singapore; the lab asks candidates to get in touch early
-  https://ual.sg/opportunities/ads/2026-postdoc-fellowships/
-- **Yale Center for Geospatial Solutions** — Yale's hub for geospatial data, technology, and policy; hires postdoctoral associates applying geospatial analytics and AI to land, water, climate, and biodiversity challenges  
-  https://geospatial.yale.edu/
-- **USGS Mendenhall Research Fellowship Program** — The flagship U.S. Geological Survey postdoc; research opportunities regularly include geospatial science, remote sensing, natural hazards, and machine learning  
-  https://www.usgs.gov/centers/mendenhall-research-fellowship-program
-- **NASA Postdoctoral Program (NPP)** — Research fellowships across NASA centers (including JPL and Goddard) in Earth science, remote sensing, and data science  
-  https://npp.orau.org/
-- **NSF SBE Postdoctoral Research Fellowships (SPRF)** — NSF-funded postdoc for the social, behavioral, and economic sciences; geography and spatial sciences are eligible disciplines  
-  https://www.nsf.gov/funding/opportunities
-- **NCAR Advanced Study Program (ASP) Postdoctoral Fellowship** — Independent research fellowship at the National Center for Atmospheric Research; strong fit for AI-for-Earth-systems work  
-  https://asp.ucar.edu/
-- **NOAA Climate & Global Change Postdoctoral Fellowship** — UCAR-administered fellowship pairing fellows with host scientists across U.S. climate research institutions  
-  https://cpaess.ucar.edu/cgc
-- **Columbia Climate School Postdoctoral Research Program** — Earth Institute–lineage postdoc for climate, sustainability, and Earth-systems research; welcomes computational and data-driven approaches  
-  https://www.climate.columbia.edu/
-- **DOE National Laboratory Named Fellowships** — Prestigious lab-specific postdocs such as ORNL's Wigner Fellowship and PNNL's Linus Pauling Distinguished Postdoctoral Fellowship; ORNL in particular hosts a dedicated GeoAI research group, and the national labs increasingly hire in AI/ML for Earth, climate, and geospatial applications  
-  https://www.ornl.gov/careers · https://www.pnnl.gov/careers
-- **I-GUIDE (NSF Institute for Geospatial Understanding through an Integrative Discovery Environment)** — NSF institute whose partner universities regularly post geospatial data science postdoc openings  
-  https://iguide.illinois.edu/
-- **AAG Jobs & Careers** *(job board)* — The American Association of Geographers job board; the main venue for geography and GIScience postdoc and faculty listings  
-  https://www.aag.org/jobs-careers/
-- **Earthworks** *(job board)* — Long-running international job board for geoscience, remote sensing, and GIS positions  
-  https://www.earthworks-jobs.com/
+## 1. AI Postdocs / AI 博后
 
-### Mainland China & Hong Kong: Top-Tier Postdoctoral Opportunities in AI, GeoAI, and Spatial Intelligence
+### 1A. AI · United States and International / 美国及海外
+
+- **CSPhD.org PhD / RA / Postdoc Board (博士栈机会看板)** — Live, filterable board of PhD, RA, and postdoc openings across CS and AI groups worldwide (hundreds of listings from 200+ schools, continuously updated); filter by the **Postdoc** type to surface AI/ML postdoc openings  
+  https://csphd.org/board.html
+- **CRA/NSF Computing Innovation Fellows (CIFellows)** — Computing-community postdoc program run by the Computing Research Association with NSF support  
+  https://cra.org/cifellows/
+- **Microsoft Research Postdoctoral Researcher Program** — One-to-two-year research positions across MSR labs; sustainability and AI-for-good teams work directly on geospatial and Earth data  
+  https://www.microsoft.com/en-us/research/careers/
+- **Allen Institute for AI (Ai2)** — Young Investigator (postdoc-equivalent) and research scientist roles; Ai2's climate modeling and open-model teams intersect with geospatial AI  
+  https://allenai.org/careers
+- **ExxonMobil — Postdoctoral Researcher, Explainable AI for 3D Data (Spring, TX)** — One-to-three-year industry postdoc (renewed annually) at ExxonMobil's Spring, Texas campus, developing interpretable ML for segmentation, classification, and anomaly detection in large 3D volumetric datasets, with uncertainty-aware prediction and decision-support tools for energy and engineering applications. Requires a Ph.D. in CS, AI/ML, computational science, or a related field with an explainable-ML focus; experience with 3D data (volumetric imaging, point clouds, spatiotemporal data) using CNNs, transformers, or GNNs; and Python with PyTorch or TensorFlow. Preferred: uncertainty quantification or Bayesian deep learning, GPU-scale training, explainability metrics, and AI for geospatial, industrial, or scientific data  
+  https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Postdoctoral-Researcher-Explainable-AI-for-3D-Data-TX-77389/1409576100/
+- **Harvard Data Science Initiative Postdoctoral Fellows** — Independent data-science research fellowship with freedom to collaborate across Harvard schools; spatial data science and urban analytics are represented themes  
+  https://datascience.harvard.edu/
+- **Eric & Wendy Schmidt AI in Science Postdoctoral Fellowship (Schmidt Sciences)** — Large multi-site program supporting roughly 160 postdoctoral fellows a year across nine partner universities; U.S. hosts include the University of Chicago, University of Michigan, UC San Diego, and Cornell. Designed for researchers bringing AI into a scientific domain, so Earth-observation, climate, and geospatial topics are squarely in scope. Each host runs its own annual cycle, typically opening in late summer and closing in the autumn, and most require a faculty mentor to sponsor the application. Distinct from the Schmidt Science Fellows program listed under Open-Discipline Fellowships below  
+  https://www.schmidtsciences.org/schmidt-ai-in-science-postdocs/
+- **Kempner Institute Research Fellowship (Harvard University)** — Independent fellowship of up to three years with salary, research funds, and compute, for postdocs working on the foundations of intelligence or applications of AI — LLMs, generative AI, deep-learning theory, and AI applied to high-dimensional scientific data; annual cycle closing around October 1  
+  https://kempnerinstitute.harvard.edu/
+- **Princeton Language and Intelligence (PLI) — AI Postdoctoral Research Fellows** — Fellows join Princeton's core PLI team with access to the AI Lab GPU cluster; projects span language, vision, multimodal data, code, and scientific data, plus AI safety and alignment. One-year appointments renewable subject to performance and funding  
+  https://pli.princeton.edu/
+- **Stanford HAI & Stanford Data Science Postdoctoral Fellowships** — Two complementary Stanford routes: HAI funds human-centered AI postdocs at intersections that traditional departments overlook, while Stanford Data Science runs its own annual postdoctoral fellows cohort spanning causal inference, statistics, and machine learning  
+  https://hai.stanford.edu/ · https://datascience.stanford.edu/
+- **Johns Hopkins Data Science and AI Institute (DSAI) Postdoctoral Fellowship** — Two-year fellowship (one-year initial appointment, renewable on performance and funding) for disciplinarily diverse scholars advancing the foundations of data science and AI, applying them across science, health, engineering, the humanities, policy, and governance, or evaluating their implications. Fellows form an interdisciplinary cohort mentored by DSAI faculty, with a travel stipend, compute access, and collaboration across Homewood, the East Baltimore medical campus, the Applied Physics Laboratory, and the Washington, D.C. campus. The program builds on JHU's AI expansion of 80 new AI faculty, 30 Bloomberg Distinguished Professorships, and 30 research engineers. **2027 cohort:** starts Fall 2027; salary $63,480–$100,000; apply via Interfolio with a cover letter, CV, research statement (1–2 pages preferred), and two reference letters; deadline **December 11, 2026, 11:59 PM ET**; questions to ai@jhu.edu  
+  https://ai.jhu.edu/ · https://apply.interfolio.com/196237
+- **NYU Center for Data Science — Faculty Fellows** — Two-year independent research position (postdoc-equivalent with faculty title) carrying research funding and a light one-course-per-year teaching load; areas include machine learning, NLP, deep-learning theory, applications to the natural and social sciences, and responsible AI  
+  https://cds.nyu.edu/faculty-fellows/
+- **University of Chicago Data Science Institute — Postdoctoral Scholars** — Research-only appointments with no teaching obligation, competitive salary, and research allowances, for scholars advancing data science and AI methods or their application to real-world problems; a faculty letter of collaboration is optional but helps  
+  https://datascience.uchicago.edu/about/jobs/postdoc/
+- **Simons Institute for the Theory of Computing (UC Berkeley) — Research Fellowships** — Fellowships for early-career researchers in three tracks: semester-long programmatic fellowships tied to the Institute's thematic programs, quantum research fellowships, and machine learning research fellowships  
+  https://simons.berkeley.edu/participate/postdoctoral-research-fellowships
+- **Flatiron Institute Research Fellowships (Simons Foundation, New York)** — Three-year fellowships across the Institute's centers; the Center for Computational Mathematics covers optimization, learning theory, probabilistic modeling, deep learning, and high-dimensional data analysis, with substantial in-house scientific computing and freedom to pursue an independent program  
+  https://www.simonsfoundation.org/flatiron/
+- **NSF National AI Research Institutes** — A network of NSF-funded AI institutes whose partner universities post postdoc openings year-round. AI2ES (Trustworthy AI in Weather, Climate, and Coastal Oceanography) is the most directly GeoAI-relevant, hiring at the intersection of AI/ML, Earth science, and responsible-AI practice  
+  https://www.nsf.gov/focus-areas/artificial-intelligence
+- **Argonne National Laboratory — Maria Goeppert Mayer Fellowship** — Argonne's flagship named postdoctoral fellowship, awarded to outstanding early-career scientists across the laboratory's mission areas, including AI/ML and the exascale computing work at the Argonne Leadership Computing Facility; applications close around October 1 each year  
+  https://www.anl.gov/hr/maria-goeppert-mayer-fellowship
+- **Lawrence Livermore National Laboratory — Lawrence Fellowship** — Three-year fellowship open to all technical disciplines, with only two to four awarded annually, giving fellows freedom to define their own research; LLNL also runs a large regular postdoc program with standing openings in scientific machine learning. Applications close around October 1  
+  https://st.llnl.gov/opportunities/postdocs/postdoc-program/lawrence-fellowship
+- **Los Alamos National Laboratory — Postdoc Program and Distinguished Fellowships** — LANL runs one of the largest national-lab postdoc programs, with standing openings in agentic AI, generative models, computer vision, and AI for materials and simulation; exceptional candidates may be considered for the Director's Postdoc Fellowship or the named Oppenheimer, Feynman, Reines, and Hoffman Distinguished Fellowships. Application windows recur through the year  
+  https://www.lanl.gov/careers · https://lanl.jobs/
+- **NRC Research Associateship Programs (National Academies)** — Competitive two-year federal postdoctoral awards placing associates in U.S. government laboratories including NIST, NASA, NOAA, and the service research labs; the NIST Information Technology Laboratory hosts AI, machine learning, and trustworthy-AI opportunities. Two application deadlines a year, February 1 and August 1  
+  https://sites.nationalacademies.org/pga/rap/
+- **Amazon Postdoctoral Science Program** — One-year industry research appointments, typically extendable to a second year, for PhDs within about two years of graduation; open roles span machine learning, computer vision, robotics, optimization, and operations research  
+  https://www.amazon.science/postdoctoral-science-program
+- **IBM Research — Herman Goldstine Memorial Postdoctoral Fellowship** — Long-running one-year fellowship in the mathematical sciences at IBM Research, centered on the theory of algorithms and algorithm design, with resident access to IBM's research laboratories  
+  https://research.ibm.com/goldstine
+- **AcademicJobsOnline** *(postdoc and academic job board)* — Application portal serving academic institutions worldwide, with postdoctoral openings across computer science, data science, Earth sciences, and related fields<br>
+  https://academicjobsonline.org/ajo
+- **AAAI Career Center** *(job board)* — Job board of the Association for the Advancement of Artificial Intelligence; the most AI-specific venue for postdoc, research scientist, and faculty listings, updated daily  
+  https://careers.aaai.org/
+- **CRA Career Center** *(job board)* — Computing Research Association board covering computing research positions across academia, national laboratories, and industry  
+  https://careercenter.cra.org/
+
+### 1B. AI · Mainland China and Hong Kong / 中国大陆与香港
 
 *中国大陆与香港：顶尖 AI、GeoAI 与空间智能博士后机会*
 
@@ -95,28 +125,7 @@ potential.*
 和企业博士后工作站，以及国家级与高校顶尖博后资助计划和头部科技公司的顶尖博士校招计划。以下排序不是单纯的学校排名，而是优先考虑前沿 AI 能力、
 多模态视觉、空间智能、可部署系统、真实产业数据、产业合作和创业孵化潜力。*
 
-#### Elite Postdoctoral Fellowship Schemes / 顶尖博士后资助计划
-
-*These schemes are labels and funding packages rather than labs: secure a host group first (from the lists below), then apply through the scheme. All 2026 rounds have closed; the 2027 rounds open around January to March 2027 (Hong Kong JRFS: nominations around October), which fits a 2027 PhD completion.*
-
-*这些计划本身不是课题组，而是"头衔 + 经费"：先确定下面清单中的合作导师，再通过计划申请。2026 年各轮次均已截止，2027 年轮次约在 2027 年 1–3 月开放（香港 JRFS 约在 10 月提名），与 2027 年博士毕业时间吻合。*
-
-- **RGC Junior Research Fellow Scheme (JRFS, formerly the RGC Postdoctoral Fellowship Scheme)** *(Hong Kong government flagship; university nomination only)* — About 60 awards a year at roughly HK$430k per year for 24 months plus an optional 12, with a path to an Assistant Professor or Research Assistant Professor post and HK$140k per year of research funding; eligible if the PhD is conferred on or after 1 January 2023 or expected by 31 August 2027. Each UGC-funded university nominates up to 15 candidates (2027/28 nominations due to the UGC 30 October 2026), so line up a Hong Kong host well before the following October<br>中文：研资局初级研究员计划（原"研资局博士后奖学金计划"），香港政府旗舰博后项目，仅限大学提名：每年约 60 个名额，年薪约 43 万港币，为期 24 个月，可再续 12 个月，并有机会转为助理教授或研究助理教授，另有每年 14 万港币科研经费；2023 年 1 月 1 日后获得或预计 2027 年 8 月 31 日前获得博士学位即可申请。每所资助大学最多提名 15 人（2027/28 年度提名须于 2026 年 10 月 30 日前提交研资局），应提前一年联系香港合作导师<br>
-  https://www.ugc.edu.hk/eng/rgc/funding_opport/jrfs/
-- **Tsinghua University Shuimu Scholar Program** *(two rounds a year, around March and September)* — Tsinghua's flagship postdoc brand: ¥300k per year before tax for two to three years plus campus housing or a ¥42k annual housing allowance; can be paired with any Tsinghua host, including the Shenzhen International Graduate School (SIGS)<br>中文：清华大学"水木学者"计划，清华最高层次博后项目：税前年薪 30 万元，为期 2–3 年，另提供校内住房或每年 4.2 万元住房补贴；可与任一清华合作导师（含深圳国际研究生院）搭配申请<br>
-  https://postdoctor.tsinghua.edu.cn/info/zxtz/2174 · https://postdoctor.tsinghua.edu.cn/info/zxtz/2097
-- **Peking University Boya Postdoctoral Fellowship** *(next call expected around January 2027)* — Up to about 380 awards a year: ¥200k per year before tax plus a ¥60k housing allowance and a ¥30k–90k supervisor top-up, for 24 months; age 35 or under, PhD within three years, and in-progress PhDs may apply<br>中文：北京大学博雅博士后：每年最多约 380 个名额，税前年薪 20 万元，另有 6 万元住房补贴及合作导师 3–9 万元配套，为期 24 个月；35 岁以下、博士毕业 3 年内，在读博士亦可申请<br>
-  https://postdocs.pku.edu.cn/tzgg/f6f8ed4941c94e92ae8528edb7facc66.htm
-- **China Postdoctoral Science Foundation — Postdoctoral Innovative Talent Support Program (A tier of the National Funded Postdoctoral Researcher Program)** *(national; next call expected around February 2027)* — The most prestigious national postdoc label and it stacks on top of a host-group offer: Tier A ¥280k per year plus a one-off ¥80k research grant for two years (about 500 awards); Tier B ¥180k per year (about 1,000 awards); Tier C ¥120k per year; for candidates entering a postdoctoral station that year. The former international-exchange "introduction" track no longer appears in the 2026 notices, so overseas PhDs should apply through this program<br>中文：中国博士后科学基金会"博士后创新人才支持计划"（博新计划，即国家资助博士后研究人员计划 A 档）：国家级最高层次博后头衔，可与合作导师岗位叠加；A 档每年 28 万元，另有一次性 8 万元科研经费，为期 2 年（约 500 人）；B 档每年 18 万元（约 1000 人）；C 档每年 12 万元；须当年进站。2026 年通知中已不见原"国际交流计划引进项目"，海外博士宜通过本计划申请<br>
-  https://www.chinapostdoctor.org.cn/
-- **Westlake Fellows Program, Westlake University (Hangzhou)** *(spring call; next expected early 2027)* — Independent-PI fellowship for researchers within two years of the PhD, including those about to graduate: run your own small lab for three years (renewable for three more) without teaching duties, with AI an eligible area; Hangzhou adds postdoc and retention subsidies<br>中文：西湖大学 Westlake Fellows（西湖学者）计划：面向博士毕业 2 年内（含应届）的独立 PI 型项目，可独立组建小型实验室，为期 3 年，可续 3 年，无教学任务，AI 方向可申请；杭州另有博后生活补贴与留杭奖励<br>
-  https://westlakefellows.westlake.edu.cn/
-- **Zhejiang University Postdoctoral Program (including the Qiushi postdoc track)** *(Hangzhou; rolling, group-based)* — Group advertisements report ¥260k–450k per year for regular postdocs and higher packages for the Qiushi track, plus Hangzhou's retention award; confirm current figures with the host group<br>中文：浙江大学博士后（含"求是博士后"）：课题组招聘广告显示普通博后年薪约 26–45 万元，求是博后更高，另有杭州留杭奖励；具体待遇以课题组当期公告为准<br>
-  https://hr.zju.edu.cn/postdoctor/
-- **NYU Shanghai Postdoctoral Fellowship Program** *(deadline 12 February 2027; earliest start 1 September 2027; checked 26 November 2026)* — Up to twelve fellowships a year, open to all areas, for one- or two-year terms; PhD within three years and conferred by the start date. The application needs an endorsement letter from a full-time NYU Shanghai faculty mentor, so contact a host first<br>中文：上海纽约大学校级博士后项目：每年最多 12 个名额，不限学科，聘期 1–2 年；要求博士毕业 3 年内且入职前取得学位。申请材料须包含上纽全职教师的导师背书信，应先联系合作导师；2027 年 2 月 12 日截止，最早 2027 年 9 月 1 日入职<br>
-  https://apply.interfolio.com/198080
-
-#### Entrepreneurial Priority: AI Platforms, Vision, and Spatial Intelligence / 第一优先级：创业潜力、AI 平台、视觉与空间智能
+#### AI Platforms, Vision, and Foundation Models / AI 平台、视觉与基础模型
 
 *For a future startup, the strongest combination is usually foundational AI plus a defensible vertical problem, proprietary data, and a path to deployment. The groups below offer the best balance of those ingredients.*
 
@@ -126,18 +135,8 @@ potential.*
   https://www.shlab.org.cn/joinus
 - **Huawei Postdoctoral Research Workstation** *(enterprise postdoctoral station)* — AI image compression, explainable AI, machine learning, dynamic high-definition maps, reconstruction and simulation, joint university–industry supervision, and access to large-scale product and engineering scenarios; the strongest direct industry route for learning commercialization<br>中文：AI 图像压缩、可解释 AI、机器学习、动态高精地图、重建与仿真，采用高校与企业双导师制，并能接触大规模产品和工程场景；是学习产业化和创业落地最直接的企业博士后路径<br>
   https://career.huawei.com/reccampportal/portal5/postdoc.html
-- **Beijing Academy of Artificial Intelligence (BAAI / 智源研究院) — Graph Science Lab** *(periodic postdoc recruitment; verify intake)* — AI spatiotemporal foundation models, multimodal remote sensing, and agents; a rare combination of foundation-model research and a potentially defensible spatial-intelligence vertical<br>中文：AI 时空大模型、多模态遥感和智能体；兼具基础模型研究和可形成数据与场景壁垒的空间智能垂直方向，创业潜力很强<br>
-  https://hub.baai.ac.cn/view/57824
-- **Tsinghua University SIGS — Weijia Li Research Group** *(ongoing postdoc recruitment)* — Computer vision, deep learning, urban remote sensing, multimodal foundation models, generative models, and AI agents; the best direct match for developing a vision-first spatial-intelligence product or startup<br>中文：计算机视觉、深度学习、城市遥感、多模态基础模型、生成式模型和 AI 智能体；最适合发展视觉优先、面向空间智能的产品或创业方向<br>
-  https://www.sigs.tsinghua.edu.cn/lwj/list.htm · https://liweijia.github.io/
-- **Peking University College of Urban and Environmental Sciences — Zhecheng Wang Group** *(postdoc call posted January 2026, open until filled; confirm by email)* — Multimodal foundation models for geospatial big data (remote sensing and street view), geospatial reasoning, and trustworthy data spaces, an almost exact match for street-view plus remote-sensing GeoAI; from ¥120k per year, with strong candidates encouraged to apply for the Boya fellowship<br>中文：北京大学城市与环境学院汪哲成课题组：面向地理空间大数据（遥感与街景）的多模态基础模型、地理空间推理和可信数据空间，与街景 + 遥感 GeoAI 方向几乎完全吻合；年薪 12 万元起，优秀者推荐申请博雅博士后<br>
-  https://ues.pku.edu.cn/jszy/wzc/wzcgrjl/4dfe7d9067274cd0b69560e7fe145900.htm
 - **The Chinese University of Hong Kong — Multimedia Laboratory (MMLab)** *(postdoctoral openings advertised; verify current intake)* — One of the leading computer-vision and deep-learning labs in Hong Kong, with postdoctoral openings and research spanning computer vision, machine learning, multimodal perception, and medical imaging; a strong route for building core vision capability before moving into spatial or physical-world AI products<br>中文：香港中文大学多媒体实验室，长期深耕计算机视觉和深度学习，页面明确提到博士后招收，并覆盖计算机视觉、机器学习、多模态感知和医学影像；适合先强化核心视觉能力，再向空间智能或物理世界 AI 产品拓展<br>
   https://mmlab.ie.cuhk.edu.hk/join_us.html
-- **HKUST(GZ) — Rui Cao / Responsible Urban Intelligence Lab** *(postdoc positions advertised)* — GeoAI, spatial intelligence, urban informatics, multimodal models, urban digital twins, disaster evacuation, and resilient cities; a strong base for urban-tech, digital-twin, and spatial-decision products<br>中文：GeoAI、空间智能、城市信息学、多模态模型、城市数字孪生、灾害疏散和韧性城市；适合发展城市科技、数字孪生和空间决策产品<br>
-  https://caorui.space/
-- **East China Normal University — Spatial AI Academy** *(postdoc recruitment by research groups)* — Embodied AI for autonomous mapping, multimodal remote sensing, spatiotemporal AI for emergency management, and 3D vision; strong potential for mapping, robotics, 3D perception, and spatial-computing products<br>中文：面向自主测图的具身智能、多模态遥感、面向应急管理的时空人工智能和三维视觉；适合测图、机器人、三维感知和空间计算产品化<br>
-  https://faculty.ecnu.edu.cn/_s52/lj2_27907/main.psp
 - **HKUST — Hong Kong Generative AI Research and Development Center** *(current Post-doctoral Fellow opening)* — LLMs, visual foundation models, generative AI, multimodal models, and intelligent agents; useful for building general-purpose AI and generative-visual capabilities before choosing a vertical market<br>中文：大语言模型、视觉基础模型、生成式 AI、多模态模型和智能体；适合先积累通用 AI 与生成视觉能力，再选择垂直创业场景<br>
   https://hkustcareers.hkust.edu.hk/hong-kong-generative-ai-research-and-development-center-limited/hkgai0003
 - **HKUST — Hong Kong Center for Construction Robotics** *(current Post-doctoral Fellow opening)* — Robotics SLAM, decision planning, computer vision, machine learning, and visual–LiDAR–IMU sensor fusion for physical-world systems; strong product potential in robotics, construction, inspection, and autonomous operations<br>中文：机器人 SLAM、决策规划、计算机视觉、机器学习和视觉–LiDAR–IMU 多传感器融合；在机器人、建筑、巡检和自主作业方向具有较强产品化潜力<br>
@@ -153,18 +152,8 @@ potential.*
 - **Tsinghua University Institute for AI Industry Research (AIR)** *(postdoc advertisements by research direction)* — Led by Ya-Qin Zhang with an explicit industry-transfer mission; postdoc openings span robotics, smart transportation, IoT, and healthcare AI, a good base for learning how AI research becomes companies<br>中文：清华大学智能产业研究院（AIR），由张亚勤院长领衔，以产业转化为核心使命；博后方向覆盖机器人、智慧交通、物联网和医疗 AI，适合学习 AI 研究如何转化为企业<br>
   https://air.tsinghua.edu.cn/lby-wtw.jsp?urltype=tree.TreeTempUrl&wbtreeid=1028&order=1
 
-#### Applied AI and AI for Science / 第二优先级：应用 AI 与科学智能
+#### Agents, Trustworthy AI, and AI + X / 智能体、可信 AI 与 AI + X
 
-- **Shanghai Institute for AI Science (SAIS), Fudan-affiliated** *(2026 postdoc recruitment)* — Earth-science foundation models, scientific agents, multimodal models, unified understanding-and-generation, and 3D/4D vision; promising for AI4Science platforms and scientific software, with a longer commercialization cycle<br>中文：地球科学基础模型、科学智能体、多模态模型、统一理解与生成，以及 3D/4D 视觉；适合 AI4Science 平台和科学软件创业，但商业化周期相对更长<br>
-  https://hr.fudan.edu.cn/_t261/fa/a3/c4845a785059/page.htm
-- **Tongji University — Urban Public Safety Intelligent Perception Lab** *(postdoc recruitment)* — Vision-language and multimodal large models, urban public safety, anomaly perception, digital twins, and LLM-driven decision-making agents; promising for public-safety and urban-management products, but procurement cycles can be long<br>中文：视觉语言模型、多模态大模型、城市公共安全、异常感知、数字孪生和 LLM 驱动的决策智能体；适合公共安全和城市管理产品，但政企采购周期可能较长<br>
-  https://imccms.tongji.edu.cn/info/1073/1217.htm · https://imccms.tongji.edu.cn/info/1117/1215.htm
-- **HKUST(GZ) AI Thrust — Hao Liu Group** *(1–2 postdoc openings for Spring/Fall 2027; checked 26 November 2026)* — Agentic data science, LLMs as urban agents, urban foundation models, and extreme-weather and flood forecasting (EvoDS, ClimAgent, USTBench, UniExtreme); a close match for agentic GeoAI with a climate or disaster application. Applicants send a CV, research statement, representative work, and preferred start date<br>中文：香港科技大学（广州）人工智能学域刘浩课题组：数据科学智能体、城市智能体、城市基础模型，以及极端天气和洪水预测；与"智能体 + 气候或灾害应用"的 GeoAI 方向高度契合。2027 年春/秋季招 1–2 名博士后，需提交简历、研究陈述、代表作和期望入职日期<br>
-  https://raymondhliu.github.io/
-- **HKUST(GZ) AI Thrust — Other Faculty Matching GeoAI and Agents** *(the thrust's December 2026 call is for PhD students; ask each PI about a postdoc by email; only Menglin Yang states that the group also welcomes postdocs; checked 8 December 2026)* — Hao Wang (spatial intelligence, multimodal agents, 3D reconstruction); Menglin Yang (personalized agents with retrieval, memory, and skills; agentic world models); Zhidan Liu (mobile agents, urban computing, intelligent transportation); Shuxin Zhong (spatiotemporal data mining, radar nowcasting in operational use; joins early 2027); Xiaowen Chu (machine-learning weather forecasting, causal inference); Ziteng Cui (robust perception in disaster-rescue and adverse-weather scenes, 3D vision; joins early 2027); Yixin Wu (security of multimodal models and agents); Sihong Xie (reliable agent systems)<br>中文：香港科技大学（广州）人工智能学域其他对口导师：2026 年 12 月的招生启事招的是博士生，博后需逐一发邮件询问，只有杨萌林写明欢迎博士后。王浩（空间智能、多模态智能体、三维重建）、杨萌林（个性化智能体的检索、记忆与技能，Agentic World Model）、刘志丹（移动智能体、城市计算与智能交通）、钟舒馨（时空数据挖掘、雷达短临降水，2027 年初入职）、褚晓文（AI 天气预报、因果推断）、崔子藤（灾害救援与恶劣天气下的鲁棒感知、三维视觉，2027 年初入职）、吴怡欣（多模态大模型与智能体安全）、谢思泓（可靠智能体系统）<br>
-  https://facultyprofiles.hkust-gz.edu.cn/
-- **Tsinghua University Electronic Engineering — FIB Lab (Yong Li)** *(standing postdoc call; page undated, checked 26 November 2026)* — Urban science and computing: urban LLM agents, cross-view urban multimodal models (UrbanMLLM, UrbanLLaVA), and human mobility under extreme events. The call states a minimum of ¥500k per year for qualified candidates and recommends applying for the Shuimu and national innovative-talent schemes<br>中文：清华大学电子工程系城市科学与计算研究中心（李勇）：城市 LLM 智能体、跨视角城市多模态模型，以及极端事件下的人群移动。招聘页写明长期有效，符合要求者最低年薪 50 万元，并推荐申请水木学者和博新计划<br>
-  https://fi.ee.tsinghua.edu.cn/joinus
 - **The Chinese University of Hong Kong — Xiangyu Yue (IE / MMLab)** *(postdoc opportunities stated on homepage; undated, checked 26 November 2026)* — Multimodal AI, agentic AI, embodied AI, and "AI + X"; a route into agent methods for applicants bringing a geospatial application<br>中文：香港中文大学岳翔宇（信息工程系 / MMLab）：多模态 AI、智能体 AI、具身智能和 "AI + X"；主页写明有博士后机会，适合带着地理空间应用去做智能体方法的申请人<br>
   https://xyue.io
 - **Tsinghua University College of AI — Jia Li Group** *(recruiting postdoctoral researchers per homepage; page updated 11 November 2026)* — Trustworthy and safe AI agents and domain agents for scientific research; a new group, and a close match for work on agent accountability, evaluation, and harnesses<br>中文：清华大学人工智能学院李佳课题组：可信与安全的智能体，以及面向科研的领域智能体；新建课题组，主页写明招收博士后，与智能体问责、评测和 harness 方向契合<br>
@@ -179,51 +168,8 @@ potential.*
   https://khchow.com
 - **The Chinese University of Hong Kong IE — Zhenyu Yan / AIoT Lab** *(postdoc positions "immediately available" per openings page; undated)* — AIoT and LLM-driven tasking of sensing systems; only shortlisted candidates receive a reply<br>中文：香港中文大学信息工程系鄢振宇 AIoT 实验室：智能物联网，以及用 LLM 给传感系统下任务；招聘页写博士后岗位可立即入职，只回复入围者<br>
   https://www.yanzhenyu.com/openings
-
-#### GeoAI, Remote Sensing, and Disaster Intelligence / 第三优先级：GeoAI、遥感与地理灾害
-
-- **The University of Hong Kong — iEarth / AI-enabled Earth Observation** *(current Post-doctoral Fellow opening; review until 30 December 2026)* — Remote sensing, geospatial AI, spatiotemporal data analytics, climate and sustainability, and the iEarth Earth-intelligence platform; scientifically strong, but more dependent on institutional and public-sector customers for commercialization<br>中文：遥感、地理空间 AI、时空数据分析、气候与可持续发展，以及 iEarth 地球智能平台；科研匹配度高，但商业化更依赖机构和公共部门客户<br>
-  https://jobs.hku.hk/en/job/537278/
-- **The Chinese University of Hong Kong — Zherong Wu and Peifeng Ma Groups** *(postdoctoral recruitment advertised)* — AI–satellite integration, urban resilience, land-subsidence and landslide monitoring, SAR/InSAR, multi-source remote sensing, and AI for Science; strong technical niche but a narrower market than general AI or spatial-computing products<br>中文：AI–卫星融合、城市韧性、地面沉降与滑坡监测、SAR/InSAR、多源遥感和 AI for Science；技术壁垒较强，但市场比通用 AI 或空间计算产品更窄<br>
-  https://www.grm.cuhk.edu.hk/en/profile/prof-wu-zherong/ · https://www.grm.cuhk.edu.hk/en/profile/prof-ma-peifeng/
-- **Tsinghua University Earth System Science — High Performance Geo-Computing Group** *(2–3 postdocs; long-term recruitment)* — Multi-source remote-sensing fusion, point clouds, SAR, self-/weakly supervised scene understanding, geospatial big data, and machine-learning models coupled with Earth-system simulations; excellent academic and technical training, but the most specialized entrepreneurial route in this shortlist<br>中文：多源遥感融合、点云、SAR、自监督/弱监督场景理解、地理空间大数据，以及机器学习模型与地球系统模拟耦合；学术和技术训练很强，但在本清单中创业方向最为专业化<br>
-  https://www.dess.tsinghua.edu.cn/info/1124/5553.htm
-- **Tsinghua SIGS — Lizhe Wang Group (Shenzhen)** *(postdoc call posted August 2026; confirm by email)* — Satellite remote sensing, low-altitude engineering, and spatial AI under a leading remote-sensing big-data and high-performance-computing scholar; Shenzhen adds substantial postdoc subsidies<br>中文：清华大学深圳国际研究生院王力哲课题组：卫星遥感、低空工程与空间人工智能，导师为遥感大数据与高性能计算领域权威；深圳另有可观的博后补贴<br>
-  https://www.sigs.tsinghua.edu.cn/wlz_en/list.htm
-- **Shenzhen University — Geospatial Informatics Research Team (Qingquan Li and Renzhong Guo)** *(long-running open call; confirm it is live)* — Urban spatial information, smart cities, remote sensing, and urban big data under two CAS/CAE academicians; from ¥340k per year (university plus Shenzhen subsidy), and positions co-hosted with Huawei or OCT Group pay from ¥420k, an unusual academic–industry bridge<br>中文：深圳大学地理空间信息研究团队（李清泉院士、郭仁忠院士）：城市空间信息、智慧城市、遥感与城市大数据；年薪 34 万元起（学校 + 深圳市补贴），与华为或华侨城联合培养的岗位 42 万元起，是少见的学界–产业衔接通道<br>
-  https://saup.szu.edu.cn/info/1017/2177.htm
-- **Shenzhen Institutes of Advanced Technology, CAS — Space-Time Analysis and Research Group (Ling Yin)** *(2026 call for two to three postdocs)* — Spatiotemporal data intelligence, AI for public health, and complex networks, explicitly open to GIS PhDs<br>中文：中国科学院深圳先进技术研究院时空数据智能课题组（尹凌）：时空数据智能、AI + 公共健康和复杂网络，2026 年招收 2–3 名博后，明确欢迎 GIS 背景博士<br>
-  https://hpcc.siat.ac.cn/group/spacetime_news2024.html
-- **CAS Institute of Geographic Sciences and Natural Resources Research (IGSNRR)** *(rolling special-research-assistant postdoc calls)* — 2026 calls include flood and drought disaster simulation and risk, AI and geographic knowledge discovery in the State Key Laboratory of Resources and Environmental Information System (LREIS), and urban big data with multimodal fusion and spatial intelligence; China's national geography institute<br>中文：中国科学院地理科学与资源研究所：滚动发布"特别研究助理"博后岗位，2026 年涉及洪旱灾害模拟与风险、资源与环境信息系统国家重点实验室的 AI 与地理知识发现、城市大数据多模态融合与空间智能；国家地理学研究重镇<br>
-  https://igsnrr.cas.cn/news/zp/ · https://igsnrr.cas.cn/news/zp/202606/t20260609_8219502.html
-- **The Hong Kong Polytechnic University — Research Centre for Artificial Intelligence in Geomatics (RCAIG)** *(PI-hosted postdocs; a natural JRFS host)* — Directed by Qihao Weng within the Department of Land Surveying and Geo-Informatics; GeoAI is the centre's core mission, and regular PolyU postdocs start around HK$29k per month for 24 months<br>中文：香港理工大学测绘人工智能研究中心（翁齐浩教授领衔，隶属土地测量及地理资讯学系）：以 GeoAI 为核心方向；理大普通博后月薪约 2.9 万港币起，为期 24 个月，也是申请 JRFS 的理想合作平台<br>
-  https://www.polyu.edu.hk/rcaig/ · https://www.polyu.edu.hk/lsgi/
-- **The University of Hong Kong — Musketeers Foundation Institute of Data Science (HKU IDS) Postdoctoral Fellowship** *(two rounds a year; confirm current timing)* — Up to HK$514,800 per year plus HK$15k research allowance for two years, for PhDs within three years who secure an IDS supervisor; data science and AI applied to social science and engineering, so GeoAI fits<br>中文：香港大学数据科学研究院博士后奖学金：年薪最高 51.48 万港币，另有 1.5 万港币科研经费，为期 2 年；面向博士毕业 3 年内并找到研究院导师的申请人，涵盖数据科学与 AI 在社会科学和工程中的应用，GeoAI 方向适用<br>
-  https://datascience.hku.hk/research/postdoctoral-fellowship/
-- **The University of Hong Kong Department of Geography — Bo Huang** *(PI-hosted; strong JRFS host)* — Chair professor in GIScience and remote sensing covering spatiotemporal modelling and image fusion<br>中文：香港大学地理系黄波讲座教授：GIScience 与遥感，研究时空建模与影像融合，适合作为 JRFS 合作导师<br>
-  https://www.geog.hku.hk/b-huang
-- **Centre for Perceptual and Interactive Intelligence (CPII), InnoHK** *(contact for openings)* — CUHK-led InnoHK centre at Hong Kong Science Park with visual-intelligence research and a "Vision-based Urban Services" programme<br>中文：感知与互动智能研究中心（香港中文大学牵头的 InnoHK 研发中心，位于香港科学园）：视觉智能研究，并设有"基于视觉的城市服务"项目<br>
-  https://cpii.hk/join-us-2/
-- **HKUST(GZ) — Urban Governance and Design Thrust (UGOD)** *(postdocs advertised via external job boards)* — GIS, remote sensing, geospatial big data, and deep learning for urban AI in Guangzhou Nansha<br>中文：香港科技大学（广州）城市治理与设计学域：面向城市 AI 的 GIS、遥感、地理空间大数据和深度学习，位于广州南沙<br>
-  https://soch.hkust-gz.edu.cn
-- **Peking University IRSGIS — Fan Zhang Group** *(recruiting project or Boya postdocs; page undated, checked 26 November 2026)* — GeoAI and urban big data with street-view and remote-sensing fusion, including satellite-to-street-view generation and agentic geolocalization; apply by email, and line up the supervisor confirmation before the Boya call<br>中文：北京大学遥感与地理信息系统研究所张帆课题组：地理人工智能和城市大数据，街景与遥感融合，包括卫星生成街景和智能体地理定位；官方页写明招收科研项目博士后或博雅博士后，通过邮件联系，博雅申请前须先取得合作导师确认<br>
-  https://irsgis.pku.edu.cn/ls/gis1111/zf/index.htm
-- **Peking University Shenzhen Graduate School — Junqing Tang Group** *(postdoc call dated February 2024; confirm it is live)* — Urban resilience and urban disasters with geospatial intelligence, large language models, and digital twins; the 2024 call lists ¥300k–340k per year including the Shenzhen subsidy<br>中文：北京大学深圳研究生院城市规划与设计学院汤俊卿团队：城市韧性与城市灾害，结合地理空间智能、大语言模型和数字孪生；2024 年 2 月的启事写明年薪 30–34 万元（含深圳市补助），需确认是否仍在招<br>
-  https://urban.pkusz.edu.cn/info/1015/3310.htm
-- **The University of Hong Kong Urban Planning and Design — Jun Ma** *(Post-doctoral Fellow in AI Agents for BIM and Construction, Ref. 536609, several posts; closes 31 January 2027)* — LLM multi-agent systems and street-view multimodal models in a group that also works on urban and flood applications; the advertised posts target BIM and construction workflows<br>中文：香港大学城市规划及设计系 Jun Ma：LLM 多智能体和街景多模态模型，课题组也做城市和洪水应用；在招岗位面向 BIM 与施工流程的 AI 智能体，多个名额，2027 年 1 月 31 日截止<br>
-  https://jobs.hku.hk/en/job/536609/postdoctoral-fellow-in-ai-agents-for-bim-and-construction
-- **The University of Hong Kong Geography — Junshi Xu / PEACE Research Group** *(Postdoctoral Fellow in Transport, Urban Environment and Spatial Data Science, Ref. 537709; review until 30 November 2026 or until filled, listing shows 31 December 2026)* — Transport, urban environment, and spatial data science; the start date is negotiable<br>中文：香港大学地理系 Junshi Xu 课题组：交通、城市环境与空间数据科学博士后；广告正文写审核到 2026 年 11 月 30 日或招满为止（列表页显示 12 月 31 日），到岗日期可商定<br>
-  https://jobs.hku.hk/jobs/postdoctoral-fellow-in-transport-urban-environment-and-spatial-data-science-hong-kong-central-western
-- **The Chinese University of Hong Kong, Shenzhen — GeoAI and Urban Postdoc Positions** *(official postings close 31 December 2026 or when filled; checked 26 November 2026)* — Simon Pun (remote-sensing multimodal LLMs and cross-view localization; from ¥400k per year), Shuli Luo (street-view deep learning and LLMs for geospatial intelligence; from ¥320k per year, soon-to-graduate PhDs accepted), and Ying Yu (explainable GeoAI; one position). The postings require a PhD within three years and no prior postdoc in Guangdong<br>中文：香港中文大学（深圳）GeoAI 与城市方向博士后岗位：潘文安（遥感多模态大模型、跨视角定位，年薪不少于 40 万元）、罗淑莉（街景深度学习与 LLM、地理空间智能，不低于 32 万元/年，接受即将毕业者）、于颖（可解释 GeoAI，招 1 人）。官网岗位截止 2026 年 12 月 31 日或招满为止，要求博士毕业 3 年内且未在广东做过博士后<br>
-  https://www.cuhk.edu.cn/zh-hans/recruitment/6755 · https://www.cuhk.edu.cn/zh-hans/recruitment/15389 · https://www.cuhk.edu.cn/zh-hans/recruitment/17603
-- **The Chinese University of Hong Kong Geography and Resource Management — Muhammad Sajjad** *(seeking candidates per personal site; undated, confirm funding)* — GeoAI, remote sensing, and spatial modelling for disaster resilience, including computer vision for flood monitoring<br>中文：香港中文大学地理与资源管理学系 Muhammad Sajjad：面向灾害韧性的 GeoAI、遥感和空间建模，包括用计算机视觉做洪水监测；个人网站写明在招相关方向人选，经费情况需确认<br>
-  https://www.sajjadm.com/
-- **HKUST(GZ) — Qiumeng Li / Urban Mobility and Environmental Perception Lab** *(postdoc opportunities "may be available"; confirm by email)* — LLM agents and agent-based modelling for mobility, street-view perception, and mobility resilience under extreme weather; applicants send a CV and research proposal<br>中文：香港科技大学（广州）李秋蒙课题组：面向出行的 LLM 智能体与基于智能体的建模、街景感知，以及极端天气下的出行韧性；招聘页写博士后机会 "may be available"，需附简历和研究计划来信确认<br>
-  https://umeplab.github.io/openings
-- **Southern University of Science and Technology — Zhan Tian Group** *(postdoc call dated September 2024, "valid until filled"; confirm it is live)* — Urban flood risk and AI-supported decision-making; the call asks for experience in WRF, hydrological or hydrodynamic modelling, storm surge, or risk assessment<br>中文：南方科技大学环境科学与工程学院田展课题组：城市洪涝风险与 AI 决策；2024 年 9 月的启事写明长期有效、聘满为止，要求具备 WRF、水文水动力建模、风暴潮或风险评估经验之一，需确认是否仍在招<br>
-  https://ese.sustech.edu.cn/jobs/2935.html
-
-<a name="computer-vision-3d-vision-and-embodied-perception--计算机视觉三维视觉与具身感知"></a>
+- **HKUST(GZ) AI Thrust — Faculty for Spatial Intelligence and Agents** *(the thrust's December 2026 call is for PhD students; ask each PI about a postdoc by email; Menglin Yang states that the group also welcomes postdocs; checked 8 December 2026)* — Hao Wang (spatial intelligence, multimodal agents, 3D reconstruction); Menglin Yang (personalized agents with retrieval, memory, and skills; agentic world models); Yixin Wu (security of multimodal models and agents); Sihong Xie (reliable agent systems)<br>中文：香港科技大学（广州）人工智能学域：王浩（空间智能、多模态智能体、三维重建）、杨萌林（个性化智能体的检索、记忆与技能，Agentic World Model，写明欢迎博士后）、吴怡欣（多模态大模型与智能体安全）、谢思泓（可靠智能体系统）。招生启事招的是博士生，博后需逐一发邮件询问<br>
+  https://facultyprofiles.hkust-gz.edu.cn/
 
 #### CS, AI, and Computer Vision Postdocs in Six Cities
 
@@ -296,66 +242,135 @@ For the next Boya round, [Yizhou Wang's PKU CVDA group](https://cfcs.pku.edu.cn/
 
 Hong Kong's **2027/28 RGC Junior Research Fellow Scheme** university nomination deadline was **30 October 2026**. Contact supervisors directly about project-funded posts for 2027. [RGC call](https://www.ugc.edu.hk/eng/rgc/funding_opport/jrfs/call_letter.html)
 
-#### Industry Programs and Research Labs / 企业校招计划与产业研究院
+---
 
-*Moved to [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md#4-china-top-phd-hiring-programs-and-industry-labs): top-PhD campus hiring programs, industry research labs, and companies to monitor.*
+## 2. Geo Postdocs / Geo 博后
 
-*企业顶尖博士校招计划、产业研究院和持续观察的公司已移到 [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md#4-china-top-phd-hiring-programs-and-industry-labs)。*
+### 2A. Geo · United States and International / 美国及海外
 
-### AI-Focused (Computer Science · Machine Learning)
+- **Columbia University, Data Science Institute — Postdoctoral Fellows Program (2027–2029)** *(closed 1 December 2026; watch for the 2028 cohort call next autumn)* — Two-year, in-person fellowship for researchers advancing data science and AI across disciplines; strong GeoAI alignment through the **Smart Cities** and **AI for Science and Engineering** centers. Applicants should select two participating centers and may identify 2–5 potential faculty mentors. Eligibility: PhD awarded, with degree conferral within three years; annual salary is **$90,000**, with research and IT allowances and housing support (subject to availability). Fellows start 1 September 2027
+  https://datascience.columbia.edu/postdoctoral-fellows-program
+- **Cornell University, School of Civil & Environmental Engineering — Postdoctoral Associate** *(current opening)* — One-year postdoctoral position, with possible renewal for a total of two years, developing computational models of escalating regional hurricane disaster risk, multi-stakeholder interactions, insurance markets, and public-policy interventions; applications are reviewed immediately until the position is filled
+  https://academicjobsonline.org/ajo/jobs/32321
+- **National University of Singapore — Urban Analytics Lab (Filip Biljecki), Department of Architecture** *(current call: two external fellowship schemes)* — The lab will host and support applications that fit its urban informatics and GeoAI agenda through (1) the **Singapore NRF Postdoctoral Award**: up to four years with a personal research grant, for STEM PhDs, open to all nationalities, **deadline 30 October 2026, now closed**; and (2) the **Eric & Wendy Schmidt AI in Science Postdoctoral Fellowship**: up to two years, for researchers with a non-computer-science PhD who want to bring AI into their field (NUS is one of nine host universities), **internal NUS deadline early December 2026**. Both are for researchers within three years of their PhD, full-time and based in Singapore; the lab asks candidates to get in touch early
+  https://ual.sg/opportunities/ads/2026-postdoc-fellowships/
+- **Yale Center for Geospatial Solutions** — Yale's hub for geospatial data, technology, and policy; hires postdoctoral associates applying geospatial analytics and AI to land, water, climate, and biodiversity challenges  
+  https://geospatial.yale.edu/
+- **USGS Mendenhall Research Fellowship Program** — The flagship U.S. Geological Survey postdoc; research opportunities regularly include geospatial science, remote sensing, natural hazards, and machine learning  
+  https://www.usgs.gov/centers/mendenhall-research-fellowship-program
+- **NASA Postdoctoral Program (NPP)** — Research fellowships across NASA centers (including JPL and Goddard) in Earth science, remote sensing, and data science  
+  https://npp.orau.org/
+- **NSF SBE Postdoctoral Research Fellowships (SPRF)** — NSF-funded postdoc for the social, behavioral, and economic sciences; geography and spatial sciences are eligible disciplines  
+  https://www.nsf.gov/funding/opportunities
+- **NCAR Advanced Study Program (ASP) Postdoctoral Fellowship** — Independent research fellowship at the National Center for Atmospheric Research; strong fit for AI-for-Earth-systems work  
+  https://asp.ucar.edu/
+- **NOAA Climate & Global Change Postdoctoral Fellowship** — UCAR-administered fellowship pairing fellows with host scientists across U.S. climate research institutions  
+  https://cpaess.ucar.edu/cgc
+- **Columbia Climate School Postdoctoral Research Program** — Earth Institute–lineage postdoc for climate, sustainability, and Earth-systems research; welcomes computational and data-driven approaches  
+  https://www.climate.columbia.edu/
+- **DOE National Laboratory Named Fellowships** — Prestigious lab-specific postdocs such as ORNL's Wigner Fellowship and PNNL's Linus Pauling Distinguished Postdoctoral Fellowship; ORNL in particular hosts a dedicated GeoAI research group, and the national labs increasingly hire in AI/ML for Earth, climate, and geospatial applications  
+  https://www.ornl.gov/careers · https://www.pnnl.gov/careers
+- **I-GUIDE (NSF Institute for Geospatial Understanding through an Integrative Discovery Environment)** — NSF institute whose partner universities regularly post geospatial data science postdoc openings  
+  https://iguide.illinois.edu/
+- **AAG Jobs & Careers** *(job board)* — The American Association of Geographers job board; the main venue for geography and GIScience postdoc and faculty listings  
+  https://www.aag.org/jobs-careers/
+- **Earthworks** *(job board)* — Long-running international job board for geoscience, remote sensing, and GIS positions  
+  https://www.earthworks-jobs.com/
 
-- **CSPhD.org PhD / RA / Postdoc Board (博士栈机会看板)** — Live, filterable board of PhD, RA, and postdoc openings across CS and AI groups worldwide (hundreds of listings from 200+ schools, continuously updated); filter by the **Postdoc** type to surface AI/ML postdoc openings  
-  https://csphd.org/board.html
-- **CRA/NSF Computing Innovation Fellows (CIFellows)** — Computing-community postdoc program run by the Computing Research Association with NSF support  
-  https://cra.org/cifellows/
-- **Microsoft Research Postdoctoral Researcher Program** — One-to-two-year research positions across MSR labs; sustainability and AI-for-good teams work directly on geospatial and Earth data  
-  https://www.microsoft.com/en-us/research/careers/
-- **Allen Institute for AI (Ai2)** — Young Investigator (postdoc-equivalent) and research scientist roles; Ai2's climate modeling and open-model teams intersect with geospatial AI  
-  https://allenai.org/careers
-- **ExxonMobil — Postdoctoral Researcher, Explainable AI for 3D Data (Spring, TX)** — One-to-three-year industry postdoc (renewed annually) at ExxonMobil's Spring, Texas campus, developing interpretable ML for segmentation, classification, and anomaly detection in large 3D volumetric datasets, with uncertainty-aware prediction and decision-support tools for energy and engineering applications. Requires a Ph.D. in CS, AI/ML, computational science, or a related field with an explainable-ML focus; experience with 3D data (volumetric imaging, point clouds, spatiotemporal data) using CNNs, transformers, or GNNs; and Python with PyTorch or TensorFlow. Preferred: uncertainty quantification or Bayesian deep learning, GPU-scale training, explainability metrics, and AI for geospatial, industrial, or scientific data  
-  https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Postdoctoral-Researcher-Explainable-AI-for-3D-Data-TX-77389/1409576100/
-- **Harvard Data Science Initiative Postdoctoral Fellows** — Independent data-science research fellowship with freedom to collaborate across Harvard schools; spatial data science and urban analytics are represented themes  
-  https://datascience.harvard.edu/
-- **Eric & Wendy Schmidt AI in Science Postdoctoral Fellowship (Schmidt Sciences)** — Large multi-site program supporting roughly 160 postdoctoral fellows a year across nine partner universities; U.S. hosts include the University of Chicago, University of Michigan, UC San Diego, and Cornell. Designed for researchers bringing AI into a scientific domain, so Earth-observation, climate, and geospatial topics are squarely in scope. Each host runs its own annual cycle, typically opening in late summer and closing in the autumn, and most require a faculty mentor to sponsor the application. Distinct from the Schmidt Science Fellows program listed under Open-Discipline Fellowships below  
-  https://www.schmidtsciences.org/schmidt-ai-in-science-postdocs/
-- **Kempner Institute Research Fellowship (Harvard University)** — Independent fellowship of up to three years with salary, research funds, and compute, for postdocs working on the foundations of intelligence or applications of AI — LLMs, generative AI, deep-learning theory, and AI applied to high-dimensional scientific data; annual cycle closing around October 1  
-  https://kempnerinstitute.harvard.edu/
-- **Princeton Language and Intelligence (PLI) — AI Postdoctoral Research Fellows** — Fellows join Princeton's core PLI team with access to the AI Lab GPU cluster; projects span language, vision, multimodal data, code, and scientific data, plus AI safety and alignment. One-year appointments renewable subject to performance and funding  
-  https://pli.princeton.edu/
-- **Stanford HAI & Stanford Data Science Postdoctoral Fellowships** — Two complementary Stanford routes: HAI funds human-centered AI postdocs at intersections that traditional departments overlook, while Stanford Data Science runs its own annual postdoctoral fellows cohort spanning causal inference, statistics, and machine learning  
-  https://hai.stanford.edu/ · https://datascience.stanford.edu/
-- **Johns Hopkins Data Science and AI Institute (DSAI) Postdoctoral Fellowship** — Two-year fellowship (one-year initial appointment, renewable on performance and funding) for disciplinarily diverse scholars advancing the foundations of data science and AI, applying them across science, health, engineering, the humanities, policy, and governance, or evaluating their implications. Fellows form an interdisciplinary cohort mentored by DSAI faculty, with a travel stipend, compute access, and collaboration across Homewood, the East Baltimore medical campus, the Applied Physics Laboratory, and the Washington, D.C. campus. The program builds on JHU's AI expansion of 80 new AI faculty, 30 Bloomberg Distinguished Professorships, and 30 research engineers. **2027 cohort:** starts Fall 2027; salary $63,480–$100,000; apply via Interfolio with a cover letter, CV, research statement (1–2 pages preferred), and two reference letters; deadline **December 11, 2026, 11:59 PM ET**; questions to ai@jhu.edu  
-  https://ai.jhu.edu/ · https://apply.interfolio.com/196237
-- **NYU Center for Data Science — Faculty Fellows** — Two-year independent research position (postdoc-equivalent with faculty title) carrying research funding and a light one-course-per-year teaching load; areas include machine learning, NLP, deep-learning theory, applications to the natural and social sciences, and responsible AI  
-  https://cds.nyu.edu/faculty-fellows/
-- **University of Chicago Data Science Institute — Postdoctoral Scholars** — Research-only appointments with no teaching obligation, competitive salary, and research allowances, for scholars advancing data science and AI methods or their application to real-world problems; a faculty letter of collaboration is optional but helps  
-  https://datascience.uchicago.edu/about/jobs/postdoc/
-- **Simons Institute for the Theory of Computing (UC Berkeley) — Research Fellowships** — Fellowships for early-career researchers in three tracks: semester-long programmatic fellowships tied to the Institute's thematic programs, quantum research fellowships, and machine learning research fellowships  
-  https://simons.berkeley.edu/participate/postdoctoral-research-fellowships
-- **Flatiron Institute Research Fellowships (Simons Foundation, New York)** — Three-year fellowships across the Institute's centers; the Center for Computational Mathematics covers optimization, learning theory, probabilistic modeling, deep learning, and high-dimensional data analysis, with substantial in-house scientific computing and freedom to pursue an independent program  
-  https://www.simonsfoundation.org/flatiron/
-- **NSF National AI Research Institutes** — A network of NSF-funded AI institutes whose partner universities post postdoc openings year-round. AI2ES (Trustworthy AI in Weather, Climate, and Coastal Oceanography) is the most directly GeoAI-relevant, hiring at the intersection of AI/ML, Earth science, and responsible-AI practice  
-  https://www.nsf.gov/focus-areas/artificial-intelligence
-- **Argonne National Laboratory — Maria Goeppert Mayer Fellowship** — Argonne's flagship named postdoctoral fellowship, awarded to outstanding early-career scientists across the laboratory's mission areas, including AI/ML and the exascale computing work at the Argonne Leadership Computing Facility; applications close around October 1 each year  
-  https://www.anl.gov/hr/maria-goeppert-mayer-fellowship
-- **Lawrence Livermore National Laboratory — Lawrence Fellowship** — Three-year fellowship open to all technical disciplines, with only two to four awarded annually, giving fellows freedom to define their own research; LLNL also runs a large regular postdoc program with standing openings in scientific machine learning. Applications close around October 1  
-  https://st.llnl.gov/opportunities/postdocs/postdoc-program/lawrence-fellowship
-- **Los Alamos National Laboratory — Postdoc Program and Distinguished Fellowships** — LANL runs one of the largest national-lab postdoc programs, with standing openings in agentic AI, generative models, computer vision, and AI for materials and simulation; exceptional candidates may be considered for the Director's Postdoc Fellowship or the named Oppenheimer, Feynman, Reines, and Hoffman Distinguished Fellowships. Application windows recur through the year  
-  https://www.lanl.gov/careers · https://lanl.jobs/
-- **NRC Research Associateship Programs (National Academies)** — Competitive two-year federal postdoctoral awards placing associates in U.S. government laboratories including NIST, NASA, NOAA, and the service research labs; the NIST Information Technology Laboratory hosts AI, machine learning, and trustworthy-AI opportunities. Two application deadlines a year, February 1 and August 1  
-  https://sites.nationalacademies.org/pga/rap/
-- **Amazon Postdoctoral Science Program** — One-year industry research appointments, typically extendable to a second year, for PhDs within about two years of graduation; open roles span machine learning, computer vision, robotics, optimization, and operations research  
-  https://www.amazon.science/postdoctoral-science-program
-- **IBM Research — Herman Goldstine Memorial Postdoctoral Fellowship** — Long-running one-year fellowship in the mathematical sciences at IBM Research, centered on the theory of algorithms and algorithm design, with resident access to IBM's research laboratories  
-  https://research.ibm.com/goldstine
-- **AcademicJobsOnline** *(postdoc and academic job board)* — Application portal serving academic institutions worldwide, with postdoctoral openings across computer science, data science, Earth sciences, and related fields<br>
-  https://academicjobsonline.org/ajo
-- **AAAI Career Center** *(job board)* — Job board of the Association for the Advancement of Artificial Intelligence; the most AI-specific venue for postdoc, research scientist, and faculty listings, updated daily  
-  https://careers.aaai.org/
-- **CRA Career Center** *(job board)* — Computing Research Association board covering computing research positions across academia, national laboratories, and industry  
-  https://careercenter.cra.org/
+### 2B. Geo · Mainland China and Hong Kong / 中国大陆与香港
 
-### Open-Discipline Fellowships (Fit Either Track)
+#### Spatial Intelligence, Urban AI, and Climate Agents / 空间智能、城市 AI 与气候智能体
+
+- **Beijing Academy of Artificial Intelligence (BAAI / 智源研究院) — Graph Science Lab** *(periodic postdoc recruitment; verify intake)* — AI spatiotemporal foundation models, multimodal remote sensing, and agents; a rare combination of foundation-model research and a potentially defensible spatial-intelligence vertical<br>中文：AI 时空大模型、多模态遥感和智能体；兼具基础模型研究和可形成数据与场景壁垒的空间智能垂直方向，创业潜力很强<br>
+  https://hub.baai.ac.cn/view/57824
+- **Tsinghua University SIGS — Weijia Li Research Group** *(ongoing postdoc recruitment)* — Computer vision, deep learning, urban remote sensing, multimodal foundation models, generative models, and AI agents; the best direct match for developing a vision-first spatial-intelligence product or startup<br>中文：计算机视觉、深度学习、城市遥感、多模态基础模型、生成式模型和 AI 智能体；最适合发展视觉优先、面向空间智能的产品或创业方向<br>
+  https://www.sigs.tsinghua.edu.cn/lwj/list.htm · https://liweijia.github.io/
+- **Peking University College of Urban and Environmental Sciences — Zhecheng Wang Group** *(postdoc call posted January 2026, open until filled; confirm by email)* — Multimodal foundation models for geospatial big data (remote sensing and street view), geospatial reasoning, and trustworthy data spaces, an almost exact match for street-view plus remote-sensing GeoAI; from ¥120k per year, with strong candidates encouraged to apply for the Boya fellowship<br>中文：北京大学城市与环境学院汪哲成课题组：面向地理空间大数据（遥感与街景）的多模态基础模型、地理空间推理和可信数据空间，与街景 + 遥感 GeoAI 方向几乎完全吻合；年薪 12 万元起，优秀者推荐申请博雅博士后<br>
+  https://ues.pku.edu.cn/jszy/wzc/wzcgrjl/4dfe7d9067274cd0b69560e7fe145900.htm
+- **HKUST(GZ) — Rui Cao / Responsible Urban Intelligence Lab** *(postdoc positions advertised)* — GeoAI, spatial intelligence, urban informatics, multimodal models, urban digital twins, disaster evacuation, and resilient cities; a strong base for urban-tech, digital-twin, and spatial-decision products<br>中文：GeoAI、空间智能、城市信息学、多模态模型、城市数字孪生、灾害疏散和韧性城市；适合发展城市科技、数字孪生和空间决策产品<br>
+  https://caorui.space/
+- **East China Normal University — Spatial AI Academy** *(postdoc recruitment by research groups)* — Embodied AI for autonomous mapping, multimodal remote sensing, spatiotemporal AI for emergency management, and 3D vision; strong potential for mapping, robotics, 3D perception, and spatial-computing products<br>中文：面向自主测图的具身智能、多模态遥感、面向应急管理的时空人工智能和三维视觉；适合测图、机器人、三维感知和空间计算产品化<br>
+  https://faculty.ecnu.edu.cn/_s52/lj2_27907/main.psp
+- **Shanghai Institute for AI Science (SAIS), Fudan-affiliated** *(2026 postdoc recruitment)* — Earth-science foundation models, scientific agents, multimodal models, unified understanding-and-generation, and 3D/4D vision; promising for AI4Science platforms and scientific software, with a longer commercialization cycle<br>中文：地球科学基础模型、科学智能体、多模态模型、统一理解与生成，以及 3D/4D 视觉；适合 AI4Science 平台和科学软件创业，但商业化周期相对更长<br>
+  https://hr.fudan.edu.cn/_t261/fa/a3/c4845a785059/page.htm
+- **Tongji University — Urban Public Safety Intelligent Perception Lab** *(postdoc recruitment)* — Vision-language and multimodal large models, urban public safety, anomaly perception, digital twins, and LLM-driven decision-making agents; promising for public-safety and urban-management products, but procurement cycles can be long<br>中文：视觉语言模型、多模态大模型、城市公共安全、异常感知、数字孪生和 LLM 驱动的决策智能体；适合公共安全和城市管理产品，但政企采购周期可能较长<br>
+  https://imccms.tongji.edu.cn/info/1073/1217.htm · https://imccms.tongji.edu.cn/info/1117/1215.htm
+- **HKUST(GZ) AI Thrust — Hao Liu Group** *(1–2 postdoc openings for Spring/Fall 2027; checked 26 November 2026)* — Agentic data science, LLMs as urban agents, urban foundation models, and extreme-weather and flood forecasting (EvoDS, ClimAgent, USTBench, UniExtreme); a close match for agentic GeoAI with a climate or disaster application. Applicants send a CV, research statement, representative work, and preferred start date<br>中文：香港科技大学（广州）人工智能学域刘浩课题组：数据科学智能体、城市智能体、城市基础模型，以及极端天气和洪水预测；与"智能体 + 气候或灾害应用"的 GeoAI 方向高度契合。2027 年春/秋季招 1–2 名博士后，需提交简历、研究陈述、代表作和期望入职日期<br>
+  https://raymondhliu.github.io/
+- **HKUST(GZ) AI Thrust — Faculty for Urban, Spatiotemporal, and Weather AI** *(the thrust's December 2026 call is for PhD students; ask each PI about a postdoc by email; checked 8 December 2026)* — Zhidan Liu (mobile agents, urban computing, intelligent transportation); Shuxin Zhong (spatiotemporal data mining, radar nowcasting in operational use; joins early 2027); Xiaowen Chu (machine-learning weather forecasting, causal inference); Ziteng Cui (robust perception in disaster-rescue and adverse-weather scenes, 3D vision; joins early 2027)<br>中文：香港科技大学（广州）人工智能学域：刘志丹（移动智能体、城市计算与智能交通）、钟舒馨（时空数据挖掘、雷达短临降水，2027 年初入职）、褚晓文（AI 天气预报、因果推断）、崔子藤（灾害救援与恶劣天气下的鲁棒感知、三维视觉，2027 年初入职）。招生启事招的是博士生，博后需逐一发邮件询问<br>
+  https://facultyprofiles.hkust-gz.edu.cn/
+- **Tsinghua University Electronic Engineering — FIB Lab (Yong Li)** *(standing postdoc call; page undated, checked 26 November 2026)* — Urban science and computing: urban LLM agents, cross-view urban multimodal models (UrbanMLLM, UrbanLLaVA), and human mobility under extreme events. The call states a minimum of ¥500k per year for qualified candidates and recommends applying for the Shuimu and national innovative-talent schemes<br>中文：清华大学电子工程系城市科学与计算研究中心（李勇）：城市 LLM 智能体、跨视角城市多模态模型，以及极端事件下的人群移动。招聘页写明长期有效，符合要求者最低年薪 50 万元，并推荐申请水木学者和博新计划<br>
+  https://fi.ee.tsinghua.edu.cn/joinus
+
+#### GeoAI, Remote Sensing, and Disaster Intelligence / GeoAI、遥感与地理灾害
+
+- **The University of Hong Kong — iEarth / AI-enabled Earth Observation** *(current Post-doctoral Fellow opening; review until 30 December 2026)* — Remote sensing, geospatial AI, spatiotemporal data analytics, climate and sustainability, and the iEarth Earth-intelligence platform; scientifically strong, but more dependent on institutional and public-sector customers for commercialization<br>中文：遥感、地理空间 AI、时空数据分析、气候与可持续发展，以及 iEarth 地球智能平台；科研匹配度高，但商业化更依赖机构和公共部门客户<br>
+  https://jobs.hku.hk/en/job/537278/
+- **The Chinese University of Hong Kong — Zherong Wu and Peifeng Ma Groups** *(postdoctoral recruitment advertised)* — AI–satellite integration, urban resilience, land-subsidence and landslide monitoring, SAR/InSAR, multi-source remote sensing, and AI for Science; strong technical niche but a narrower market than general AI or spatial-computing products<br>中文：AI–卫星融合、城市韧性、地面沉降与滑坡监测、SAR/InSAR、多源遥感和 AI for Science；技术壁垒较强，但市场比通用 AI 或空间计算产品更窄<br>
+  https://www.grm.cuhk.edu.hk/en/profile/prof-wu-zherong/ · https://www.grm.cuhk.edu.hk/en/profile/prof-ma-peifeng/
+- **Tsinghua University Earth System Science — High Performance Geo-Computing Group** *(2–3 postdocs; long-term recruitment)* — Multi-source remote-sensing fusion, point clouds, SAR, self-/weakly supervised scene understanding, geospatial big data, and machine-learning models coupled with Earth-system simulations; excellent academic and technical training, but the most specialized entrepreneurial route in this shortlist<br>中文：多源遥感融合、点云、SAR、自监督/弱监督场景理解、地理空间大数据，以及机器学习模型与地球系统模拟耦合；学术和技术训练很强，但在本清单中创业方向最为专业化<br>
+  https://www.dess.tsinghua.edu.cn/info/1124/5553.htm
+- **Tsinghua SIGS — Lizhe Wang Group (Shenzhen)** *(postdoc call posted August 2026; confirm by email)* — Satellite remote sensing, low-altitude engineering, and spatial AI under a leading remote-sensing big-data and high-performance-computing scholar; Shenzhen adds substantial postdoc subsidies<br>中文：清华大学深圳国际研究生院王力哲课题组：卫星遥感、低空工程与空间人工智能，导师为遥感大数据与高性能计算领域权威；深圳另有可观的博后补贴<br>
+  https://www.sigs.tsinghua.edu.cn/wlz_en/list.htm
+- **Shenzhen University — Geospatial Informatics Research Team (Qingquan Li and Renzhong Guo)** *(long-running open call; confirm it is live)* — Urban spatial information, smart cities, remote sensing, and urban big data under two CAS/CAE academicians; from ¥340k per year (university plus Shenzhen subsidy), and positions co-hosted with Huawei or OCT Group pay from ¥420k, an unusual academic–industry bridge<br>中文：深圳大学地理空间信息研究团队（李清泉院士、郭仁忠院士）：城市空间信息、智慧城市、遥感与城市大数据；年薪 34 万元起（学校 + 深圳市补贴），与华为或华侨城联合培养的岗位 42 万元起，是少见的学界–产业衔接通道<br>
+  https://saup.szu.edu.cn/info/1017/2177.htm
+- **Shenzhen Institutes of Advanced Technology, CAS — Space-Time Analysis and Research Group (Ling Yin)** *(2026 call for two to three postdocs)* — Spatiotemporal data intelligence, AI for public health, and complex networks, explicitly open to GIS PhDs<br>中文：中国科学院深圳先进技术研究院时空数据智能课题组（尹凌）：时空数据智能、AI + 公共健康和复杂网络，2026 年招收 2–3 名博后，明确欢迎 GIS 背景博士<br>
+  https://hpcc.siat.ac.cn/group/spacetime_news2024.html
+- **CAS Institute of Geographic Sciences and Natural Resources Research (IGSNRR)** *(rolling special-research-assistant postdoc calls)* — 2026 calls include flood and drought disaster simulation and risk, AI and geographic knowledge discovery in the State Key Laboratory of Resources and Environmental Information System (LREIS), and urban big data with multimodal fusion and spatial intelligence; China's national geography institute<br>中文：中国科学院地理科学与资源研究所：滚动发布"特别研究助理"博后岗位，2026 年涉及洪旱灾害模拟与风险、资源与环境信息系统国家重点实验室的 AI 与地理知识发现、城市大数据多模态融合与空间智能；国家地理学研究重镇<br>
+  https://igsnrr.cas.cn/news/zp/ · https://igsnrr.cas.cn/news/zp/202606/t20260609_8219502.html
+- **The Hong Kong Polytechnic University — Research Centre for Artificial Intelligence in Geomatics (RCAIG)** *(PI-hosted postdocs; a natural JRFS host)* — Directed by Qihao Weng within the Department of Land Surveying and Geo-Informatics; GeoAI is the centre's core mission, and regular PolyU postdocs start around HK$29k per month for 24 months<br>中文：香港理工大学测绘人工智能研究中心（翁齐浩教授领衔，隶属土地测量及地理资讯学系）：以 GeoAI 为核心方向；理大普通博后月薪约 2.9 万港币起，为期 24 个月，也是申请 JRFS 的理想合作平台<br>
+  https://www.polyu.edu.hk/rcaig/ · https://www.polyu.edu.hk/lsgi/
+- **The University of Hong Kong — Musketeers Foundation Institute of Data Science (HKU IDS) Postdoctoral Fellowship** *(two rounds a year; confirm current timing)* — Up to HK$514,800 per year plus HK$15k research allowance for two years, for PhDs within three years who secure an IDS supervisor; data science and AI applied to social science and engineering, so GeoAI fits<br>中文：香港大学数据科学研究院博士后奖学金：年薪最高 51.48 万港币，另有 1.5 万港币科研经费，为期 2 年；面向博士毕业 3 年内并找到研究院导师的申请人，涵盖数据科学与 AI 在社会科学和工程中的应用，GeoAI 方向适用<br>
+  https://datascience.hku.hk/research/postdoctoral-fellowship/
+- **The University of Hong Kong Department of Geography — Bo Huang** *(PI-hosted; strong JRFS host)* — Chair professor in GIScience and remote sensing covering spatiotemporal modelling and image fusion<br>中文：香港大学地理系黄波讲座教授：GIScience 与遥感，研究时空建模与影像融合，适合作为 JRFS 合作导师<br>
+  https://www.geog.hku.hk/b-huang
+- **Centre for Perceptual and Interactive Intelligence (CPII), InnoHK** *(contact for openings)* — CUHK-led InnoHK centre at Hong Kong Science Park with visual-intelligence research and a "Vision-based Urban Services" programme<br>中文：感知与互动智能研究中心（香港中文大学牵头的 InnoHK 研发中心，位于香港科学园）：视觉智能研究，并设有"基于视觉的城市服务"项目<br>
+  https://cpii.hk/join-us-2/
+- **HKUST(GZ) — Urban Governance and Design Thrust (UGOD)** *(postdocs advertised via external job boards)* — GIS, remote sensing, geospatial big data, and deep learning for urban AI in Guangzhou Nansha<br>中文：香港科技大学（广州）城市治理与设计学域：面向城市 AI 的 GIS、遥感、地理空间大数据和深度学习，位于广州南沙<br>
+  https://soch.hkust-gz.edu.cn
+- **Peking University IRSGIS — Fan Zhang Group** *(recruiting project or Boya postdocs; page undated, checked 26 November 2026)* — GeoAI and urban big data with street-view and remote-sensing fusion, including satellite-to-street-view generation and agentic geolocalization; apply by email, and line up the supervisor confirmation before the Boya call<br>中文：北京大学遥感与地理信息系统研究所张帆课题组：地理人工智能和城市大数据，街景与遥感融合，包括卫星生成街景和智能体地理定位；官方页写明招收科研项目博士后或博雅博士后，通过邮件联系，博雅申请前须先取得合作导师确认<br>
+  https://irsgis.pku.edu.cn/ls/gis1111/zf/index.htm
+- **Peking University Shenzhen Graduate School — Junqing Tang Group** *(postdoc call dated February 2024; confirm it is live)* — Urban resilience and urban disasters with geospatial intelligence, large language models, and digital twins; the 2024 call lists ¥300k–340k per year including the Shenzhen subsidy<br>中文：北京大学深圳研究生院城市规划与设计学院汤俊卿团队：城市韧性与城市灾害，结合地理空间智能、大语言模型和数字孪生；2024 年 2 月的启事写明年薪 30–34 万元（含深圳市补助），需确认是否仍在招<br>
+  https://urban.pkusz.edu.cn/info/1015/3310.htm
+- **The University of Hong Kong Urban Planning and Design — Jun Ma** *(Post-doctoral Fellow in AI Agents for BIM and Construction, Ref. 536609, several posts; closes 31 January 2027)* — LLM multi-agent systems and street-view multimodal models in a group that also works on urban and flood applications; the advertised posts target BIM and construction workflows<br>中文：香港大学城市规划及设计系 Jun Ma：LLM 多智能体和街景多模态模型，课题组也做城市和洪水应用；在招岗位面向 BIM 与施工流程的 AI 智能体，多个名额，2027 年 1 月 31 日截止<br>
+  https://jobs.hku.hk/en/job/536609/postdoctoral-fellow-in-ai-agents-for-bim-and-construction
+- **The University of Hong Kong Geography — Junshi Xu / PEACE Research Group** *(Postdoctoral Fellow in Transport, Urban Environment and Spatial Data Science, Ref. 537709; review until 30 November 2026 or until filled, listing shows 31 December 2026)* — Transport, urban environment, and spatial data science; the start date is negotiable<br>中文：香港大学地理系 Junshi Xu 课题组：交通、城市环境与空间数据科学博士后；广告正文写审核到 2026 年 11 月 30 日或招满为止（列表页显示 12 月 31 日），到岗日期可商定<br>
+  https://jobs.hku.hk/jobs/postdoctoral-fellow-in-transport-urban-environment-and-spatial-data-science-hong-kong-central-western
+- **The Chinese University of Hong Kong, Shenzhen — GeoAI and Urban Postdoc Positions** *(official postings close 31 December 2026 or when filled; checked 26 November 2026)* — Simon Pun (remote-sensing multimodal LLMs and cross-view localization; from ¥400k per year), Shuli Luo (street-view deep learning and LLMs for geospatial intelligence; from ¥320k per year, soon-to-graduate PhDs accepted), and Ying Yu (explainable GeoAI; one position). The postings require a PhD within three years and no prior postdoc in Guangdong<br>中文：香港中文大学（深圳）GeoAI 与城市方向博士后岗位：潘文安（遥感多模态大模型、跨视角定位，年薪不少于 40 万元）、罗淑莉（街景深度学习与 LLM、地理空间智能，不低于 32 万元/年，接受即将毕业者）、于颖（可解释 GeoAI，招 1 人）。官网岗位截止 2026 年 12 月 31 日或招满为止，要求博士毕业 3 年内且未在广东做过博士后<br>
+  https://www.cuhk.edu.cn/zh-hans/recruitment/6755 · https://www.cuhk.edu.cn/zh-hans/recruitment/15389 · https://www.cuhk.edu.cn/zh-hans/recruitment/17603
+- **The Chinese University of Hong Kong Geography and Resource Management — Muhammad Sajjad** *(seeking candidates per personal site; undated, confirm funding)* — GeoAI, remote sensing, and spatial modelling for disaster resilience, including computer vision for flood monitoring<br>中文：香港中文大学地理与资源管理学系 Muhammad Sajjad：面向灾害韧性的 GeoAI、遥感和空间建模，包括用计算机视觉做洪水监测；个人网站写明在招相关方向人选，经费情况需确认<br>
+  https://www.sajjadm.com/
+- **HKUST(GZ) — Qiumeng Li / Urban Mobility and Environmental Perception Lab** *(postdoc opportunities "may be available"; confirm by email)* — LLM agents and agent-based modelling for mobility, street-view perception, and mobility resilience under extreme weather; applicants send a CV and research proposal<br>中文：香港科技大学（广州）李秋蒙课题组：面向出行的 LLM 智能体与基于智能体的建模、街景感知，以及极端天气下的出行韧性；招聘页写博士后机会 "may be available"，需附简历和研究计划来信确认<br>
+  https://umeplab.github.io/openings
+- **Southern University of Science and Technology — Zhan Tian Group** *(postdoc call dated September 2024, "valid until filled"; confirm it is live)* — Urban flood risk and AI-supported decision-making; the call asks for experience in WRF, hydrological or hydrodynamic modelling, storm surge, or risk assessment<br>中文：南方科技大学环境科学与工程学院田展课题组：城市洪涝风险与 AI 决策；2024 年 9 月的启事写明长期有效、聘满为止，要求具备 WRF、水文水动力建模、风暴潮或风险评估经验之一，需确认是否仍在招<br>
+  https://ese.sustech.edu.cn/jobs/2935.html
+
+---
+
+## 3. Fellowship Schemes for Either Line / 博后资助计划（两条线通用）
+
+### 3A. China and Hong Kong Schemes / 中国与香港资助计划
+
+*These schemes are labels and funding packages rather than labs: secure a host group first (from the lists below), then apply through the scheme. All 2026 rounds have closed; the 2027 rounds open around January to March 2027 (Hong Kong JRFS: nominations around October), which fits a 2027 PhD completion.*
+
+*这些计划本身不是课题组，而是"头衔 + 经费"：先确定下面清单中的合作导师，再通过计划申请。2026 年各轮次均已截止，2027 年轮次约在 2027 年 1–3 月开放（香港 JRFS 约在 10 月提名），与 2027 年博士毕业时间吻合。*
+
+- **RGC Junior Research Fellow Scheme (JRFS, formerly the RGC Postdoctoral Fellowship Scheme)** *(Hong Kong government flagship; university nomination only)* — About 60 awards a year at roughly HK$430k per year for 24 months plus an optional 12, with a path to an Assistant Professor or Research Assistant Professor post and HK$140k per year of research funding; eligible if the PhD is conferred on or after 1 January 2023 or expected by 31 August 2027. Each UGC-funded university nominates up to 15 candidates (2027/28 nominations due to the UGC 30 October 2026), so line up a Hong Kong host well before the following October<br>中文：研资局初级研究员计划（原"研资局博士后奖学金计划"），香港政府旗舰博后项目，仅限大学提名：每年约 60 个名额，年薪约 43 万港币，为期 24 个月，可再续 12 个月，并有机会转为助理教授或研究助理教授，另有每年 14 万港币科研经费；2023 年 1 月 1 日后获得或预计 2027 年 8 月 31 日前获得博士学位即可申请。每所资助大学最多提名 15 人（2027/28 年度提名须于 2026 年 10 月 30 日前提交研资局），应提前一年联系香港合作导师<br>
+  https://www.ugc.edu.hk/eng/rgc/funding_opport/jrfs/
+- **Tsinghua University Shuimu Scholar Program** *(two rounds a year, around March and September)* — Tsinghua's flagship postdoc brand: ¥300k per year before tax for two to three years plus campus housing or a ¥42k annual housing allowance; can be paired with any Tsinghua host, including the Shenzhen International Graduate School (SIGS)<br>中文：清华大学"水木学者"计划，清华最高层次博后项目：税前年薪 30 万元，为期 2–3 年，另提供校内住房或每年 4.2 万元住房补贴；可与任一清华合作导师（含深圳国际研究生院）搭配申请<br>
+  https://postdoctor.tsinghua.edu.cn/info/zxtz/2174 · https://postdoctor.tsinghua.edu.cn/info/zxtz/2097
+- **Peking University Boya Postdoctoral Fellowship** *(next call expected around January 2027)* — Up to about 380 awards a year: ¥200k per year before tax plus a ¥60k housing allowance and a ¥30k–90k supervisor top-up, for 24 months; age 35 or under, PhD within three years, and in-progress PhDs may apply<br>中文：北京大学博雅博士后：每年最多约 380 个名额，税前年薪 20 万元，另有 6 万元住房补贴及合作导师 3–9 万元配套，为期 24 个月；35 岁以下、博士毕业 3 年内，在读博士亦可申请<br>
+  https://postdocs.pku.edu.cn/tzgg/f6f8ed4941c94e92ae8528edb7facc66.htm
+- **China Postdoctoral Science Foundation — Postdoctoral Innovative Talent Support Program (A tier of the National Funded Postdoctoral Researcher Program)** *(national; next call expected around February 2027)* — The most prestigious national postdoc label and it stacks on top of a host-group offer: Tier A ¥280k per year plus a one-off ¥80k research grant for two years (about 500 awards); Tier B ¥180k per year (about 1,000 awards); Tier C ¥120k per year; for candidates entering a postdoctoral station that year. The former international-exchange "introduction" track no longer appears in the 2026 notices, so overseas PhDs should apply through this program<br>中文：中国博士后科学基金会"博士后创新人才支持计划"（博新计划，即国家资助博士后研究人员计划 A 档）：国家级最高层次博后头衔，可与合作导师岗位叠加；A 档每年 28 万元，另有一次性 8 万元科研经费，为期 2 年（约 500 人）；B 档每年 18 万元（约 1000 人）；C 档每年 12 万元；须当年进站。2026 年通知中已不见原"国际交流计划引进项目"，海外博士宜通过本计划申请<br>
+  https://www.chinapostdoctor.org.cn/
+- **Westlake Fellows Program, Westlake University (Hangzhou)** *(spring call; next expected early 2027)* — Independent-PI fellowship for researchers within two years of the PhD, including those about to graduate: run your own small lab for three years (renewable for three more) without teaching duties, with AI an eligible area; Hangzhou adds postdoc and retention subsidies<br>中文：西湖大学 Westlake Fellows（西湖学者）计划：面向博士毕业 2 年内（含应届）的独立 PI 型项目，可独立组建小型实验室，为期 3 年，可续 3 年，无教学任务，AI 方向可申请；杭州另有博后生活补贴与留杭奖励<br>
+  https://westlakefellows.westlake.edu.cn/
+- **Zhejiang University Postdoctoral Program (including the Qiushi postdoc track)** *(Hangzhou; rolling, group-based)* — Group advertisements report ¥260k–450k per year for regular postdocs and higher packages for the Qiushi track, plus Hangzhou's retention award; confirm current figures with the host group<br>中文：浙江大学博士后（含"求是博士后"）：课题组招聘广告显示普通博后年薪约 26–45 万元，求是博后更高，另有杭州留杭奖励；具体待遇以课题组当期公告为准<br>
+  https://hr.zju.edu.cn/postdoctor/
+- **NYU Shanghai Postdoctoral Fellowship Program** *(deadline 12 February 2027; earliest start 1 September 2027; checked 26 November 2026)* — Up to twelve fellowships a year, open to all areas, for one- or two-year terms; PhD within three years and conferred by the start date. The application needs an endorsement letter from a full-time NYU Shanghai faculty mentor, so contact a host first<br>中文：上海纽约大学校级博士后项目：每年最多 12 个名额，不限学科，聘期 1–2 年；要求博士毕业 3 年内且入职前取得学位。申请材料须包含上纽全职教师的导师背书信，应先联系合作导师；2027 年 2 月 12 日截止，最早 2027 年 9 月 1 日入职<br>
+  https://apply.interfolio.com/198080
+
+### 3B. Open-Discipline Fellowships / 不限学科的海外奖学金
 
 - **Schmidt Science Fellows** — Highly selective interdisciplinary postdoctoral fellowship that asks fellows to pivot into a new discipline; a strong fit for GeoAI researchers moving toward AI4Science or Earth-system applications  
   https://schmidtsciencefellows.org/
@@ -371,3 +386,11 @@ Hong Kong's **2027/28 RGC Junior Research Fellow Scheme** university nomination 
   https://royalsociety.org/grants-schemes-awards/grants/newton-international/
 - **MBZUAI Ruwwad AI Scholars (RAIS) Postdoctoral Fellowship** — Two-year, fully funded postdoc placed at leading research institutions worldwide, run by Mohamed bin Zayed University of Artificial Intelligence to build the UAE's future AI faculty. Open to researchers from any discipline who want to bring AI and computational methods into their work, so prior AI specialization is not required. The fellowship covers stipend, research funds, insurance, relocation, and conference travel at no cost to the host. *Eligibility is restricted to UAE nationals* who completed their PhD between spring 2024 and spring 2026; applications for the second cohort are open. Contact: RAIS@mbzuai.ac.ae  
   https://mbzuai.ac.ae/admissions/ruwwad-ai-scholars-postdoctoral-fellowship
+
+---
+
+### Industry Programs and Research Labs / 企业校招计划与产业研究院
+
+*Moved to [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md#4-china-top-phd-hiring-programs-and-industry-labs): top-PhD campus hiring programs, industry research labs, and companies to monitor.*
+
+*企业顶尖博士校招计划、产业研究院和持续观察的公司已移到 [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md#4-china-top-phd-hiring-programs-and-industry-labs)。*

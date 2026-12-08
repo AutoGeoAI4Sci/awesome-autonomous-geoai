@@ -28,7 +28,7 @@
 | 国家实验室：ORNL Wigner、PNNL Pauling、Argonne MGM、LLNL Lawrence、LANL | ORNL 有专门的 GeoAI 组；LANL 招智能体与视觉 | 多在秋季 |
 | NSF AI Institutes（重点 AI2ES）、CIFellows | AI2ES 做天气、气候、海岸的可信 AI | 滚动 |
 
-全表：[AI-Focused](POSTDOC_OPPORTUNITIES.md#ai-focused-computer-science--machine-learning)
+全表：[1A AI · 美国及海外](POSTDOC_OPPORTUNITIES.md#1a-ai--united-states-and-international--美国及海外)
 
 ## 1B. AI 博后 · 中国（含香港）
 
@@ -45,7 +45,7 @@
 | 港科大 生成式 AI 研发中心、清华 NLP、清华 AIR | 通用大模型平台，方向需自己选 | 滚动 |
 | 港科大（广州）AI 学域：王浩、杨萌林、吴怡欣、谢思泓 | 空间智能与多模态智能体；个性化智能体与 Agentic World Model；智能体安全；可靠智能体 | 招生启事招的是博士生，博后需发邮件问；杨萌林写明欢迎博后 |
 
-全表：[第一、二优先级](POSTDOC_OPPORTUNITIES.md#entrepreneurial-priority-ai-platforms-vision-and-spatial-intelligence--第一优先级创业潜力ai-平台视觉与空间智能) · [六城 CS/CV 博后](POSTDOC_OPPORTUNITIES.md#cs-ai-and-computer-vision-postdocs-in-six-cities)
+全表：[1B AI · 中国大陆与香港](POSTDOC_OPPORTUNITIES.md#1b-ai--mainland-china-and-hong-kong--中国大陆与香港) · [六城 CS/CV 博后](POSTDOC_OPPORTUNITIES.md#cs-ai-and-computer-vision-postdocs-in-six-cities)
 
 ## 2A. Geo 博后 · 美国
 
@@ -60,7 +60,7 @@
 | NSF SPRF、I-GUIDE 合作高校 | SPRF 收地理学；I-GUIDE 各校常发地理数据科学博后 | 每年秋季 / 滚动 |
 
 已过期：Columbia DSI（2026-12-01）、新加坡 NRF（2026-10-30）。招聘板：AAG Jobs、Earthworks。
-全表：[Geo-Focused](POSTDOC_OPPORTUNITIES.md#geo-focused-giscience--remote-sensing--earth-systems)
+全表：[2A Geo · 美国及海外](POSTDOC_OPPORTUNITIES.md#2a-geo--united-states-and-international--美国及海外)
 
 ## 2B. Geo 博后 · 中国（含香港）
 
@@ -78,7 +78,7 @@
 | 港理工 RCAIG（翁齐浩）、港大地理 黄波 | 适合作为 JRFS 合作导师 | 跟 JRFS 走 |
 | 港科大（广州）曹瑞组、中科院地理所、深先院 尹凌组 | 城市数字孪生与灾害疏散；洪旱灾害模拟；时空数据智能 | 滚动 |
 
-全表：[第三优先级 GeoAI、遥感与地理灾害](POSTDOC_OPPORTUNITIES.md#geoai-remote-sensing-and-disaster-intelligence--第三优先级geoai遥感与地理灾害)
+全表：[2B Geo · 中国大陆与香港](POSTDOC_OPPORTUNITIES.md#2b-geo--mainland-china-and-hong-kong--中国大陆与香港)
 
 ## 3A. AI 岗位 · 美国
 
