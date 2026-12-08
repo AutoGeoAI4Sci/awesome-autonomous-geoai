@@ -27,17 +27,34 @@ posted. Check the official page before applying because deadlines and funding ca
 
 **Industry roles / 企业机会：** see [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md); full-time roles by city / 五城全职岗位: [section 4b](INDUSTRY_OPPORTUNITIES.md#4b-china-full-time-ai-roles-in-five-cities-fall-2027-start).
 
+**One-page overview / 一页总览：** [CAREER_OVERVIEW_ZH.md](CAREER_OVERVIEW_ZH.md) sorts this list and the industry list into four lines (AI postdocs, Geo postdocs, AI jobs, Geo jobs), each split into the US and China. / 把本清单和企业清单按 AI 博后、Geo 博后、AI 岗位、Geo 岗位四条线重排，分中美。
+
+### Upcoming Deadlines / 近期截止（as of 8 December 2026）
+
+| Date / 日期 | Opening / 机会 | Track / 线 |
+| --- | --- | --- |
+| Now, rolling / 现在，随到随审 | Cornell CEE hurricane-risk postdoc; HKUST(GZ) Hao Liu group (spring or fall 2027) | Geo |
+| Early December 2026 / 12 月初 | NUS internal deadline for the Schmidt AI in Science Fellowship (Biljecki lab) | Geo / AI |
+| 30 December 2026 | HKU iEarth / AI-enabled Earth Observation | Geo |
+| 31 December 2026 | CUHK-Shenzhen GeoAI and urban posts; PKU "AI+X" (Tengjiao Wang); HKU Junshi Xu (listing date); CUHK-Shenzhen Tin Lun Lam | Geo / AI |
+| January 2027 / 1 月 | PKU Boya call (expected); HKU Jun Ma, AI agents for BIM (31 January) | Fellowship / Geo |
+| 1 February 2027 | NRC Research Associateship (NIST, NASA, NOAA labs) | AI / Geo |
+| February 2027 / 2 月 | China Postdoctoral Innovative Talent Support Program (expected); NYU Shanghai (12 February) | Fellowship |
+| Early 2027 / 2027 年初 | Westlake Fellows; Tsinghua Shuimu spring round (around March) | Fellowship |
+
+Closed this cycle / 本轮已截止: Columbia DSI (1 December 2026), Singapore NRF Fellowship (30 October 2026), RGC JRFS university nomination (30 October 2026).
+
 *Last updated 8 December 2026.*
 
 ---
 
 ### Geo-Focused (GIScience · Remote Sensing · Earth Systems)
 
-- **Columbia University, Data Science Institute — Postdoctoral Fellows Program (2027–2029)** *(current opening; deadline 1 December 2026)* — Two-year, in-person fellowship for researchers advancing data science and AI across disciplines; strong GeoAI alignment through the **Smart Cities** and **AI for Science and Engineering** centers. Applicants should select two participating centers and may identify 2–5 potential faculty mentors. Eligibility: PhD awarded, with degree conferral within three years; annual salary is **$90,000**, with research and IT allowances and housing support (subject to availability). Fellows start 1 September 2027
+- **Columbia University, Data Science Institute — Postdoctoral Fellows Program (2027–2029)** *(closed 1 December 2026; watch for the 2028 cohort call next autumn)* — Two-year, in-person fellowship for researchers advancing data science and AI across disciplines; strong GeoAI alignment through the **Smart Cities** and **AI for Science and Engineering** centers. Applicants should select two participating centers and may identify 2–5 potential faculty mentors. Eligibility: PhD awarded, with degree conferral within three years; annual salary is **$90,000**, with research and IT allowances and housing support (subject to availability). Fellows start 1 September 2027
   https://datascience.columbia.edu/postdoctoral-fellows-program
 - **Cornell University, School of Civil & Environmental Engineering — Postdoctoral Associate** *(current opening)* — One-year postdoctoral position, with possible renewal for a total of two years, developing computational models of escalating regional hurricane disaster risk, multi-stakeholder interactions, insurance markets, and public-policy interventions; applications are reviewed immediately until the position is filled
   https://academicjobsonline.org/ajo/jobs/32321
-- **National University of Singapore — Urban Analytics Lab (Filip Biljecki), Department of Architecture** *(current call: two external fellowship schemes)* — The lab will host and support applications that fit its urban informatics and GeoAI agenda through (1) the **Singapore NRF Postdoctoral Award**: up to four years with a personal research grant, for STEM PhDs, open to all nationalities, **deadline 30 October 2026**; and (2) the **Eric & Wendy Schmidt AI in Science Postdoctoral Fellowship**: up to two years, for researchers with a non-computer-science PhD who want to bring AI into their field (NUS is one of nine host universities), **internal NUS deadline early December 2026**. Both are for researchers within three years of their PhD, full-time and based in Singapore; the lab asks candidates to get in touch early
+- **National University of Singapore — Urban Analytics Lab (Filip Biljecki), Department of Architecture** *(current call: two external fellowship schemes)* — The lab will host and support applications that fit its urban informatics and GeoAI agenda through (1) the **Singapore NRF Postdoctoral Award**: up to four years with a personal research grant, for STEM PhDs, open to all nationalities, **deadline 30 October 2026, now closed**; and (2) the **Eric & Wendy Schmidt AI in Science Postdoctoral Fellowship**: up to two years, for researchers with a non-computer-science PhD who want to bring AI into their field (NUS is one of nine host universities), **internal NUS deadline early December 2026**. Both are for researchers within three years of their PhD, full-time and based in Singapore; the lab asks candidates to get in touch early
   https://ual.sg/opportunities/ads/2026-postdoc-fellowships/
 - **Yale Center for Geospatial Solutions** — Yale's hub for geospatial data, technology, and policy; hires postdoctoral associates applying geospatial analytics and AI to land, water, climate, and biodiversity challenges  
   https://geospatial.yale.edu/
