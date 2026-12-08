@@ -15,15 +15,15 @@ funding can change.*
 
 | # | Section | 内容 | Entries |
 |---|---|---|---|
-| 1A | [AI · US and International](#1a-ai--united-states-and-international--美国及海外) | AI 博后：美国及海外的计算机、机器学习、数据科学项目 | 25 |
-| 1B | [AI · China and Hong Kong](#1b-ai--mainland-china-and-hong-kong--中国大陆与香港) | AI 博后：中国大陆与香港 | 45 |
+| 1A | [AI · US and International](#1a-ai--united-states-and-international--美国及海外) | AI 博后：美国及海外的计算机、机器学习、数据科学项目 | 28 |
+| 1B | [AI · China and Hong Kong](#1b-ai--mainland-china-and-hong-kong--中国大陆与香港) | AI 博后：中国大陆与香港 | 47 |
 | | ↳ [AI Platforms, Vision, and Foundation Models](#ai-platforms-vision-and-foundation-models--ai-平台视觉与基础模型) | AI 平台、视觉与基础模型 | 10 |
-| | ↳ [Agents, Trustworthy AI, and AI + X](#agents-trustworthy-ai-and-ai--x--智能体可信-ai-与-ai--x) | 智能体、可信 AI 与 AI + X | 8 |
+| | ↳ [Agents, Trustworthy AI, and AI + X](#agents-trustworthy-ai-and-ai--x--智能体可信-ai-与-ai--x) | 智能体、可信 AI 与 AI + X | 10 |
 | | ↳ [CS, AI, and Computer Vision Postdocs in Six Cities](#cs-ai-and-computer-vision-postdocs-in-six-cities) | 六城 CS、AI 与计算机视觉博士后 | 27 |
-| 2A | [Geo · US and International](#2a-geo--united-states-and-international--美国及海外) | Geo 博后：美国及海外的 GIScience、遥感、地球系统 | 14 |
-| 2B | [Geo · China and Hong Kong](#2b-geo--mainland-china-and-hong-kong--中国大陆与香港) | Geo 博后：中国大陆与香港 | 30 |
+| 2A | [Geo · US and International](#2a-geo--united-states-and-international--美国及海外) | Geo 博后：美国及海外的 GIScience、遥感、地球系统 | 15 |
+| 2B | [Geo · China and Hong Kong](#2b-geo--mainland-china-and-hong-kong--中国大陆与香港) | Geo 博后：中国大陆与香港 | 35 |
 | | ↳ [Spatial Intelligence, Urban AI, and Climate Agents](#spatial-intelligence-urban-ai-and-climate-agents--空间智能城市-ai-与气候智能体) | 空间智能、城市 AI 与气候智能体 | 10 |
-| | ↳ [GeoAI, Remote Sensing, and Disaster Intelligence](#geoai-remote-sensing-and-disaster-intelligence--geoai遥感与地理灾害) | GeoAI、遥感与地理灾害 | 20 |
+| | ↳ [GeoAI, Remote Sensing, and Disaster Intelligence](#geoai-remote-sensing-and-disaster-intelligence--geoai遥感与地理灾害) | GeoAI、遥感与地理灾害 | 25 |
 | 3A | [China and Hong Kong Schemes](#3a-china-and-hong-kong-schemes--中国与香港资助计划) | 资助计划：JRFS、水木、博雅、博新、上海纽约等 | 7 |
 | 3B | [Open-Discipline Fellowships](#3b-open-discipline-fellowships--不限学科的海外奖学金) | 不限学科的海外博后奖学金 | 7 |
 
@@ -45,7 +45,6 @@ funding can change.*
 | 30 December 2026 | HKU iEarth / AI-enabled Earth Observation | Geo |
 | 31 December 2026 | CUHK-Shenzhen GeoAI and urban posts; PKU "AI+X" (Tengjiao Wang); HKU Junshi Xu (listing date); CUHK-Shenzhen Tin Lun Lam | Geo / AI |
 | 4 January 2027 | Stanford SAIL Postdoctoral Fellows (review begins; letters by 10 January) | AI |
-| 7 January 2027 | Aalborg University agentic GeoAI postdoc | Geo |
 | January 2027 / 1 月 | PKU Boya call (expected); HKU Jun Ma, AI agents for BIM (31 January) | Fellowship / Geo |
 | 22 January 2027 | University of Toronto DSI Postdoctoral Fellowship | AI |
 | 1 February 2027 | NRC Research Associateship (NIST, NASA, NOAA labs) | AI / Geo |
@@ -165,6 +164,10 @@ potential.*
 
 #### Agents, Trustworthy AI, and AI + X / 智能体、可信 AI 与 AI + X
 
+- **Guangzhou University School of Artificial Intelligence — Postdocs** *(2026 notice; PhD within three years)* — AI, computer science, and electronic information; postdocs selected for talent programs report total pay from ¥600k a year<br>中文：广州大学人工智能学院博士后："百万英才汇南粤"2026 年简章，面向人工智能、计算机、电子信息博士，入选博士后人才项目者综合年薪 60 万元起<br>
+  https://ai.gzhu.edu.cn/info/1210/2512.htm
+- **ShanghaiTech University SIST — Yuexin Ma Group (Shanghai)** *(one postdoc; age 38 or under)* — Multimodal large models, embodied intelligence, and computer vision<br>中文：上海科技大学信息学院马月昕课题组：招 1 名博士后，多模态大模型、具身智能、计算机视觉，年龄 38 岁以下<br>
+  https://www.ifegg.com/html/13217.html
 - **The Chinese University of Hong Kong — Xiangyu Yue (IE / MMLab)** *(postdoc opportunities stated on homepage; undated, checked 26 November 2026)* — Multimodal AI, agentic AI, embodied AI, and "AI + X"; a route into agent methods for applicants bringing a geospatial application<br>中文：香港中文大学岳翔宇（信息工程系 / MMLab）：多模态 AI、智能体 AI、具身智能和 "AI + X"；主页写明有博士后机会，适合带着地理空间应用去做智能体方法的申请人<br>
   https://xyue.io
 - **Tsinghua University College of AI — Jia Li Group** *(recruiting postdoctoral researchers per homepage; page updated 11 November 2026)* — Trustworthy and safe AI agents and domain agents for scientific research; a new group, and a close match for work on agent accountability, evaluation, and harnesses<br>中文：清华大学人工智能学院李佳课题组：可信与安全的智能体，以及面向科研的领域智能体；新建课题组，主页写明招收博士后，与智能体问责、评测和 harness 方向契合<br>
@@ -259,8 +262,6 @@ Hong Kong's **2027/28 RGC Junior Research Fellow Scheme** university nomination 
 
 ### 2A. Geo · United States and International / 美国及海外
 
-- **Aalborg University (Copenhagen) — Postdoc in Agentic GeoAI, Geoinformatics and Earth Observation Group** *(ref. 2026/1380; deadline 7 January 2027; start 1 March 2027 or soon after; checked on a mirror of the AAU ad, 8 December 2026)* — Two years, possibly extended, on agentic GeoAI, geospatial foundation models, and environmental digital twins for water-related disaster risk. Asks for a PhD in geoinformatics, Earth observation, AI, computer science, applied mathematics, or a related discipline, deep-learning experience, and Python, R, and JavaScript; attach up to five publications. Contact Jamal Jokar Arsanjani<br>中文：丹麦奥尔堡大学（哥本哈根校区）智能体 GeoAI 博后：2027 年 1 月 7 日截止，3 月 1 日入职，两年可延。方向是智能体 GeoAI、地理空间基础模型和面向水灾风险的环境数字孪生，与灾害智能体研究高度契合。要求地理信息、遥感、AI 等相关博士，可附五篇代表作<br>
-  https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/997841
 - **RIKEN AIP, Tokyo — Geoinformatics Team (Naoto Yokoya), Postdoc in Multimodal and Agentic AI for Geospatial Intelligence** *(rolling; a mirror lists acceptance until 11 September 2027, unconfirmed on JREC-IN; checked 8 December 2026)* — Builds multimodal and agentic AI for geospatial intelligence under the RIKEN BRIDGE project on geospatial agentic AI for disaster risk management. Asks for a PhD in computer science, machine learning, geoinformatics, or a related field (or one expected before employment) and a strong record at top venues such as CVPR, NeurIPS, or TPAMI; one-year contracts renewable to March 2029, salary from about ¥4 million a year plus allowances<br>中文：日本理化学研究所 AIP 横矢直人地理信息组博后：做面向地理空间智能的多模态与智能体 AI，隶属"地理空间智能体 AI 用于灾害风险管理"项目，方向几乎与 RAY、RAPID 一致。滚动招聘，要求顶会顶刊论文，年薪约 400 万日元起<br>
   https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126090916&ln=1
 - **Columbia University, Data Science Institute — Postdoctoral Fellows Program (2027–2029)** *(closed 1 December 2026; watch for the 2028 cohort call next autumn)* — Two-year, in-person fellowship for researchers advancing data science and AI across disciplines; strong GeoAI alignment through the **Smart Cities** and **AI for Science and Engineering** centers. Applicants should select two participating centers and may identify 2–5 potential faculty mentors. Eligibility: PhD awarded, with degree conferral within three years; annual salary is **$90,000**, with research and IT allowances and housing support (subject to availability). Fellows start 1 September 2027
@@ -319,6 +320,16 @@ Hong Kong's **2027/28 RGC Junior Research Fellow Scheme** university nomination 
 
 #### GeoAI, Remote Sensing, and Disaster Intelligence / GeoAI、遥感与地理灾害
 
+- **Tongji University College of Surveying and Geo-Informatics — Qiming Zhou Team (Shanghai)** *(two postdocs; reposted on 高校人才网; confirm the closing date)* — Multi-source remote sensing and geoscience AI. Base pay about ¥300k a year before tax, ¥320k+ with Shanghai's 超级博士后, and ¥420k+ with the national 博新计划<br>中文：同济大学测绘与地理信息学院周启鸣团队（上海）：招 2 名博士后，方向含多源遥感、地学人工智能；基础年薪税前 30 万+，入选上海"超级博士后"32 万+，入选博新计划 42 万+<br>
+  https://www.gaoxiaojob.com/announcement/detail/412144.html
+- **Shenzhen Municipal Planning and Natural Resources Data Management Center (Shenzhen Spatial Geographic Information Center) — Postdoctoral Innovation Base** *(2026 intake notice; confirm whether a 2027 round is open)* — Multimodal remote-sensing foundation models and AI spatial intelligence to support a municipal satellite remote-sensing center<br>中文：深圳市规划和自然资源数据管理中心（深圳市空间地理信息中心）博士后创新实践基地：研究多模态遥感大模型和 AI 空间智能，支撑市级卫星遥感中心建设；2026 年度简章，需确认 2027 年是否续招<br>
+  https://www.gaoxiaojob.com/announcement/detail/386365.html
+- **Shenzhen Municipal Planning and Natural Resources Survey and Mapping Center — 30 Postdocs** *(2026 notice published around March 2026; joint training with Shenzhen University and others; confirm a 2027 round)* — Remote sensing, intelligent science, and related disciplines<br>中文：深圳市规划和自然资源调查测绘中心：2026 年招 30 名博士后，需求学科含遥感科学与技术、智能科学与技术，与深圳大学等联合培养；需确认 2027 年是否续招<br>
+  https://www.gaoxiaojob.com/announcement/detail/386592.html
+- **Guangzhou Institute of Geography, Guangdong Academy of Sciences — Postdocs** *(campus notice lists 10 postdocs; reported pay from ¥350k a year before tax for a two-year term, with talent housing; figures differ between reposts, confirm with the institute)* — Remote sensing and GIS, with AI and geography named disciplines<br>中文：广东省科学院广州地理研究所博士后：校园招聘公告列博士后 10 人，聘期 2 年，年薪税前 35 万元起，另有人才公寓；不同转载数字不一致，以官方为准<br>
+  https://www.gaoxiaojob.com/announcement/detail/11019.html
+- **Institute of Computing Technology, CAS (Beijing) — Spatiotemporal Intelligence Special Research Assistant** *(2026 recruitment; a postdoc-level 特别研究助理 post)* — Spatiotemporal intelligence within ICT's 2026 hiring plan<br>中文：中国科学院计算技术研究所（北京）：2026 年度招聘中有"时空智能"方向特别研究助理，面向博士，属博士后性质岗位<br>
+  http://www.ict.ac.cn/rczp/202510/t20251015_7989499.html
 - **The University of Hong Kong — iEarth / AI-enabled Earth Observation** *(current Post-doctoral Fellow opening; review until 30 December 2026)* — Remote sensing, geospatial AI, spatiotemporal data analytics, climate and sustainability, and the iEarth Earth-intelligence platform; scientifically strong, but more dependent on institutional and public-sector customers for commercialization<br>中文：遥感、地理空间 AI、时空数据分析、气候与可持续发展，以及 iEarth 地球智能平台；科研匹配度高，但商业化更依赖机构和公共部门客户<br>
   https://jobs.hku.hk/en/job/537278/
 - **The Chinese University of Hong Kong — Zherong Wu and Peifeng Ma Groups** *(postdoctoral recruitment advertised)* — AI–satellite integration, urban resilience, land-subsidence and landslide monitoring, SAR/InSAR, multi-source remote sensing, and AI for Science; strong technical niche but a narrower market than general AI or spatial-computing products<br>中文：AI–卫星融合、城市韧性、地面沉降与滑坡监测、SAR/InSAR、多源遥感和 AI for Science；技术壁垒较强，但市场比通用 AI 或空间计算产品更窄<br>
