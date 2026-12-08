@@ -38,11 +38,16 @@ funding can change.*
 | Date / 日期 | Opening / 机会 | Track / 线 |
 | --- | --- | --- |
 | Now, rolling / 现在，随到随审 | Cornell CEE hurricane-risk postdoc; HKUST(GZ) Hao Liu group (spring or fall 2027) | Geo |
+| Rolling to September 2027 / 滚动 | RIKEN AIP Geoinformatics Team, geospatial agentic AI for disaster risk | Geo / AI |
 | Now, by email / 现在，发邮件 | HKUST(GZ) AI Thrust, eight faculty: Hao Wang, Menglin Yang, Yixin Wu, Sihong Xie (AI, 1B); Zhidan Liu, Shuxin Zhong, Xiaowen Chu, Ziteng Cui (Geo, 2B) | AI / Geo |
 | Early December 2026 / 12 月初 | NUS internal deadline for the Schmidt AI in Science Fellowship (Biljecki lab) | Geo / AI |
+| 11 December 2026 (reported) | Johns Hopkins DSAI 2027 cohort (unconfirmed) | AI |
 | 30 December 2026 | HKU iEarth / AI-enabled Earth Observation | Geo |
 | 31 December 2026 | CUHK-Shenzhen GeoAI and urban posts; PKU "AI+X" (Tengjiao Wang); HKU Junshi Xu (listing date); CUHK-Shenzhen Tin Lun Lam | Geo / AI |
+| 4 January 2027 | Stanford SAIL Postdoctoral Fellows (review begins; letters by 10 January) | AI |
+| 7 January 2027 | Aalborg University agentic GeoAI postdoc | Geo |
 | January 2027 / 1 月 | PKU Boya call (expected); HKU Jun Ma, AI agents for BIM (31 January) | Fellowship / Geo |
+| 22 January 2027 | University of Toronto DSI Postdoctoral Fellowship | AI |
 | 1 February 2027 | NRC Research Associateship (NIST, NASA, NOAA labs) | AI / Geo |
 | February 2027 / 2 月 | China Postdoctoral Innovative Talent Support Program (expected); NYU Shanghai (12 February) | Fellowship |
 | Early 2027 / 2027 年初 | Westlake Fellows; Tsinghua Shuimu spring round (around March) | Fellowship |
@@ -58,6 +63,12 @@ Closed this cycle / 本轮已截止: Columbia DSI (1 December 2026), Singapore N
 
 ### 1A. AI · United States and International / 美国及海外
 
+- **Stanford AI Lab (SAIL) Postdoctoral Fellows** *(current call; review begins 4 January 2027, applications accepted after that; reference letters due 10 January 2027; checked 8 December 2026)* — Two-year funded fellowship across all AI areas, with a start between 1 August 2027 and 1 January 2028. The only degree rule is a completed PhD before the start, so a GIScience PhD is not excluded. Apply by Google Form with a CV that links publications and software, a two-page research statement, two or more SAIL faculty of interest, and two references<br>中文：斯坦福 AI 实验室博后：现在开放，2027 年 1 月 4 日开始审，之后仍收；推荐信 1 月 10 日前交。两年，2027 年 8 月到 2028 年 1 月间入职。只要求入职前拿到博士学位，不限专业。材料：简历（附论文和代码链接）、两页研究陈述、两位以上 SAIL 意向导师、两封推荐信<br>
+  https://ai.stanford.edu/postdoctoralfellows
+- **University of Toronto Data Sciences Institute — Postdoctoral Fellowship** *(2027 call; candidate deadline 22 January 2027, supervisor and referee deadline 29 January 2027; the page also shows a stale "passed" banner, so confirm with awards.dsi@utoronto.ca)* — One-year fellowship of CDN $63,000 plus benefits for a data-science project with two co-supervisors from complementary disciplines; start between 1 May and 1 December of the award year; no field restriction stated<br>中文：多伦多大学数据科学研究所博后：2027 年 1 月 22 日截止（导师和推荐人 1 月 29 日）；一年 6.3 万加元，需要两位不同学科的合作导师，不限专业。页面顶部仍有"已截止"的旧横幅，申请前发邮件确认<br>
+  https://datasciences.utoronto.ca/postdoctoral-fellowship/
+- **Johns Hopkins Data Science and AI Institute (DSAI) — 2027 Cohort** *(aggregators report a 11 December 2026 deadline for a fall 2027 start; not confirmed on the official page)* — See the full entry below; check the institute page immediately if interested<br>中文：约翰霍普金斯 DSAI 博后 2027 届：第三方页面写 2026 年 12 月 11 日截止，未在官方页核实，有意请立刻查看<br>
+  https://ai.jhu.edu/postdoctoral-fellowship-program/
 - **CSPhD.org PhD / RA / Postdoc Board (博士栈机会看板)** — Live, filterable board of PhD, RA, and postdoc openings across CS and AI groups worldwide (hundreds of listings from 200+ schools, continuously updated); filter by the **Postdoc** type to surface AI/ML postdoc openings  
   https://csphd.org/board.html
 - **CRA/NSF Computing Innovation Fellows (CIFellows)** — Computing-community postdoc program run by the Computing Research Association with NSF support  
@@ -248,6 +259,10 @@ Hong Kong's **2027/28 RGC Junior Research Fellow Scheme** university nomination 
 
 ### 2A. Geo · United States and International / 美国及海外
 
+- **Aalborg University (Copenhagen) — Postdoc in Agentic GeoAI, Geoinformatics and Earth Observation Group** *(ref. 2026/1380; deadline 7 January 2027; start 1 March 2027 or soon after; checked on a mirror of the AAU ad, 8 December 2026)* — Two years, possibly extended, on agentic GeoAI, geospatial foundation models, and environmental digital twins for water-related disaster risk. Asks for a PhD in geoinformatics, Earth observation, AI, computer science, applied mathematics, or a related discipline, deep-learning experience, and Python, R, and JavaScript; attach up to five publications. Contact Jamal Jokar Arsanjani<br>中文：丹麦奥尔堡大学（哥本哈根校区）智能体 GeoAI 博后：2027 年 1 月 7 日截止，3 月 1 日入职，两年可延。方向是智能体 GeoAI、地理空间基础模型和面向水灾风险的环境数字孪生，与灾害智能体研究高度契合。要求地理信息、遥感、AI 等相关博士，可附五篇代表作<br>
+  https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/997841
+- **RIKEN AIP, Tokyo — Geoinformatics Team (Naoto Yokoya), Postdoc in Multimodal and Agentic AI for Geospatial Intelligence** *(rolling; a mirror lists acceptance until 11 September 2027, unconfirmed on JREC-IN; checked 8 December 2026)* — Builds multimodal and agentic AI for geospatial intelligence under the RIKEN BRIDGE project on geospatial agentic AI for disaster risk management. Asks for a PhD in computer science, machine learning, geoinformatics, or a related field (or one expected before employment) and a strong record at top venues such as CVPR, NeurIPS, or TPAMI; one-year contracts renewable to March 2029, salary from about ¥4 million a year plus allowances<br>中文：日本理化学研究所 AIP 横矢直人地理信息组博后：做面向地理空间智能的多模态与智能体 AI，隶属"地理空间智能体 AI 用于灾害风险管理"项目，方向几乎与 RAY、RAPID 一致。滚动招聘，要求顶会顶刊论文，年薪约 400 万日元起<br>
+  https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126090916&ln=1
 - **Columbia University, Data Science Institute — Postdoctoral Fellows Program (2027–2029)** *(closed 1 December 2026; watch for the 2028 cohort call next autumn)* — Two-year, in-person fellowship for researchers advancing data science and AI across disciplines; strong GeoAI alignment through the **Smart Cities** and **AI for Science and Engineering** centers. Applicants should select two participating centers and may identify 2–5 potential faculty mentors. Eligibility: PhD awarded, with degree conferral within three years; annual salary is **$90,000**, with research and IT allowances and housing support (subject to availability). Fellows start 1 September 2027
   https://datascience.columbia.edu/postdoctoral-fellows-program
 - **Cornell University, School of Civil & Environmental Engineering — Postdoctoral Associate** *(current opening)* — One-year postdoctoral position, with possible renewal for a total of two years, developing computational models of escalating regional hurricane disaster risk, multi-stakeholder interactions, insurance markets, and public-policy interventions; applications are reviewed immediately until the position is filled

@@ -11,6 +11,7 @@
 | # | Section | 内容 | Entries |
 |---|---|---|---|
 | 1 | [Big Tech AI/ML Research Internships](#1-big-tech-aiml-research-internships) | 大厂 AI 研究实习入口（Google DeepMind、Microsoft、NVIDIA 等） | 10 |
+| 1b | [United States: Current AI Research Openings for a 2027 PhD](#1b-united-states-current-ai-research-openings-for-a-2027-phd) | 美国 AI 研究岗当前机会（Google Earth AI、Amazon 博后等），附 STEM OPT 提醒 | 6 |
 | 2 | [Companies in the United States](#2-companies-in-the-united-states) | 美国的 GeoAI、空间智能和气候风险公司 | 13 |
 | 3 | [Companies in China](#3-companies-in-china) | 中国的空间智能、遥感和基础模型公司 | 5 |
 | 4 | [China: Top-PhD Hiring Programs and Industry Labs](#4-china-top-phd-hiring-programs-and-industry-labs) | 中国头部企业顶尖博士校招计划和产业研究院 | 14 |
@@ -97,6 +98,21 @@ Entry points for research internships and student-researcher roles at large AI l
 | Adobe Research | ML, computer vision, generative AI, HCI | https://research.adobe.com/ |
 
 How to apply as a student: reproduce a published method, build one project that answers a specific research question, and keep your CV, GitHub, and project documentation ready before contacting labs.
+
+## 1b. United States: Current AI Research Openings for a 2027 PhD
+
+*美国 AI 研究岗的当前机会，面向 2027 年毕业的博士（2026 年 12 月 8 日核查；多为第三方转载，投之前去官网确认）。*
+
+Openings found on 8 December 2026. Most were read on job aggregators, so confirm each on the employer's own site. For an F-1 graduate, check whether the degree's CIP code on the I-20 is STEM-designated before relying on the 24-month STEM OPT extension; Geographic Information Science and Cartography (45.0702) is on the STEM list, while plain Geography (45.0701) is not.
+
+| Employer and Role / 公司与岗位 | Direction / 方向 | Status / 状态 |
+| --- | --- | --- |
+| Google, Research Scientist, Earth AI (Mountain View) | Geospatial foundation models and agents; training and tuning Gemini models for geospatial reasoning. Asks for a quantitative PhD, publications, and about two years leading a research agenda; geospatial data experience preferred | Posted September to October 2026 on aggregators; reported pay $141k–$252k. [Google Careers](https://www.google.com/about/careers/applications/jobs/results/?q=Earth%20AI) |
+| Amazon Postdoctoral Science Program | One-year industry postdocs, PhD within two years of the start; areas include computer vision, machine learning, and agentic AI (an "Agentic AI" postdoc was listed in 2026) | Rolling; contact postdoc-interest@amazon.com. [Program](https://www.amazon.science/postdoctoral-science-program) |
+| Niantic Spatial, Research Scientist (Embodied AI; 3D Reconstruction) | Spatial representations for embodied AI and the Large Geospatial Model; geospatial visual localization | London roles posted September to October 2026 with visa sponsorship; the embodied-AI role closed 11 November. Watch for US roles. [Careers](https://jobs.ashbyhq.com/niantic-spatial) |
+| Microsoft AI for Good Lab, Senior Research Scientist (ML, Geospatial AI) | Geospatial ML for disaster early warning, food and water security, conservation | A Nairobi post was listed through 22 December 2026; the Redmond and Strasbourg post may be from 2025. [Microsoft Careers](https://jobs.careers.microsoft.com/global/en/search?q=AI%20for%20Good) |
+| NVIDIA, Earth-2 | Scientific ML for weather and climate digital twins (engineering track) | Listed in February 2026; check current requisitions. [NVIDIA Jobs](https://jobs.nvidia.com/) |
+| 2027 AI new-grad list (speedyapply) | Daily-updated list of 2027 AI/ML new-grad and internship postings | [GitHub](https://github.com/speedyapply/2027-AI-College-Jobs) |
 
 ---
 

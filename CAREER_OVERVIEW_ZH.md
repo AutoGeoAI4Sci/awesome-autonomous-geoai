@@ -19,7 +19,9 @@
 
 | 机构 / 项目 | 为什么值得投 | 时间 |
 | --- | --- | --- |
-| Schmidt AI in Science Postdoc（芝大、密歇根、UCSD、康奈尔等 9 校） | 专门招**非 CS 博士**把 AI 带进本领域，地理博士正对口 | 各校内部截止不同，多在秋冬 |
+| **Stanford SAIL 博后** | 全 AI 方向，只要求博士学位，不限专业；两年 | **2027-01-04 开始审**，推荐信 01-10 |
+| **多伦多大学 DSI 博后** | 数据科学项目，需两位不同学科导师；6.3 万加元 | **2027-01-22** |
+| Schmidt AI in Science Postdoc（芝大、密歇根、UCSD、康奈尔等 9 校） | 专门招**非 CS 博士**把 AI 带进本领域，地理博士正对口 | 2027 届已截止（UCSD 10 月、密歇根 11 月），下一轮明年秋季 |
 | Harvard Kempner Research Fellowship | 独立 fellowship，给经费和算力；AI 应用到科学数据也算 | 每年秋季 |
 | Princeton PLI AI Postdoc | 有 GPU 集群；方向含多模态、科学数据、AI 安全 | 每年秋冬 |
 | Stanford HAI / Stanford Data Science | HAI 收跨界的"以人为本 AI"题目 | 每年秋冬 |
@@ -51,6 +53,8 @@
 
 | 机构 / 项目 | 为什么值得投 | 时间 |
 | --- | --- | --- |
+| **奥尔堡大学（哥本哈根）智能体 GeoAI 博后** | 智能体 GeoAI、地理基础模型、水灾数字孪生，**和 RAY / RAPID 最对口** | **2027-01-07 截止**，3 月入职 |
+| **理化学研究所 AIP 横矢直人组（东京）** | 地理空间多模态与智能体 AI，用于灾害风险管理；要求顶会顶刊 | 滚动，据转载到 2027-09 |
 | Cornell 土木环境工程 博后 | 区域飓风灾害风险建模，灾害韧性正对口 | **正在招，随到随审** |
 | USGS Mendenhall Fellowship | USGS 旗舰博后，题目常含遥感、自然灾害、机器学习 | 每年秋季 |
 | NASA NPP | JPL、Goddard 等中心的地球科学与遥感 | 一年三轮 |
@@ -82,10 +86,13 @@
 
 ## 3A. AI 岗位 · 美国
 
-清单里**美国 AI 全职岗位基本没有收录**，只有大厂研究入口和企业博后。这是目前最大的空白，需要单独补一轮。
+2026-12-08 补了一轮，见 [1b 美国 AI 研究岗](INDUSTRY_OPPORTUNITIES.md#1b-united-states-current-ai-research-openings-for-a-2027-phd)。F-1 毕业生先看 I-20 上的 CIP 代码：GIScience and Cartography（45.0702）属 STEM，可延 OPT；纯 Geography（45.0701）不属。
 
 | 入口 | 说明 |
 | --- | --- |
+| **Google Research Scientist, Earth AI** | 地理基础模型和智能体、Gemini 地理推理，最对口；要求约两年独立研究经历，偏 reach |
+| **Amazon Postdoctoral Science Program** | 一年企业博后，含视觉和智能体方向，滚动 |
+| Niantic Spatial、Microsoft AI for Good、NVIDIA Earth-2 | 大地理模型与视觉定位；灾害预警的地理 ML；天气气候数字孪生 |
 | Google DeepMind / Google Research、Microsoft Research、NVIDIA、Amazon Science、IBM Research、Adobe Research | 研究岗入口，见 [Big Tech](INDUSTRY_OPPORTUNITIES.md#1-big-tech-aiml-research-internships) |
 | Snap（Spectacles、AR、可穿戴 AI） | 视觉 + AR，见 [Snap](INDUSTRY_OPPORTUNITIES.md#snap-inc) |
 | MSR 博后、Amazon Postdoc、Ai2、ExxonMobil 三维数据可解释 AI 博后 | 企业博后，常作为进工业界的跳板，见 1A |
@@ -162,10 +169,13 @@
 
 | 时间 | 事项 | 线 |
 | --- | --- | --- |
-| 现在 | Cornell 飓风风险博后（随到随审）；NUS Schmidt AI in Science 校内截止在 12 月初 | Geo 博后 |
+| 现在 | Cornell 飓风风险博后（随到随审）；NUS Schmidt AI in Science 校内截止在 12 月初；Amazon 博后、RIKEN AIP（滚动） | Geo / AI 博后 |
+| 2026-12-11 | 约翰霍普金斯 DSAI（第三方报道，待核实） | AI 博后 |
 | 2026-12-30 | 港大 iEarth | Geo 博后 |
 | 2026-12-31 | 港中大（深圳）GeoAI；北大 AI+X；港大 Junshi Xu 组；港中大（深圳）林天麟机器人博后；小米 2027 届 | Geo / AI 博后，AI 岗位 |
-| 2027-01 | 北大博雅；港大 Jun Ma 组（01-31） | 资助，Geo 博后 |
+| 2027-01-04 | Stanford SAIL 博后开始审（推荐信 01-10） | AI 博后 |
+| 2027-01-07 | 奥尔堡大学智能体 GeoAI 博后 | Geo 博后 |
+| 2027-01 | 北大博雅；多伦多 DSI（01-22）；港大 Jun Ma 组（01-31） | 资助，AI / Geo 博后 |
 | 2027-02 | 博新计划；上海纽约大学（02-12）；春招开始（字节 2 月初，美团、蚂蚁 3 月初） | 资助，AI 岗位 |
 | 2027-03 | 清华水木；春招高峰 | 资助，岗位 |
 | 2027-04-30 | 拼多多云弧 | AI 岗位 |
