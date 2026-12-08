@@ -68,7 +68,7 @@ Closed this cycle / 本轮已截止: Columbia DSI (1 December 2026), Singapore N
 - **University of Toronto Data Sciences Institute — Postdoctoral Fellowship** *(2027 call; candidate deadline 22 January 2027, supervisor and referee deadline 29 January 2027; the page also shows a stale "passed" banner, so confirm with awards.dsi@utoronto.ca)* — One-year fellowship of CDN $63,000 plus benefits for a data-science project with two co-supervisors from complementary disciplines; start between 1 May and 1 December of the award year; no field restriction stated<br>中文：多伦多大学数据科学研究所博后：2027 年 1 月 22 日截止（导师和推荐人 1 月 29 日）；一年 6.3 万加元，需要两位不同学科的合作导师，不限专业。页面顶部仍有"已截止"的旧横幅，申请前发邮件确认<br>
   https://datasciences.utoronto.ca/postdoctoral-fellowship/
 - **Johns Hopkins Data Science and AI Institute (DSAI) — 2027 Cohort** *(aggregators report a 11 December 2026 deadline for a fall 2027 start; not confirmed on the official page)* — See the full entry below; check the institute page immediately if interested<br>中文：约翰霍普金斯 DSAI 博后 2027 届：第三方页面写 2026 年 12 月 11 日截止，未在官方页核实，有意请立刻查看<br>
-  https://ai.jhu.edu/postdoctoral-fellowship-program/
+  https://ai.jhu.edu/
 - **CSPhD.org PhD / RA / Postdoc Board (博士栈机会看板)** — Live, filterable board of PhD, RA, and postdoc openings across CS and AI groups worldwide (hundreds of listings from 200+ schools, continuously updated); filter by the **Postdoc** type to surface AI/ML postdoc openings  
   https://csphd.org/board.html
 - **CRA/NSF Computing Innovation Fellows (CIFellows)** — Computing-community postdoc program run by the Computing Research Association with NSF support  
