@@ -11,19 +11,299 @@
 | # | Section | 内容 | Entries |
 |---|---|---|---|
 | 1 | [Big Tech AI/ML Research Internships](#1-big-tech-aiml-research-internships) | 大厂 AI 研究实习入口（Google DeepMind、Microsoft、NVIDIA 等） | 10 |
-| 1b | [United States: Current AI Research Openings for a 2027 PhD](#1b-united-states-current-ai-research-openings-for-a-2027-phd) | 美国 AI 研究岗当前机会（Google Earth AI、Amazon 博后等），附 STEM OPT 提醒 | 6 |
-| 2 | [Companies in the United States](#2-companies-in-the-united-states) | 美国的 GeoAI、空间智能和气候风险公司 | 13 |
-| 3 | [Companies in China](#3-companies-in-china) | 中国的空间智能、遥感和基础模型公司 | 5 |
-| 4 | [China: Top-PhD Hiring Programs and Industry Labs](#4-china-top-phd-hiring-programs-and-industry-labs) | 中国头部企业顶尖博士校招计划和产业研究院 | 14 |
-| 4b | [China: Full-Time AI Roles in Five Cities (Fall 2027 Start)](#4b-china-full-time-ai-roles-in-five-cities-fall-2027-start) | 北上广深杭全职 AI 岗位（2027 届、秋季入职），含春招观察表和毕业窗口 | 72 |
-| 5 | [Companies in Europe, Canada, Japan, and Remote](#5-companies-in-europe-canada-japan-and-remote) | 欧洲、加拿大、日本及远程团队 | 9 |
-| 6 | [Research Institutes and Fellowship Programs](#6-research-institutes-and-fellowship-programs) | 研究机构实习和培训项目（美国为主） | 5 |
-| 7 | [Reality Capture and Spatial Computing Company Map](#7-reality-capture-and-spatial-computing-company-map) | 实景采集、三维重建和空间计算公司图谱 | 26 |
-| 8 | [PhD and Academic Career Resources](#8-phd-and-academic-career-resources) | 博士生职业资源 | 1 |
+| 2 | [United States: Current AI Research Openings for a 2027 PhD](#2-united-states-current-ai-research-openings-for-a-2027-phd) | 美国 AI 研究岗当前机会（Google Earth AI、Amazon 博后等），附 STEM OPT 提醒 | 6 |
+| 3 | [China: Top-PhD Hiring Programs and Industry Labs](#3-china-top-phd-hiring-programs-and-industry-labs) | 中国头部企业顶尖博士校招计划和产业研究院 | 14 |
+| 4 | [China: Full-Time AI Roles in Five Cities (Fall 2027 Start)](#4-china-full-time-ai-roles-in-five-cities-fall-2027-start) | 北上广深杭全职 AI 岗位（2027 届、秋季入职），含春招观察表和毕业窗口 | 72 |
+| 5 | [PhD and Academic Career Resources](#5-phd-and-academic-career-resources) | 博士生职业资源 | 1 |
+| | **Geo line (fallback) / Geo 线（保底）** | [Company index / 公司索引](#company-index--公司索引) | |
+| 6 | [Companies in the United States](#6-companies-in-the-united-states) | 美国的 GeoAI、空间智能和气候风险公司 | 13 |
+| 7 | [Companies in China](#7-companies-in-china) | 中国的空间智能、遥感和基础模型公司 | 5 |
+| 8 | [Companies in Europe, Canada, Japan, and Remote](#8-companies-in-europe-canada-japan-and-remote) | 欧洲、加拿大、日本及远程团队 | 9 |
+| 9 | [Research Institutes and Fellowship Programs](#9-research-institutes-and-fellowship-programs) | 研究机构实习和培训项目（美国为主） | 5 |
+| 10 | [Reality Capture and Spatial Computing Company Map](#10-reality-capture-and-spatial-computing-company-map) | 实景采集、三维重建和空间计算公司图谱 | 26 |
+
+---
+
+## 1. Big Tech AI/ML Research Internships
+
+
+Entry points for research internships and student-researcher roles at large AI labs. Links were resolved from LinkedIn short URLs and checked on 2026-10-16. Some programs accept undergraduates; many research roles are limited to MS/PhD students, so check each posting's eligibility.
+
+| Organization | Program / Page | Link |
+|---|---|---|
+| Google DeepMind | Student Researcher Program (BS/MS/PhD research roles across AI, ML, CS) | https://deepmind.google/student-researcher-program/ |
+| Google Research | Research areas, publications, and research careers | https://research.google/ · https://research.google/careers/ |
+| Microsoft Research | Research careers and internships | https://www.microsoft.com/en-us/research/careers/ |
+| Microsoft | Student and early-career roles | https://careers.microsoft.com/v2/global/en/students |
+| NVIDIA | Job search (deep learning, computer vision, GPU computing, AI systems) | https://jobs.nvidia.com/ |
+| NVIDIA | University recruiting | https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/ |
+| Amazon Science | Research in ML, NLP, robotics, and more | https://www.amazon.science/ |
+| Amazon | Student internships (software, science, technical roles) | https://www.amazon.jobs/content/en/career-programs/university/internships-for-students/ |
+| IBM Research | AI, trustworthy computing, emerging technologies | https://research.ibm.com/ · https://www.ibm.com/careers/internships |
+| Adobe Research | ML, computer vision, generative AI, HCI | https://research.adobe.com/ |
+
+How to apply as a student: reproduce a published method, build one project that answers a specific research question, and keep your CV, GitHub, and project documentation ready before contacting labs.
+
+---
+
+## 2. United States: Current AI Research Openings for a 2027 PhD
+
+*美国 AI 研究岗的当前机会，面向 2027 年毕业的博士（2026 年 12 月 8 日核查；多为第三方转载，投之前去官网确认）。*
+
+Openings found on 8 December 2026. Most were read on job aggregators, so confirm each on the employer's own site. For an F-1 graduate, check whether the degree's CIP code on the I-20 is STEM-designated before relying on the 24-month STEM OPT extension; Geographic Information Science and Cartography (45.0702) is on the STEM list, while plain Geography (45.0701) is not.
+
+| Employer and Role / 公司与岗位 | Direction / 方向 | Status / 状态 |
+| --- | --- | --- |
+| Google, Research Scientist, Earth AI (Mountain View) | Geospatial foundation models and agents; training and tuning Gemini models for geospatial reasoning. Asks for a quantitative PhD, publications, and about two years leading a research agenda; geospatial data experience preferred | Posted September to October 2026 on aggregators; reported pay $141k–$252k. [Google Careers](https://www.google.com/about/careers/applications/jobs/results/?q=Earth%20AI) |
+| Amazon Postdoctoral Science Program | One-year industry postdocs, PhD within two years of the start; areas include computer vision, machine learning, and agentic AI (an "Agentic AI" postdoc was listed in 2026) | Rolling; contact postdoc-interest@amazon.com. [Program](https://www.amazon.science/postdoctoral-science-program) |
+| Niantic Spatial, Research Scientist (Embodied AI; 3D Reconstruction) | Spatial representations for embodied AI and the Large Geospatial Model; geospatial visual localization | London roles posted September to October 2026 with visa sponsorship; the embodied-AI role closed 11 November. Watch for US roles. [Careers](https://jobs.ashbyhq.com/niantic-spatial) |
+| Microsoft AI for Good Lab, Senior Research Scientist (ML, Geospatial AI) | Geospatial ML for disaster early warning, food and water security, conservation | A Nairobi post was listed through 22 December 2026; the Redmond and Strasbourg post may be from 2025. [Microsoft Careers](https://jobs.careers.microsoft.com/global/en/search?q=AI%20for%20Good) |
+| NVIDIA, Earth-2 | Scientific ML for weather and climate digital twins (engineering track) | Listed in February 2026; check current requisitions. [NVIDIA Jobs](https://jobs.nvidia.com/) |
+| 2027 AI new-grad list (speedyapply) | Daily-updated list of 2027 AI/ML new-grad and internship postings | [GitHub](https://github.com/speedyapply/2027-AI-College-Jobs) |
+
+---
+
+## 3. China: Top-PhD Hiring Programs and Industry Labs
+
+### Industry Top-PhD Hiring Programs (Not Postdocs) / 企业顶尖博士校招计划（非博士后）
+
+*Major Chinese tech companies run formal postdoctoral workstations, but none currently advertises a postdoc intake. For a 2027 PhD the real industry entry is each company's named top-talent campus program, which recruits through the class-of-2027 hiring cycle and reportedly pays around ¥1M or more for top PhDs.*
+
+*国内头部科技公司虽设有博士后工作站，但目前均未发布博后招收信息。对 2027 届博士而言，真正的产业入口是各公司的顶尖人才校招计划，按 2027 届校招流程招聘，顶尖博士年薪据报道约百万元以上。*
+
+- **ByteDance Seed — 2027 Foundation Model Campus Recruitment (replaces Top Seed)** *(open now; graduates September 2026 to August 2027)* — About 100 hires across six areas including vision and multimodal intelligence and embodied AI, in Beijing, Shanghai, Shenzhen, Hangzhou, and overseas sites<br>中文：字节跳动 Seed 2027 届大模型人才校招（取代 Top Seed）：约 100 个名额，覆盖视觉与多模态智能、具身智能等六大方向，工作地包括北京、上海、深圳、杭州及海外；面向 2026 年 9 月至 2027 年 8 月毕业生<br>
+  https://seed.bytedance.com/zh/seedearlycareer
+- **Alibaba / AMap — AliStar and top-talent campus tracks** *(open now; graduates November 2026 to October 2027)* — The closest industry match for GeoAI: AMap now positions itself around spatial intelligence and launched a spatial-intelligence AI platform in 2026 (Beijing and Hangzhou)<br>中文：阿里巴巴 / 高德地图"阿里星"等顶尖人才校招：与 GeoAI 最贴近的产业方向，高德正以"空间智能"为核心定位，并于 2026 年发布空间智能 AI 平台（北京、杭州）<br>
+  https://talent.alibaba.com/campus/home
+- **Tencent Qingyun Program 2027** *(graduates January 2026 to December 2027; topics still listed on 28 November 2026)* — Six tracks including multimodal and vision, and agents and reinforcement learning, in Shenzhen, Beijing, Shanghai, Guangzhou, and Hangzhou; topic titles are in [section 4](#shenzhen-深圳)<br>中文：腾讯青云计划 2027：面向 2026 年 1 月至 2027 年 12 月毕业生，六大方向，含多模态与视觉、智能体与强化学习，工作地为深圳、北京、上海、广州、杭州；2026 年 11 月 28 日课题仍在官网列出，具体课题见 4b 节<br>
+  https://join.qq.com/qingyun.html
+- **Baidu AIDU Program 2027** *(graduates September 2026 to August 2027; AIDU postings still listed on the official site on 28 November 2026)* — Multimodal models, agents, and autonomous driving, with Apollo hiring world-model and vision-language-model architects (Beijing); posting codes are in [section 4](#beijing-北京)<br>中文：百度 AIDU 计划 2027：面向 2026 年 9 月至 2027 年 8 月毕业生，多模态、智能体与自动驾驶，Apollo 在招世界模型与视觉语言模型架构师（北京）；2026 年 11 月 28 日官网仍列出 AIDU 岗位，岗位编号见 4b 节<br>
+  https://talent.baidu.com/jobs/
+- **Ant Group Plan A** *(elite AI researcher track for master's and PhD graduates)* — Hangzhou and Shanghai<br>中文：蚂蚁集团 Plan A：面向硕博毕业生的顶尖 AI 研究人才通道，工作地为杭州、上海<br>
+  https://talent.antgroup.com
+- **Kuaishou 快Star Top Tech-Talent Program** *(year-round; graduates January 2025 to October 2027; 2027 autumn drive opened 12 August 2026)* — Large models, audio and video, visual chain-of-thought reasoning, and unified multimodal generation (Beijing)<br>中文：快手"快Star"顶尖技术人才计划：常年开放，面向 2025 年 1 月至 2027 年 10 月毕业生；方向含大模型、音视频、视觉思维链推理与统一多模态生成（北京）<br>
+  https://campus.kuaishou.cn
+- **Meituan 2027 Campus Hiring and Beidou Program (北斗计划)** *(campus drive opened 17 August 2026 for graduates November 2026 to October 2027; news reports in March 2026 say the Beidou program recruits all year)* — Foundation models, autonomous driving, drones, and embodied intelligence (Beijing, Shanghai, Shenzhen, Guangzhou, Hong Kong)<br>中文：美团 2027 届校招与北斗计划：2026 年 8 月 17 日启动，面向 2026 年 11 月至 2027 年 10 月毕业生；方向含大模型、自动驾驶、无人机与具身智能；据 2026 年 3 月报道，北斗计划全年开放<br>
+  https://zhaopin.meituan.com/web/campus
+- **DJI 2027 Campus Program** *(opened 25 June 2026; open until filled)* — Vision and perception algorithms for drones and robotics (Shenzhen)<br>中文：大疆 2027 届校招：2026 年 6 月 25 日开放，招满即止；无人机与机器人视觉感知算法（深圳）<br>
+  https://careers.dji.com/zh-CN/campus
+- **JD TGT Top Young Tech-Talent Program (京东 TGT)** *(graduates October 2024 to September 2027; early window closed July 2026, verify the current window)* — Image algorithms, robotics, and medical AI (Beijing, Shanghai, Shenzhen)<br>中文：京东 TGT 顶尖青年技术天才计划：面向 2024 年 10 月至 2027 年 9 月毕业生，提前批已于 2026 年 7 月截止，当前窗口待确认；方向含图像算法、机器人与医疗 AI<br>
+  https://campus.jd.com
+- **Huawei Genius Youth (天才少年 / TopMinds)** *(rolling; verify 2027 topics)* — Past challenge topics include intelligent imaging and world models; a Hong Kong recruiting session on multimodal models is reported for January 2027 (Shenzhen and other sites)<br>中文：华为"天才少年"：滚动招聘，往年课题含智能成像与世界模型；据报道 2027 年 1 月将在香港举办多模态大模型专场，2027 年课题待确认<br>
+  https://career.huawei.com/cn/young-genius
+
+### Industry Research Labs / 产业研究院
+
+- **Microsoft Research Asia (MSRA)** *(full-time researcher roles posted August–October 2026)* — Vision and multimodal foundation models, computer vision with human–computer interaction, multimodal and embodied AI, and physical AI and robotics (Beijing, Shanghai)<br>中文：微软亚洲研究院：2026 年 8–10 月发布全职研究员岗位，方向含视觉与多模态基础模型、计算机视觉与人机交互、多模态与具身智能、物理 AI 与机器人（北京、上海）<br>
+  https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/opportunities/
+- **IDEA Research — Computer Vision and Robotics Research Center** *(full-time and postdoc positions listed; verify intake)* — Computer vision, multimodal models, 3D vision, and embodied AI under Harry Shum's Shenzhen institute<br>中文：粤港澳大湾区数字经济研究院（IDEA）计算机视觉与机器人研究中心：计算机视觉、多模态、三维视觉与具身智能，招聘页列有全职与博士后岗位，招收情况待确认（深圳）<br>
+  https://www.idea.edu.cn/research/cvr.html · https://idea.zhiye.com/
+
+### Monitor for Industry AI Openings / 持续观察：企业 AI 平台
+
+- **Tencent AI Lab** *(research platform; monitor current openings)* — Computer vision, machine learning, generative learning, graph learning, reinforcement learning, and multimodal content AI; potentially valuable for product-oriented AI experience, but a current postdoctoral route is not clearly advertised<br>中文：计算机视觉、机器学习、生成学习、图学习、强化学习和多模态内容 AI；产品化经验价值较高，但当前未看到明确的博士后通道<br>
+  https://ailab.tencent.com/
+- **Alibaba DAMO Academy** *(monitor only; no open roles shown on the current page)* — A major industry AI research platform with computer vision, multimodal models, intelligent decision-making, and spatial-computing applications, but the current official off-campus page reports no open positions<br>中文：头部产业 AI 研究平台，覆盖计算机视觉、多模态模型、智能决策和空间计算应用；当前官方社会招聘页面显示暂无在招岗位，建议持续观察<br>
+  https://joindamo.alibaba.com/off-campus/position-list
+
+[↑ Contents](#contents)
+
+---
+
+## 4. China: Full-Time AI Roles in Five Cities (Fall 2027 Start)
+
+*北京、上海、广州、深圳、杭州的全职 AI 岗位，面向 2027 年夏季毕业、秋季入职的博士。按工作地点分表，方向以多模态视觉、生成式视觉、智能体与评测、空间智能和遥感为主。实习和博士后不在本节范围内（博士后见 [POSTDOC_OPPORTUNITIES.md](POSTDOC_OPPORTUNITIES.md)）。*
+
+This section lists full-time roles for a PhD who graduates in summer 2027 and starts work that fall. It covers three hiring channels: the class-of-2027 campus drive (2027届校招), the named top-talent programs in [section 3](#3-china-top-phd-hiring-programs-and-industry-labs), and experienced-hire postings that accept a new PhD. Sources were checked on **28 November 2026**, when the autumn drive was ending. Read it as a map of where to look in the spring round (February to April 2027), since most individual postings will have changed by then.
+
+**How each row was checked / 核实标记**
+
+- **[O]** The employer's own careers page, or the job data that page loads, was read on 28 November 2026.
+- **[R]** Only a repost of the employer's notice or a news article was readable. Confirm on the official portal before applying.
+- "Listed" means the posting was still shown on the portal that day. No portal showed a closing date unless the row gives one.
+- "Window" is the graduation window the employer states for the class of 2027. For graduates of overseas universities, Alibaba and Li Auto state that the date on the degree certificate counts.
+
+[Spring Watch](#spring-2027-watch--春招观察) · [Windows](#graduation-windows--毕业窗口) · [Beijing 北京](#beijing-北京) · [Shanghai 上海](#shanghai-上海) · [Guangzhou 广州](#guangzhou-广州) · [Shenzhen 深圳](#shenzhen-深圳) · [Hangzhou 杭州](#hangzhou-杭州) · [Gaps](#gaps-and-cautions--空白与提醒)
+
+### Spring 2027 Watch / 春招观察
+
+*截至 2026 年 11 月 28 日，没有任何公司公布 2027 年春招日期。下表用 2026 年春招的实际情况作参照。*
+
+No employer had announced a spring 2027 date by 28 November 2026. The table uses what each employer did in spring 2026 as the guide. Rows are limited to employers with a sourced record.
+
+| Employer / 公司 | Spring 2026 Record / 2026 年春招 | What to Check in February to April 2027 / 2027 年 2–4 月看什么 |
+| --- | --- | --- |
+| ByteDance 字节跳动 | Full-time round for the graduating class, published 5 February 2026, applications to 31 May, algorithm roles included [R] | [Campus portal](https://jobs.bytedance.com/campus) from the first week of February. WeChat: 字节跳动招聘 |
+| ByteDance Seed | No spring backfill found. Seed opened hiring for the next class on 1 April 2026 | [Seed early career](https://seed.bytedance.com/zh/seedearlycareer); the 2027 channel was live with no deadline on 28 November [O] |
+| Meituan 美团 | Spring round launched 2 March 2026 and backfilled the graduating class. News reports say the 北斗 program recruits all year [R] | [Campus portal](https://zhaopin.meituan.com/web/campus) and [北斗](https://zhaopin.meituan.com/web/beidouprogram). WeChat: 美团招聘 |
+| Ant Group 蚂蚁集团 | Spring round announced 10 March 2026: 85% technical roles, more than 70% AI-related, AI research included [R] | [Campus portal](https://talent.antgroup.com/campus) in early March |
+| Alibaba 阿里巴巴 | No group-wide spring launch. Alibaba Cloud and other units started separately in late February 2026 [R] | [Campus portal](https://campus-talent.alibaba.com), filtered by business unit. WeChat: 阿里巴巴集团招聘, 高德地图招聘 |
+| Tencent 腾讯 | The March 2026 drive was for interns of the next class, not a backfill of the graduating class [R] | Whether the 2027 postings on [join.qq.com](https://join.qq.com) are still listed; the window runs to December 2027 graduates |
+| Baidu 百度 | Spring 2026 was intern-led [R] | Whether the AIDU and campus postings on the [official list](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) are still listed. WeChat: 百度招聘 |
+| Kuaishou 快手 | Not found | 快Star is described as open all year, for degrees from January 2025 to October 2027 [R]: [campus portal](https://campus.kuaishou.cn) |
+| DJI 大疆 | Not found | The 2027 program has no deadline and closes when filled [O]: [campus page](https://careers.dji.com/zh-CN/campus) |
+| Huawei 华为 | Not found | [Campus portal](https://career.huawei.com/reccampportal/portal5/index.html); the window for overseas graduates and PhDs runs to 31 December 2027 [R] |
+| Xiaomi 小米 | A hiring drive on 30 March 2026 covered a top-talent track and the graduating class [R] | [Campus portal](https://xiaomi.jobs.f.mioffice.cn/campus/); the 2027 window is reported to close on 31 December 2026 [R]. WeChat: 小米招聘 |
+| Rolling employers / 滚动招聘 | Shanghai AI Laboratory, StepFun (listed to 1 July 2027), Pinduoduo 云弧 (listed to 30 April 2027), MiniMax Top Talent (year-round), Hikvision (until filled), Microsoft Research Asia (requisitions through the year) | See the city tables below |
+
+### Graduation Windows / 毕业窗口
+
+*2027 年 8 月取得学位，在下表前三类公司都属于 2027 届；少数自动驾驶和电商公司的窗口在 5–7 月截止。*
+
+A degree dated August 2027 falls inside the first three window types. It falls outside the fourth.
+
+| Window / 窗口 | Employers / 公司 | August 2027 Degree / 8 月学位 |
+| --- | --- | --- |
+| September 2026 to August 2027 | ByteDance (Seed and regular), Baidu, Xiaomi, Pinduoduo, StepFun, Bilibili, Horizon, XPeng, Huya, BAAI, Li Auto (regular) | Inside; August is the last eligible month |
+| November 2026 to October 2027 | Alibaba, AMap, Ant Group, Meituan, Kuaishou (regular), Taotian, Cainiao | Inside |
+| January 2026 to December 2027 or wider | Tencent, Huawei (overseas graduates and PhDs), Hikvision, Shanghai AI Laboratory (to September 2028), Kuaishou 快Star (to October 2027), CVTE (to October 2027) | Inside |
+| Ends before August 2027 | WeRide (December 2026 to May 2027), UISEE (to June 2027), Vipshop (to 30 June 2027), vivo (to July 2027), Ping An Technology (to July 2027) | Outside; ask the recruiter or use the experienced-hire channel |
+
+### Beijing 北京
+
+| Employer and Team / 公司与团队 | Roles and Direction / 岗位与方向 | Recruitment / 招聘信息 |
+| --- | --- | --- |
+| Baidu, agent teams / 百度智能体 | 2027AIDU-智能体算法研究员 (J102506), Agent Harness 研发工程师 (J100815), 智能体算法工程师 (J101017). Auditable agent evaluation, sandbox and execution constraints, case replay | [O] Listed. J102506 asks for a PhD in computer science, AI, automation, operations research, or software engineering. [Official list](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) |
+| Baidu, multimodal / 百度多模态 | 2027AIDU-多模态算法工程师 (J99956; Beijing, Shanghai), 多模态算法工程师 (J100765), 计算机视觉算法工程师 (J100771). Vision-language models, diffusion, video and 3D generation | [O] Listed. Top-venue papers are preferred, not required. [Official list](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) |
+| Baidu Apollo / 百度自动驾驶 | 2027AIDU-世界模型架构师 (J99982), 视觉-语言模型架构师 (J99980), 自动驾驶仿真世界模型算法工程师 (J100727). World models, 3DGS scene reconstruction | [O] Listed. J99982 expects papers at robotics or autonomous-driving venues. [Official list](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) |
+| Meituan 北斗 / 美团北斗计划 | 多模态大语言模型算法研究员, 多模态理解后训练与Agent算法研究员 (4534914406), 大模型算法研究员（Agent RL/RAG/多模态技术）(4533253122; Beijing, Shanghai). Multimodal agents and evaluation of factual consistency | [O] for 4534914406, [R] for the others. News reports say 北斗 recruits all year. [Program page](https://zhaopin.meituan.com/web/beidouprogram) |
+| ByteDance Seed / 字节跳动 Seed | Seed 大模型人才校招, six directions. 视觉智能 covers multimodal pretraining, evaluation of image and video models, and multimodal agents | [O] Program page live, no deadline. [Program](https://seed.bytedance.com/zh/seedearlycareer). Agent Harness and agent-safety posts that list Beijing are in the [Shenzhen table](#shenzhen-深圳) |
+| Kuaishou / 快手 | 快Star 顶尖技术人才计划 and the 2027 autumn drive. Large models, audio and video; the Kling video-generation team sits here | [R] 快Star is described as open all year. No posting was read on the official portal. [Portal](https://campus.kuaishou.cn) |
+| DeepSeek / 深度求索 | Agent Harness team, 多模态理解研究员, 预训练 and 后训练研究员. Press reports place the Harness roles in Beijing only | [R] Rolling; the experienced-hire portal also takes new graduates. [Portal](https://app.mokahr.com/social-recruitment/high-flyer/140576#/jobs) |
+| BAAI / 北京智源人工智能研究院 | 智星计划: 模型&智能体评测研究, AI安全研究, 世界模型研究, AI for Science研究; one posting is 研究员(世界模型-评测) | [R] Applications ran 28 July to 26 September 2026. Asks for AI papers at top venues. Recheck in spring. [Portal](https://app.mokahr.com/campus-recruitment/baai/42174#/jobs) |
+| Tencent 青云 / 腾讯青云计划 | Topics that list Beijing: 混元-私人助理类智能体的Harness建设与自进化引擎研究, GUIAgent Bench及数据构建方式研究, ARC Lab-世界模型研究 | [O] Listed. Details are in the [Shenzhen table](#shenzhen-深圳). [Portal](https://join.qq.com) |
+| Xiaomi / 小米 | 2027 global campus drive and a top-talent track (MiMo large model, AI Agents) | [R] Window reported as 10 August to 31 December 2026. [Portal](https://xiaomi.jobs.f.mioffice.cn/campus/) |
+| BIGAI / 北京通用人工智能研究院 | 2027 global campus drive; role list not readable | [O] Notice on the homepage. [Careers](https://www.bigai.ai/career/) |
+| Zhongguancun Institute of AI / 中关村人工智能研究院 | Z-Star 校招计划 for PhDs in AI or a related interdisciplinary field; Applied AI Engineer | [O] Program level, undated. [Recruitment](https://www.zgci.ac.cn/recruitment) |
+| Microsoft Research Asia / 微软亚洲研究院 | Researcher (posted 1 September 2026), Senior Researcher in Physical AI and Robotics (26 October), Senior or Principal Researcher tagged computer vision (31 August). Beijing or Shanghai | [O] Listing read; job pages did not render. No class-year rule. The 2027 campus Researcher call was not found. [Opportunities](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/opportunities/) |
+| SuperMap / 超图软件 | AI智能体开发工程师, 算法工程师. Agents with spatial reasoning that call GIS operations and write spatial SQL on PostGIS; a remote-sensing vision model | [O] Published 9 September 2026, no deadline, class year not named. Remote sensing and GIS are named majors. Engineer level. [Agent role](https://www.supermap.com/zh-cn/a/job/14_5247.html) · [Algorithm role](https://www.supermap.com/zh-cn/a/job/14_5248.html) |
+| AMap (Alibaba) / 高德地图 | 2027 campus drive with 阿里星 and π天才计划: 世界模型, 多模态, AI Agent, 具身智能. Spatial intelligence for maps and navigation | [R] Opened 5 August 2026, no deadline stated. Beijing headquarters and Hangzhou. [Portal](https://talent.amap.com/campus/home) · [Repost](https://campus.niuqizp.com/job-vYm5zMaMn.html) |
+| Siwei Shijing (China Siwei) / 四维世景 | 算法工程师, 数据工程师. Commercial satellite remote-sensing data and applications | [R] Reposted 6 September 2026. Remote sensing, GIS, and surveying are named majors. State-owned aerospace group. [Repost](https://campus.niuqizp.com/job-v8r5aMN5Z.html) |
+
+Recheck in spring: Horizon Robotics (closed 30 October), DiDi 未来精英 (closed in May), Li Auto 理想+ (degrees January 2026 to August 2027), JD TGT, Pony.ai, Zhipu, Moonshot ([careers.kimi.com](https://careers.kimi.com/)), and Galbot.
+
+### Shanghai 上海
+
+| Employer and Team / 公司与团队 | Roles and Direction / 岗位与方向 | Recruitment / 招聘信息 |
+| --- | --- | --- |
+| Shanghai AI Laboratory / 上海人工智能实验室 | Channels: 北极星计划, 校招 and 星启计划, 社会招聘. Direction tags include 安全可信AI, 评测专项, AI for Science, 大模型, 物理智能 ; the Agent Systems Center lists PhD algorithm roles that ask for model or agent evaluation experience (posted 23 September 2026) | [O] The campus FAQ states one graduation window, January 2026 to September 2028, for domestic and overseas graduates. No deadline shown. [Join](https://www.shlab.org.cn/joinus) · [Campus](https://www.shlab.org.cn/joinus/campus) |
+| StepFun / 阶跃星辰 | StepStar 顶尖人才计划 (large models, multimodal, agents) and the 2027 campus drive. Beijing and Shanghai | [R] Listed deadline 1 July 2027. [Repost](https://campus.niuqizp.com/job-vYU5nzt5L.html) |
+| MiniMax / 稀宇科技 | Top Talent Program and 2027 Campus Recruitment. Multimodal foundation models for text, speech, and video | [O] Top Talent is open all year "regardless of graduation date or degree". City not stated on the page. [Careers](https://www.minimax.io/careers) |
+| Pinduoduo / 拼多多 | 云弧计划: 大模型算法工程师, AI Infra研发工程师 | [O] for the 2027 campus program; [R] for the 云弧 roles and the listed window of 8 May 2026 to 30 April 2027. [Campus](https://careers.pddglobalhr.com/campus) |
+| Xiaohongshu / 小红书 | 多模态基础模型算法工程师 (Beijing, Shanghai), Agent/大模型算法工程师 - rednote. The multimodal role includes building domain evaluations | [R] Reposted 21 to 23 November 2026, no deadline. [Position 21008](https://job.xiaohongshu.com/campus/position/21008/apply) · [Position 21936](https://job.xiaohongshu.com/campus/position/21936/apply) |
+| Bilibili / 哔哩哔哩 | 算法工程师（多模态理解方向）【2027届】. The duties center on evaluation benchmarks for video-generation models | [R] Listed window 3 August to 31 December 2026. [Posting](https://jobs.bilibili.com/campus/resume?position=29906) |
+| Hesai / 禾赛科技 | 数据算法工程师 (spatial intelligence, 3D reconstruction, 4D generation), 计算机视觉算法工程师（三维重建方向）. Shanghai and Hangzhou | [R] Early batch closed 31 August 2026. Recheck in spring. [Portal](https://kwh0jtf778.jobs.feishu.cn/229043/) |
+| SenseTime / 商汤科技 | 无限原力 early batch: 模型研究, AI Infra, 模型应用开发. No SenseEarth or remote-sensing posting was found | [R] Closed 13 September 2026. Recheck in spring. [Careers](https://hr.sensetime.com/) |
+| AgiBot / 智元机器人 | 2027 优才计划 (top-talent track): embodied and physical intelligence, for PhDs graduating September 2026 to December 2027. Shanghai, Beijing, Shenzhen | [R] No deadline published; apply early. [Repost](https://www.wondercv.com/xiaozhao/agibot-elite-plan-2027-shanghai-beijing-shenzhen-ph-11529-df2566/) |
+| Momenta | Mstar 顶尖人才计划: 世界模型算法工程师, 端到端大模型算法工程师. Shanghai among five cities | [R] Autumn window reported as 25 July to 25 September 2026. [Repost](https://campus.niuqizp.com/job-vs85znNMz.html) |
+| Shanghai Qi Zhi Institute / 上海期智研究院 | Categories: 高级研究员, 研究员, 工程师 | [O] Category list only, undated. [Join](https://sqz.ac.cn/joinus) |
+| Zhongke Tiansuan / 中科天算 | AI算法工程师（遥感图像多模态方向）, AI Agent工程师, and 天算星计划 for PhDs. On-orbit computing and multimodal models for remote-sensing imagery | [R] Published August 2026 as a joint campus and experienced-hire call. Cities are Shanghai, Beijing, Nanjing, and Hangzhou; the city of each role was not confirmed. [Repost](https://campus.niuqizp.com/job-vlY5zMZM5.html) |
+| Geespace (Geely) / 时空道宇 | 遥感影像算法工程师. AI algorithms for satellite remote-sensing applications | [O] Undated experienced-hire posting, listed under Shanghai. Remote sensing is a named major. Apply by email. [Careers](https://www.geespace.com/join) |
+| Tiankong Zhisuan / 天空智算 | 遥感数据处理工程师 (names ArcGIS, QGIS, and GDAL), AI算法工程师. Space digital twins for satellite internet and low-altitude flight | [R] Posted 16 September 2026, no deadline. A small Fudan spin-off. [Repost](https://campus.niuqizp.com/job-vml5nzzMN.html) |
+| Geosophon / 时空智子大数据 | 2027 autumn drive: 高级算法工程师, 智能体工程师. Spatiotemporal big data; offices in Beijing, Shanghai, Guangzhou, Ningbo, Wuhan | [R] Reposted autumn 2026. [Repost](https://hicv.cn/xiaozhao/geosophon-2025-campus-recruitment-17210-b24adb) |
+
+Posts at other employers that list Shanghai: Baidu J99956 and Meituan 4533253122 ([Beijing table](#beijing-北京)); ByteDance Agent Harness, Tencent 元宝 evaluation, and DJI ([Shenzhen table](#shenzhen-深圳)); Ant Group and Alibaba Cloud ([Hangzhou table](#hangzhou-杭州)). Recheck in spring: NIO (closed 26 October), Horizon Robotics, miHoYo, AgiBot, and Trip.com.
+
+### Guangzhou 广州
+
+*广州的 AI 岗位明显少于其他四城，主力是自动驾驶和腾讯微信。没有查到 2027 届的遥感或 GeoAI 算法岗位。*
+
+| Employer and Team / 公司与团队 | Roles and Direction / 岗位与方向 | Recruitment / 招聘信息 |
+| --- | --- | --- |
+| Tencent (WeChat and other groups) / 腾讯 | 算法-多模态方向 (1282707403120699393), 算法-计算机视觉方向 (1283126465243980800). Pooled roles across business groups, WXG included | [O] Listed for Shenzhen, Beijing, Shanghai, and Guangzhou. Requires C/C++. [Portal](https://join.qq.com) |
+| Pony.ai / 小马智行 | 研发工程师-工程算法模型(27校招). Multimodal perception models, world models for simulation, HD mapping. Beijing, Shanghai, Guangzhou | [O] for the 2027 campus drive, with offers issued from November onward; [R] for the role. [Campus](https://campus.pony.ai) |
+| XPeng / 小鹏汽车 | 探索者计划: 通用智能, 数据智能, 智能机器人. Role titles were not readable | [R] Reposted 6 July 2026, no deadline. [Portal](https://xiaopeng.jobs.feishu.cn/campus) |
+| WeRide / 文远知行 | New Grads 2027 - Algorithm Software Engineer (Beijing/Guangzhou/Shanghai). Perception with VLMs, mapping and localization, simulation with 3D reconstruction | [O] for the careers board; the 2027 posting was read on a job-board preview. Stated window ends May 2027. Expects C++. [Careers](https://www.weride.ai/careers) |
+| ByteDance / 字节跳动 | 多模态应用算法工程师（即梦AI） - 剪映CapCut (7672774472748206389; Shenzhen, Beijing, Guangzhou) | [O] Listed. Seed does not list Guangzhou. [Portal](https://jobs.bytedance.com/campus/position) |
+| Huya / 虎牙 | 多模态视频生成算法工程师, 大模型算法工程师, 图像算法工程师 | [R] Applications closed 31 October. [Portal](https://hr.huya.com) |
+| NetEase Games / 网易游戏 | 人工智能类 in the 2027 campus drive. Guangzhou, Hangzhou, Shanghai | [R] Opened 21 July 2026; reposts disagree on the closing date. [Portal](https://campus.game.163.com) |
+| CVTE / 视源股份 | 算法工程师, with a large-model direction reported for Guangzhou | [R] Notice dated 10 August 2026, no deadline. [Campus](https://campus.cvte.com) |
+| SHEIN / 希音 | 算法 and Agent开发 in the 2027 campus drive | [R] Opened 4 September 2026; postings close as they fill. [Repost](https://campus.niuqizp.com/job-vls5aaCa5.html) |
+| PCI Technology / 佳都科技 | 算法工程师. AI for urban rail and city traffic | [R] Closed 20 October 2026. The company ran a spring drive for the previous class. [Repost](https://campus.niuqizp.com/schedule-7kUYNaL5a.html) |
+| China Southern Power Grid, digital units / 南方电网数字化板块 | No 2027 full-time AI title was readable. Grid inspection imagery and disaster prevention | [R] Autumn batch closed 2 November 2026; no spring notice yet. [Portal](https://zhaopin.csg.cn) |
+| Guangzhou Institute of Geography, GDAS / 广东省科学院广州地理研究所 | 青年创新岗, 青年拔尖岗. Remote sensing and GIS; AI and geography are named disciplines | [R] The notice found is from the 2026 cycle. A public research institute, not a company. [Repost](https://campus.niuqizp.com/job-vly5NLnMM.html) |
+| Hi-Target and South Surveying / 中海达、南方测绘 | SLAM算法工程师, 激光SLAM算法工程师. Sensor fusion and 3DGS reconstruction | [R] Posted September 2026. Listed pay is 10K to 20K per month. [Hi-Target repost](https://campus.niuqizp.com/job-vsU5C5LNN.html) |
+
+Pazhou Lab has posted no research or technical role since 2022; its only 2026 call requires 36 months of work after the PhD ([official page](https://www.pazhoulab.com/rczp/)).
+
+### Shenzhen 深圳
+
+| Employer and Team / 公司与团队 | Roles and Direction / 岗位与方向 | Recruitment / 招聘信息 |
+| --- | --- | --- |
+| Tencent 青云, Hunyuan and Robotics X / 腾讯青云计划 | 混元多模态-3D场景生成算法研究 (1277774706287944727), 面向真实物理世界的多模态大模型研究 (1274481034578500654), 混元基座模型-视觉理解大模型研究, ARC Lab-世界模型研究 | [O] Listed, no deadline. News reports give the window as January 2026 to December 2027. [Portal](https://join.qq.com) · [青云](https://join.qq.com/qingyun.html) |
+| Tencent 青云, agent harness and evaluation / 腾讯青云计划 | 混元-私人助理类智能体的Harness建设与自进化引擎研究 (1289994478656307201), 面向多模态生成的Agent和Harness系统研究 (1279259082272121857), GUIAgent Bench及数据构建方式研究 (1292723595709365260), 元宝-大模型效果评估的自我迭代与自动进化研究 (1291815825879448576), 基于大语言模型的评测轨迹自动追踪与异常根因定位研究 (1277774706287944732) | [O] Listed. Several topics also list Beijing, Shanghai, or Hangzhou. [Portal](https://join.qq.com) |
+| DJI 拓疆者 / 大疆 | 空间智能基础模型算法工程师, 世界模型算法工程师 (controllable generative digital twins, large-scale 3DGS and 4DGS), Agent 智能作业算法工程师. Shenzhen, Shanghai, Beijing | [O] Opened 25 June 2026, no deadline, closes when filled. The published timeline ends in late November. One application per person. [Hot jobs](https://careers.dji.com/zh-CN/campus/hot-jobs) |
+| Meituan 北斗, drones / 美团无人机 | 无人机地图算法工程师 (4535124316): city-scale 3DGS reconstruction from aerial, ground, and satellite imagery, with controllable generation. Also 世界模型算法工程师 (4734984182) and 无人机感知算法工程师 (4534253240). Beijing and Shenzhen | [O] Listed. Surveying and remote sensing is a named major on the map role. The world-model role expects CVPR-class papers. [Campus](https://zhaopin.meituan.com/web/campus) |
+| ByteDance Seed / 字节跳动 Seed | 多模态与世界模型算法研究员 (7622201871269464373), 图片生成算法研究员, 视频生成算法研究员, 多模态Agent算法研究员 | [O] Listed, published 28 March 2026, no deadline. [Portal](https://jobs.bytedance.com/campus/position) |
+| ByteDance, agent harness and safety / 字节跳动 | 豆包大模型Agent Harness算法工程师 - 火山方舟 (7668636414620141877), Agent Harness研发工程师 - Seed (7676057466433521973), Agent效果评测工程师 (7667106823808305413), 智能体安全研究员 (7668586666585917701) | [O] Listed, published July to August 2026. The first harness post states no restriction on major. Several also list Beijing, Shanghai, or Hangzhou. [Portal](https://jobs.bytedance.com/campus/position) |
+| Tencent, regular campus drive / 腾讯校招 | 算法-多模态方向, 算法-计算机视觉方向. The pooled route into CSIG, which houses Tencent Maps and Tencent Cloud | [O] Listed. No campus post exists under the names Tencent Maps, 数字孪生, 遥感, or 空间智能; the three Tencent Maps agent posts on the experienced-hire site ask for five years. [Portal](https://join.qq.com) |
+| IDEA / 粤港澳大湾区数字经济研究院 | 计算机视觉研究员 (J10589), VLA / World Model 研究员 (J10923) | [O] Listed; the vision role was last changed 27 November 2026. Asks for a first-author paper at a top venue. [Portal](https://idea.zhiye.com/) |
+| Peng Cheng Laboratory / 鹏城实验室 | 助理研究员 staff posts: 世界模型训练与微调, 大模型推理与应用, AI for Science研究 | [O] Published 27 May 2026, open-ended, PhD required. [Portal](https://hr.pcl.ac.cn/) |
+| Honor / 荣耀 | PhD-level campus posts: 多模态算法高级工程师, AIGC媒体生成算法高级工程师, 计算机视觉高级工程师 | [O] Published 18 August 2026; listed end date 6 December 2026. The multimodal post is limited to Chinese nationals. [Careers](https://www.honor.com/cn/career/) |
+| XGRIDS / 其域创新 | 三维重建算法工程师, SLAM算法工程师. Large-scene and real-time reconstruction with 3DGS | [O] for the experienced-hire posts; [R] for the 2027 campus batch, which closed 1 October 2026. Expects strong C++. [Portal](https://pecivkvtit.jobs.feishu.cn/index) |
+| Autel Robotics / 道通智能 | 世界模型算法工程师 (includes panorama generation), VLN算法工程师, Agent算法工程师 | [O] Experienced-hire posts published August 2025; confirm they are still live. [Portal](https://iwpirwbutbu.jobs.feishu.cn/index) |
+| AIRS / 深圳市人工智能与机器人研究院 | SLAM算法研究员/工程师 (J10578), 具身智能算法研究员/工程师（VLA） | [O] Listed. Surveying is a named major. Most posts on the portal are postdocs. [Portal](https://airs.zhiye.com/) |
+| Ping An Technology and Ping An P&C / 平安科技、平安产险 | 算法工程师（视觉） in the campus drive. Ping An P&C runs the 鹰眼 disaster-risk platform, but no posting names that team | [R] Campus window 24 August to 24 October 2026. Contact the disaster-risk team directly. [Portal](https://campus.pingan.com/tech/position) |
+| Zhuoyu (formerly DJI Automotive) / 卓驭 | 多模态大模型数据与评测算法工程师, 多模态大模型预训练算法工程师 | [R] Applications from 15 July 2026, likely closed. [Repost](https://campus.niuqizp.com/schedule-7kwU5MLMt.html) |
+| Insta360 / 影石 | The campus portal lists internships only | [O] 148 posts on 28 November 2026, none full-time. Recheck in spring. [Campus](https://arashivision.jobs.feishu.cn/campus/) |
+
+Recheck in spring: Huawei (the ICT window closed 17 October), DeepRoute.ai (closed 15 September), OPPO, SF Technology, and Lalamove. The Huawei Cloud 天才少年 page asks for three first-author CCF-A papers ([page](https://www.huaweicloud.com/lab/algorithm/talented_youth_recruitment.html)).
+
+### Hangzhou 杭州
+
+| Employer and Team / 公司与团队 | Roles and Direction / 岗位与方向 | Recruitment / 招聘信息 |
+| --- | --- | --- |
+| Manycore (Kujiale) / 群核科技 | 星核人才计划, six directions: 空间基础大模型, 生成式空间世界模型, 空间智能评测体系与世界模型基准, and three on simulation, reconstruction, and rendering. Also 科研算法 roles in the 2027 campus drive | [R] Reposted 31 July 2026, no deadline. Lists computer science, mathematics, and related majors. The separate 世界模型 posting on the national graduate job platform is offline. [Repost](https://campus.niuqizp.com/job-vkm5znM5M.html) |
+| Ant Group / 蚂蚁集团 | 2027 campus drive: AI Research, AI Safety, AI Applications, Model Training, Embodied AI | [R] Launched 10 August 2026; the notice states no fixed end date. The 2026 spring round was announced on 10 March. [Portal](https://talent.antgroup.com/campus) · [Repost](https://campus.niuqizp.com/job-v885zManM.html) |
+| Alibaba Cloud / 阿里云 | 算法工程师-AI Agent (Beijing, Hangzhou, Shanghai), AI安全研发工程师, 算法工程师-大模型应用, Agent Infra工程师 | [R] Reposted 8 September 2026, no deadline. No remote-sensing or digital-twin role is in the list. [Repost](https://campus.niuqizp.com/job-vll5CNM5L.html) |
+| Tongyi and Qwen (Alibaba) / 通义、千问 | No full-time 2027 role list was found. News reports name 千问事业部 among the 16 Alibaba units hiring | [R] Apply through the [group portal](https://campus-talent.alibaba.com) and filter by unit |
+| DeepSeek / 深度求索 | 多模态理解研究员, 预训练 and 后训练研究员, Agent Infra研究工程师. Beijing or Hangzhou | [R] Rolling. [Portal](https://app.mokahr.com/social-recruitment/high-flyer/140576#/jobs) |
+| Hikvision / 海康威视 | 2027 campus drive: AI与大模型类算法, 视觉与图像算法, 感知与融合算法 | [R] Announced 21 August 2026; closes when filled. [Portal](https://campushr.hikvision.com/) · [Repost](https://campus.niuqizp.com/job-v8s5a5LCC.html) |
+| Taotian (Alibaba) / 淘天集团 | AI Agent优化工程师（数据/训练/评测）, AI应用算法工程师. Hangzhou and Beijing | [R] Opened 5 August 2026. [News](https://www.qbitai.com/2026/08/466998.html) |
+| Unitree / 宇树科技 | AI算法工程师（大模型）(J10033), 具身数据评估工程师, AI Infra工程师 | [O] General careers list, live on 28 November 2026; the class year is not named. [Careers](https://www.unitree.com/cn/careers) |
+| Dahua / 大华股份 | 顶尖人才招聘, a PhD track | [R] Dated 14 August 2026, no deadline. [Repost](https://campus.niuqizp.com/job-vkY5aL5Za.html) |
+| DeepRobotics / 云深处科技 | 2027 campus directions: 空间智能, 具身agent, VLA/WM | [O] The official campus page was empty on 28 November 2026, so the batch looks closed. [Campus](https://www.deeprobotics.cn/recruit/campus.html) |
+| NetEase / 网易 | 2027 campus drive; no Fuxi Lab or multimodal researcher posting was found | [R] Announced 21 August 2026. [Portal](https://campus.163.com) |
+| ArcSoft / 虹软科技 | 计算机视觉算法工程师, AIGC算法工程师, 三维视觉算法工程师, 智能视觉算法评测工程师 | [R] Closed 30 September 2026. Its PhD window is October 2026 to September 2027. [Repost](https://campus.niuqizp.com/job-vkY5aZtLn.html) |
+| Zhejiang Lab / 之江实验室 | No 2027 full-time notice was found; the June 2026 intern camp had a 太空计算 track | Check [Join](https://www.zhejianglab.org/joinus) and the WeChat account 之江实验室招聘 |
+| AMap (Alibaba) / 高德地图 | The 2027 drive lists Hangzhou beside the Beijing headquarters | [R] The reposted notice does not split roles by city. See the [Beijing table](#beijing-北京) |
+
+Posts at other employers that list Hangzhou: ByteDance Agent Harness and Tencent 面向多模态生成的Agent和Harness系统研究 ([Shenzhen table](#shenzhen-深圳)), and Hesai ([Shanghai table](#shanghai-上海)). Closed programs to recheck: 阿里星 and T-Star (closed 23 August), Cainiao (closed 5 October), and Tonghuashun AIME (closed 9 August).
+
+### Gaps and Cautions / 空白与提醒
+
+*以下是这次没有找到的方向，以及使用本节时需要注意的地方。*
+
+- **Remote sensing and GeoAI are thin in industry.** No remote-sensing AI posting was found in Hangzhou or Guangzhou. DAMO Academy's 2027 阿里星 topics cover chips, medical AI, decision intelligence, and AI video, with no Earth-observation or weather topic. The geospatial roles found are at SuperMap and Siwei Shijing in Beijing and at small space companies in Shanghai.
+- **Catastrophe risk and insurance returned almost nothing.** Swiss Re's careers search showed no open position in Shanghai on 28 November 2026. No posting was found at Munich Re, CPIC, or Ping An P&C's disaster-risk team. China Re's notice page lists postdoc calls only.
+- **Map companies hire through pooled roles.** None of Baidu's 162 campus postings names maps. Tencent Maps has no campus post under its own name. AMap is the exception.
+- **Names that are easy to confuse.** The 2027 notices under 中科星图 belong to 中科星图测控 in Hefei and Xi'an, not the Beijing parent. Searches for 千寻位置 return 千寻智能, an embodied-AI company.
+- **PIESAT (航天宏图).** Its homepage on 28 November 2026 showed a pre-restructuring notice and no careers page. No 2027 campus drive was found.
+- **Coverage limits.** The search quota ran out during this pass. Weather and climate companies in Beijing, about twenty Shenzhen companies (vivo, UBTECH, RoboSense, and others), and the spring 2026 record of most smaller employers were not checked.
+- **City subsidies for a newly hired PhD.** Shenzhen pays ¥100,000 ([municipal page](https://www.sz.gov.cn/hdjl/ywzsk/rsj/rsrc/content/post_12601881.html), dated 15 January 2026). Hangzhou pays ¥100,000 plus a rent subsidy of ¥10,000 a year for up to three years ([municipal news](https://hznews.hangzhou.com.cn/chengshi/content/2025-09/02/content_9073915.htm), 2 September 2025). No city-wide cash subsidy was found for Beijing or Guangzhou; Shanghai's main benefit is the hukou route for returnees.
+
+[↑ Contents](#contents)
+
+---
+
+## 5. PhD and Academic Career Resources
+
+
+- **CSPhD.org (博士栈)** — A free, Chinese-speaking community for PhD students and early-career researchers in computer science, AI, electrical engineering, and statistics. It shares PhD and research-assistant opportunities, internships and full-time roles, postdoctoral and faculty resources, peer-review invitations, and conference networking opportunities.<br>
+  Rooted in North America and open to a global audience, it is a useful career and community resource for Autonomous GeoAI researchers navigating doctoral study and academic or industry transitions.<br>
+  https://csphd.org/index.html
+
+---
+
+## Geo Line (Fallback) / Geo 线（保底）
+
+*Everything below is the Geo line: GeoAI, remote sensing, mapping, climate-risk, and reality-capture companies. The search targets the AI roles above first; these are the fallback.*
+
+*以下是 Geo 线：GeoAI、遥感、测绘、气候风险和实景采集公司。求职以上面的 AI 岗为主，Geo 是保底。*
 
 ### Company Index / 公司索引
 
-*Every profiled organization in sections 2, 3, 5, and 6, with a direct link to its entry.*
+*Every profiled organization in sections 6 to 9, with a direct link to its entry.*
 
 **United States / 美国**
 
@@ -79,44 +359,7 @@
 
 ---
 
-## 1. Big Tech AI/ML Research Internships
-
-
-Entry points for research internships and student-researcher roles at large AI labs. Links were resolved from LinkedIn short URLs and checked on 2026-10-16. Some programs accept undergraduates; many research roles are limited to MS/PhD students, so check each posting's eligibility.
-
-| Organization | Program / Page | Link |
-|---|---|---|
-| Google DeepMind | Student Researcher Program (BS/MS/PhD research roles across AI, ML, CS) | https://deepmind.google/student-researcher-program/ |
-| Google Research | Research areas, publications, and research careers | https://research.google/ · https://research.google/careers/ |
-| Microsoft Research | Research careers and internships | https://www.microsoft.com/en-us/research/careers/ |
-| Microsoft | Student and early-career roles | https://careers.microsoft.com/v2/global/en/students |
-| NVIDIA | Job search (deep learning, computer vision, GPU computing, AI systems) | https://jobs.nvidia.com/ |
-| NVIDIA | University recruiting | https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/ |
-| Amazon Science | Research in ML, NLP, robotics, and more | https://www.amazon.science/ |
-| Amazon | Student internships (software, science, technical roles) | https://www.amazon.jobs/content/en/career-programs/university/internships-for-students/ |
-| IBM Research | AI, trustworthy computing, emerging technologies | https://research.ibm.com/ · https://www.ibm.com/careers/internships |
-| Adobe Research | ML, computer vision, generative AI, HCI | https://research.adobe.com/ |
-
-How to apply as a student: reproduce a published method, build one project that answers a specific research question, and keep your CV, GitHub, and project documentation ready before contacting labs.
-
-## 1b. United States: Current AI Research Openings for a 2027 PhD
-
-*美国 AI 研究岗的当前机会，面向 2027 年毕业的博士（2026 年 12 月 8 日核查；多为第三方转载，投之前去官网确认）。*
-
-Openings found on 8 December 2026. Most were read on job aggregators, so confirm each on the employer's own site. For an F-1 graduate, check whether the degree's CIP code on the I-20 is STEM-designated before relying on the 24-month STEM OPT extension; Geographic Information Science and Cartography (45.0702) is on the STEM list, while plain Geography (45.0701) is not.
-
-| Employer and Role / 公司与岗位 | Direction / 方向 | Status / 状态 |
-| --- | --- | --- |
-| Google, Research Scientist, Earth AI (Mountain View) | Geospatial foundation models and agents; training and tuning Gemini models for geospatial reasoning. Asks for a quantitative PhD, publications, and about two years leading a research agenda; geospatial data experience preferred | Posted September to October 2026 on aggregators; reported pay $141k–$252k. [Google Careers](https://www.google.com/about/careers/applications/jobs/results/?q=Earth%20AI) |
-| Amazon Postdoctoral Science Program | One-year industry postdocs, PhD within two years of the start; areas include computer vision, machine learning, and agentic AI (an "Agentic AI" postdoc was listed in 2026) | Rolling; contact postdoc-interest@amazon.com. [Program](https://www.amazon.science/postdoctoral-science-program) |
-| Niantic Spatial, Research Scientist (Embodied AI; 3D Reconstruction) | Spatial representations for embodied AI and the Large Geospatial Model; geospatial visual localization | London roles posted September to October 2026 with visa sponsorship; the embodied-AI role closed 11 November. Watch for US roles. [Careers](https://jobs.ashbyhq.com/niantic-spatial) |
-| Microsoft AI for Good Lab, Senior Research Scientist (ML, Geospatial AI) | Geospatial ML for disaster early warning, food and water security, conservation | A Nairobi post was listed through 22 December 2026; the Redmond and Strasbourg post may be from 2025. [Microsoft Careers](https://jobs.careers.microsoft.com/global/en/search?q=AI%20for%20Good) |
-| NVIDIA, Earth-2 | Scientific ML for weather and climate digital twins (engineering track) | Listed in February 2026; check current requisitions. [NVIDIA Jobs](https://jobs.nvidia.com/) |
-| 2027 AI new-grad list (speedyapply) | Daily-updated list of 2027 AI/ML new-grad and internship postings | [GitHub](https://github.com/speedyapply/2027-AI-College-Jobs) |
-
----
-
-## 2. Companies in the United States
+## 6. Companies in the United States
 
 
 <a id="esri"></a>
@@ -476,9 +719,9 @@ Zipline designs and operates autonomous delivery drones, building large-scale in
 
 ---
 
-## 3. Companies in China
+## 7. Companies in China
 
-*Company profiles. For campus hiring programs aimed at new PhDs, see [section 4](#4-china-top-phd-hiring-programs-and-industry-labs). For full-time roles by city, see [section 4b](#4b-china-full-time-ai-roles-in-five-cities-fall-2027-start).*
+*Company profiles. For campus hiring programs aimed at new PhDs, see [section 3](#3-china-top-phd-hiring-programs-and-industry-labs). For full-time roles by city, see [section 4](#4-china-full-time-ai-roles-in-five-cities-fall-2027-start).*
 
 <a id="bytedance-seed"></a>
 
@@ -619,230 +862,7 @@ These internships typically emphasize:
 
 ---
 
-## 4. China: Top-PhD Hiring Programs and Industry Labs
-
-### Industry Top-PhD Hiring Programs (Not Postdocs) / 企业顶尖博士校招计划（非博士后）
-
-*Major Chinese tech companies run formal postdoctoral workstations, but none currently advertises a postdoc intake. For a 2027 PhD the real industry entry is each company's named top-talent campus program, which recruits through the class-of-2027 hiring cycle and reportedly pays around ¥1M or more for top PhDs.*
-
-*国内头部科技公司虽设有博士后工作站，但目前均未发布博后招收信息。对 2027 届博士而言，真正的产业入口是各公司的顶尖人才校招计划，按 2027 届校招流程招聘，顶尖博士年薪据报道约百万元以上。*
-
-- **ByteDance Seed — 2027 Foundation Model Campus Recruitment (replaces Top Seed)** *(open now; graduates September 2026 to August 2027)* — About 100 hires across six areas including vision and multimodal intelligence and embodied AI, in Beijing, Shanghai, Shenzhen, Hangzhou, and overseas sites<br>中文：字节跳动 Seed 2027 届大模型人才校招（取代 Top Seed）：约 100 个名额，覆盖视觉与多模态智能、具身智能等六大方向，工作地包括北京、上海、深圳、杭州及海外；面向 2026 年 9 月至 2027 年 8 月毕业生<br>
-  https://seed.bytedance.com/zh/seedearlycareer
-- **Alibaba / AMap — AliStar and top-talent campus tracks** *(open now; graduates November 2026 to October 2027)* — The closest industry match for GeoAI: AMap now positions itself around spatial intelligence and launched a spatial-intelligence AI platform in 2026 (Beijing and Hangzhou)<br>中文：阿里巴巴 / 高德地图"阿里星"等顶尖人才校招：与 GeoAI 最贴近的产业方向，高德正以"空间智能"为核心定位，并于 2026 年发布空间智能 AI 平台（北京、杭州）<br>
-  https://talent.alibaba.com/campus/home
-- **Tencent Qingyun Program 2027** *(graduates January 2026 to December 2027; topics still listed on 28 November 2026)* — Six tracks including multimodal and vision, and agents and reinforcement learning, in Shenzhen, Beijing, Shanghai, Guangzhou, and Hangzhou; topic titles are in [section 4b](#shenzhen-深圳)<br>中文：腾讯青云计划 2027：面向 2026 年 1 月至 2027 年 12 月毕业生，六大方向，含多模态与视觉、智能体与强化学习，工作地为深圳、北京、上海、广州、杭州；2026 年 11 月 28 日课题仍在官网列出，具体课题见 4b 节<br>
-  https://join.qq.com/qingyun.html
-- **Baidu AIDU Program 2027** *(graduates September 2026 to August 2027; AIDU postings still listed on the official site on 28 November 2026)* — Multimodal models, agents, and autonomous driving, with Apollo hiring world-model and vision-language-model architects (Beijing); posting codes are in [section 4b](#beijing-北京)<br>中文：百度 AIDU 计划 2027：面向 2026 年 9 月至 2027 年 8 月毕业生，多模态、智能体与自动驾驶，Apollo 在招世界模型与视觉语言模型架构师（北京）；2026 年 11 月 28 日官网仍列出 AIDU 岗位，岗位编号见 4b 节<br>
-  https://talent.baidu.com/jobs/
-- **Ant Group Plan A** *(elite AI researcher track for master's and PhD graduates)* — Hangzhou and Shanghai<br>中文：蚂蚁集团 Plan A：面向硕博毕业生的顶尖 AI 研究人才通道，工作地为杭州、上海<br>
-  https://talent.antgroup.com
-- **Kuaishou 快Star Top Tech-Talent Program** *(year-round; graduates January 2025 to October 2027; 2027 autumn drive opened 12 August 2026)* — Large models, audio and video, visual chain-of-thought reasoning, and unified multimodal generation (Beijing)<br>中文：快手"快Star"顶尖技术人才计划：常年开放，面向 2025 年 1 月至 2027 年 10 月毕业生；方向含大模型、音视频、视觉思维链推理与统一多模态生成（北京）<br>
-  https://campus.kuaishou.cn
-- **Meituan 2027 Campus Hiring and Beidou Program (北斗计划)** *(campus drive opened 17 August 2026 for graduates November 2026 to October 2027; news reports in March 2026 say the Beidou program recruits all year)* — Foundation models, autonomous driving, drones, and embodied intelligence (Beijing, Shanghai, Shenzhen, Guangzhou, Hong Kong)<br>中文：美团 2027 届校招与北斗计划：2026 年 8 月 17 日启动，面向 2026 年 11 月至 2027 年 10 月毕业生；方向含大模型、自动驾驶、无人机与具身智能；据 2026 年 3 月报道，北斗计划全年开放<br>
-  https://zhaopin.meituan.com/web/campus
-- **DJI 2027 Campus Program** *(opened 25 June 2026; open until filled)* — Vision and perception algorithms for drones and robotics (Shenzhen)<br>中文：大疆 2027 届校招：2026 年 6 月 25 日开放，招满即止；无人机与机器人视觉感知算法（深圳）<br>
-  https://careers.dji.com/zh-CN/campus
-- **JD TGT Top Young Tech-Talent Program (京东 TGT)** *(graduates October 2024 to September 2027; early window closed July 2026, verify the current window)* — Image algorithms, robotics, and medical AI (Beijing, Shanghai, Shenzhen)<br>中文：京东 TGT 顶尖青年技术天才计划：面向 2024 年 10 月至 2027 年 9 月毕业生，提前批已于 2026 年 7 月截止，当前窗口待确认；方向含图像算法、机器人与医疗 AI<br>
-  https://campus.jd.com
-- **Huawei Genius Youth (天才少年 / TopMinds)** *(rolling; verify 2027 topics)* — Past challenge topics include intelligent imaging and world models; a Hong Kong recruiting session on multimodal models is reported for January 2027 (Shenzhen and other sites)<br>中文：华为"天才少年"：滚动招聘，往年课题含智能成像与世界模型；据报道 2027 年 1 月将在香港举办多模态大模型专场，2027 年课题待确认<br>
-  https://career.huawei.com/cn/young-genius
-
-### Industry Research Labs / 产业研究院
-
-- **Microsoft Research Asia (MSRA)** *(full-time researcher roles posted August–October 2026)* — Vision and multimodal foundation models, computer vision with human–computer interaction, multimodal and embodied AI, and physical AI and robotics (Beijing, Shanghai)<br>中文：微软亚洲研究院：2026 年 8–10 月发布全职研究员岗位，方向含视觉与多模态基础模型、计算机视觉与人机交互、多模态与具身智能、物理 AI 与机器人（北京、上海）<br>
-  https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/opportunities/
-- **IDEA Research — Computer Vision and Robotics Research Center** *(full-time and postdoc positions listed; verify intake)* — Computer vision, multimodal models, 3D vision, and embodied AI under Harry Shum's Shenzhen institute<br>中文：粤港澳大湾区数字经济研究院（IDEA）计算机视觉与机器人研究中心：计算机视觉、多模态、三维视觉与具身智能，招聘页列有全职与博士后岗位，招收情况待确认（深圳）<br>
-  https://www.idea.edu.cn/research/cvr.html · https://idea.zhiye.com/
-
-### Monitor for Industry AI Openings / 持续观察：企业 AI 平台
-
-- **Tencent AI Lab** *(research platform; monitor current openings)* — Computer vision, machine learning, generative learning, graph learning, reinforcement learning, and multimodal content AI; potentially valuable for product-oriented AI experience, but a current postdoctoral route is not clearly advertised<br>中文：计算机视觉、机器学习、生成学习、图学习、强化学习和多模态内容 AI；产品化经验价值较高，但当前未看到明确的博士后通道<br>
-  https://ailab.tencent.com/
-- **Alibaba DAMO Academy** *(monitor only; no open roles shown on the current page)* — A major industry AI research platform with computer vision, multimodal models, intelligent decision-making, and spatial-computing applications, but the current official off-campus page reports no open positions<br>中文：头部产业 AI 研究平台，覆盖计算机视觉、多模态模型、智能决策和空间计算应用；当前官方社会招聘页面显示暂无在招岗位，建议持续观察<br>
-  https://joindamo.alibaba.com/off-campus/position-list
-
-[↑ Contents](#contents)
-
----
-
-## 4b. China: Full-Time AI Roles in Five Cities (Fall 2027 Start)
-
-*北京、上海、广州、深圳、杭州的全职 AI 岗位，面向 2027 年夏季毕业、秋季入职的博士。按工作地点分表，方向以多模态视觉、生成式视觉、智能体与评测、空间智能和遥感为主。实习和博士后不在本节范围内（博士后见 [POSTDOC_OPPORTUNITIES.md](POSTDOC_OPPORTUNITIES.md)）。*
-
-This section lists full-time roles for a PhD who graduates in summer 2027 and starts work that fall. It covers three hiring channels: the class-of-2027 campus drive (2027届校招), the named top-talent programs in [section 4](#4-china-top-phd-hiring-programs-and-industry-labs), and experienced-hire postings that accept a new PhD. Sources were checked on **28 November 2026**, when the autumn drive was ending. Read it as a map of where to look in the spring round (February to April 2027), since most individual postings will have changed by then.
-
-**How each row was checked / 核实标记**
-
-- **[O]** The employer's own careers page, or the job data that page loads, was read on 28 November 2026.
-- **[R]** Only a repost of the employer's notice or a news article was readable. Confirm on the official portal before applying.
-- "Listed" means the posting was still shown on the portal that day. No portal showed a closing date unless the row gives one.
-- "Window" is the graduation window the employer states for the class of 2027. For graduates of overseas universities, Alibaba and Li Auto state that the date on the degree certificate counts.
-
-[Spring Watch](#spring-2027-watch--春招观察) · [Windows](#graduation-windows--毕业窗口) · [Beijing 北京](#beijing-北京) · [Shanghai 上海](#shanghai-上海) · [Guangzhou 广州](#guangzhou-广州) · [Shenzhen 深圳](#shenzhen-深圳) · [Hangzhou 杭州](#hangzhou-杭州) · [Gaps](#gaps-and-cautions--空白与提醒)
-
-### Spring 2027 Watch / 春招观察
-
-*截至 2026 年 11 月 28 日，没有任何公司公布 2027 年春招日期。下表用 2026 年春招的实际情况作参照。*
-
-No employer had announced a spring 2027 date by 28 November 2026. The table uses what each employer did in spring 2026 as the guide. Rows are limited to employers with a sourced record.
-
-| Employer / 公司 | Spring 2026 Record / 2026 年春招 | What to Check in February to April 2027 / 2027 年 2–4 月看什么 |
-| --- | --- | --- |
-| ByteDance 字节跳动 | Full-time round for the graduating class, published 5 February 2026, applications to 31 May, algorithm roles included [R] | [Campus portal](https://jobs.bytedance.com/campus) from the first week of February. WeChat: 字节跳动招聘 |
-| ByteDance Seed | No spring backfill found. Seed opened hiring for the next class on 1 April 2026 | [Seed early career](https://seed.bytedance.com/zh/seedearlycareer); the 2027 channel was live with no deadline on 28 November [O] |
-| Meituan 美团 | Spring round launched 2 March 2026 and backfilled the graduating class. News reports say the 北斗 program recruits all year [R] | [Campus portal](https://zhaopin.meituan.com/web/campus) and [北斗](https://zhaopin.meituan.com/web/beidouprogram). WeChat: 美团招聘 |
-| Ant Group 蚂蚁集团 | Spring round announced 10 March 2026: 85% technical roles, more than 70% AI-related, AI research included [R] | [Campus portal](https://talent.antgroup.com/campus) in early March |
-| Alibaba 阿里巴巴 | No group-wide spring launch. Alibaba Cloud and other units started separately in late February 2026 [R] | [Campus portal](https://campus-talent.alibaba.com), filtered by business unit. WeChat: 阿里巴巴集团招聘, 高德地图招聘 |
-| Tencent 腾讯 | The March 2026 drive was for interns of the next class, not a backfill of the graduating class [R] | Whether the 2027 postings on [join.qq.com](https://join.qq.com) are still listed; the window runs to December 2027 graduates |
-| Baidu 百度 | Spring 2026 was intern-led [R] | Whether the AIDU and campus postings on the [official list](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) are still listed. WeChat: 百度招聘 |
-| Kuaishou 快手 | Not found | 快Star is described as open all year, for degrees from January 2025 to October 2027 [R]: [campus portal](https://campus.kuaishou.cn) |
-| DJI 大疆 | Not found | The 2027 program has no deadline and closes when filled [O]: [campus page](https://careers.dji.com/zh-CN/campus) |
-| Huawei 华为 | Not found | [Campus portal](https://career.huawei.com/reccampportal/portal5/index.html); the window for overseas graduates and PhDs runs to 31 December 2027 [R] |
-| Xiaomi 小米 | A hiring drive on 30 March 2026 covered a top-talent track and the graduating class [R] | [Campus portal](https://xiaomi.jobs.f.mioffice.cn/campus/); the 2027 window is reported to close on 31 December 2026 [R]. WeChat: 小米招聘 |
-| Rolling employers / 滚动招聘 | Shanghai AI Laboratory, StepFun (listed to 1 July 2027), Pinduoduo 云弧 (listed to 30 April 2027), MiniMax Top Talent (year-round), Hikvision (until filled), Microsoft Research Asia (requisitions through the year) | See the city tables below |
-
-### Graduation Windows / 毕业窗口
-
-*2027 年 8 月取得学位，在下表前三类公司都属于 2027 届；少数自动驾驶和电商公司的窗口在 5–7 月截止。*
-
-A degree dated August 2027 falls inside the first three window types. It falls outside the fourth.
-
-| Window / 窗口 | Employers / 公司 | August 2027 Degree / 8 月学位 |
-| --- | --- | --- |
-| September 2026 to August 2027 | ByteDance (Seed and regular), Baidu, Xiaomi, Pinduoduo, StepFun, Bilibili, Horizon, XPeng, Huya, BAAI, Li Auto (regular) | Inside; August is the last eligible month |
-| November 2026 to October 2027 | Alibaba, AMap, Ant Group, Meituan, Kuaishou (regular), Taotian, Cainiao | Inside |
-| January 2026 to December 2027 or wider | Tencent, Huawei (overseas graduates and PhDs), Hikvision, Shanghai AI Laboratory (to September 2028), Kuaishou 快Star (to October 2027), CVTE (to October 2027) | Inside |
-| Ends before August 2027 | WeRide (December 2026 to May 2027), UISEE (to June 2027), Vipshop (to 30 June 2027), vivo (to July 2027), Ping An Technology (to July 2027) | Outside; ask the recruiter or use the experienced-hire channel |
-
-### Beijing 北京
-
-| Employer and Team / 公司与团队 | Roles and Direction / 岗位与方向 | Recruitment / 招聘信息 |
-| --- | --- | --- |
-| Baidu, agent teams / 百度智能体 | 2027AIDU-智能体算法研究员 (J102506), Agent Harness 研发工程师 (J100815), 智能体算法工程师 (J101017). Auditable agent evaluation, sandbox and execution constraints, case replay | [O] Listed. J102506 asks for a PhD in computer science, AI, automation, operations research, or software engineering. [Official list](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) |
-| Baidu, multimodal / 百度多模态 | 2027AIDU-多模态算法工程师 (J99956; Beijing, Shanghai), 多模态算法工程师 (J100765), 计算机视觉算法工程师 (J100771). Vision-language models, diffusion, video and 3D generation | [O] Listed. Top-venue papers are preferred, not required. [Official list](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) |
-| Baidu Apollo / 百度自动驾驶 | 2027AIDU-世界模型架构师 (J99982), 视觉-语言模型架构师 (J99980), 自动驾驶仿真世界模型算法工程师 (J100727). World models, 3DGS scene reconstruction | [O] Listed. J99982 expects papers at robotics or autonomous-driving venues. [Official list](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) |
-| SuperMap / 超图软件 | AI智能体开发工程师, 算法工程师. Agents with spatial reasoning that call GIS operations and write spatial SQL on PostGIS; a remote-sensing vision model | [O] Published 9 September 2026, no deadline, class year not named. Remote sensing and GIS are named majors. Engineer level. [Agent role](https://www.supermap.com/zh-cn/a/job/14_5247.html) · [Algorithm role](https://www.supermap.com/zh-cn/a/job/14_5248.html) |
-| AMap (Alibaba) / 高德地图 | 2027 campus drive with 阿里星 and π天才计划: 世界模型, 多模态, AI Agent, 具身智能. Spatial intelligence for maps and navigation | [R] Opened 5 August 2026, no deadline stated. Beijing headquarters and Hangzhou. [Portal](https://talent.amap.com/campus/home) · [Repost](https://campus.niuqizp.com/job-vYm5zMaMn.html) |
-| Meituan 北斗 / 美团北斗计划 | 多模态大语言模型算法研究员, 多模态理解后训练与Agent算法研究员 (4534914406), 大模型算法研究员（Agent RL/RAG/多模态技术）(4533253122; Beijing, Shanghai). Multimodal agents and evaluation of factual consistency | [O] for 4534914406, [R] for the others. News reports say 北斗 recruits all year. [Program page](https://zhaopin.meituan.com/web/beidouprogram) |
-| ByteDance Seed / 字节跳动 Seed | Seed 大模型人才校招, six directions. 视觉智能 covers multimodal pretraining, evaluation of image and video models, and multimodal agents | [O] Program page live, no deadline. [Program](https://seed.bytedance.com/zh/seedearlycareer). Agent Harness and agent-safety posts that list Beijing are in the [Shenzhen table](#shenzhen-深圳) |
-| Kuaishou / 快手 | 快Star 顶尖技术人才计划 and the 2027 autumn drive. Large models, audio and video; the Kling video-generation team sits here | [R] 快Star is described as open all year. No posting was read on the official portal. [Portal](https://campus.kuaishou.cn) |
-| DeepSeek / 深度求索 | Agent Harness team, 多模态理解研究员, 预训练 and 后训练研究员. Press reports place the Harness roles in Beijing only | [R] Rolling; the experienced-hire portal also takes new graduates. [Portal](https://app.mokahr.com/social-recruitment/high-flyer/140576#/jobs) |
-| BAAI / 北京智源人工智能研究院 | 智星计划: 模型&智能体评测研究, AI安全研究, 世界模型研究, AI for Science研究; one posting is 研究员(世界模型-评测) | [R] Applications ran 28 July to 26 September 2026. Asks for AI papers at top venues. Recheck in spring. [Portal](https://app.mokahr.com/campus-recruitment/baai/42174#/jobs) |
-| Tencent 青云 / 腾讯青云计划 | Topics that list Beijing: 混元-私人助理类智能体的Harness建设与自进化引擎研究, GUIAgent Bench及数据构建方式研究, ARC Lab-世界模型研究 | [O] Listed. Details are in the [Shenzhen table](#shenzhen-深圳). [Portal](https://join.qq.com) |
-| Xiaomi / 小米 | 2027 global campus drive and a top-talent track (MiMo large model, AI Agents) | [R] Window reported as 10 August to 31 December 2026. [Portal](https://xiaomi.jobs.f.mioffice.cn/campus/) |
-| BIGAI / 北京通用人工智能研究院 | 2027 global campus drive; role list not readable | [O] Notice on the homepage. [Careers](https://www.bigai.ai/career/) |
-| Zhongguancun Institute of AI / 中关村人工智能研究院 | Z-Star 校招计划 for PhDs in AI or a related interdisciplinary field; Applied AI Engineer | [O] Program level, undated. [Recruitment](https://www.zgci.ac.cn/recruitment) |
-| Siwei Shijing (China Siwei) / 四维世景 | 算法工程师, 数据工程师. Commercial satellite remote-sensing data and applications | [R] Reposted 6 September 2026. Remote sensing, GIS, and surveying are named majors. State-owned aerospace group. [Repost](https://campus.niuqizp.com/job-v8r5aMN5Z.html) |
-| Microsoft Research Asia / 微软亚洲研究院 | Researcher (posted 1 September 2026), Senior Researcher in Physical AI and Robotics (26 October), Senior or Principal Researcher tagged computer vision (31 August). Beijing or Shanghai | [O] Listing read; job pages did not render. No class-year rule. The 2027 campus Researcher call was not found. [Opportunities](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/opportunities/) |
-
-Recheck in spring: Horizon Robotics (closed 30 October), DiDi 未来精英 (closed in May), Li Auto 理想+ (degrees January 2026 to August 2027), JD TGT, Pony.ai, Zhipu, Moonshot ([careers.kimi.com](https://careers.kimi.com/)), and Galbot.
-
-### Shanghai 上海
-
-| Employer and Team / 公司与团队 | Roles and Direction / 岗位与方向 | Recruitment / 招聘信息 |
-| --- | --- | --- |
-| Shanghai AI Laboratory / 上海人工智能实验室 | Channels: 北极星计划, 校招 and 星启计划, 社会招聘. Direction tags include 安全可信AI, 评测专项, AI for Science, 大模型, 物理智能 ; the Agent Systems Center lists PhD algorithm roles that ask for model or agent evaluation experience (posted 23 September 2026) | [O] The campus FAQ states one graduation window, January 2026 to September 2028, for domestic and overseas graduates. No deadline shown. [Join](https://www.shlab.org.cn/joinus) · [Campus](https://www.shlab.org.cn/joinus/campus) |
-| StepFun / 阶跃星辰 | StepStar 顶尖人才计划 (large models, multimodal, agents) and the 2027 campus drive. Beijing and Shanghai | [R] Listed deadline 1 July 2027. [Repost](https://campus.niuqizp.com/job-vYU5nzt5L.html) |
-| MiniMax / 稀宇科技 | Top Talent Program and 2027 Campus Recruitment. Multimodal foundation models for text, speech, and video | [O] Top Talent is open all year "regardless of graduation date or degree". City not stated on the page. [Careers](https://www.minimax.io/careers) |
-| Pinduoduo / 拼多多 | 云弧计划: 大模型算法工程师, AI Infra研发工程师 | [O] for the 2027 campus program; [R] for the 云弧 roles and the listed window of 8 May 2026 to 30 April 2027. [Campus](https://careers.pddglobalhr.com/campus) |
-| Xiaohongshu / 小红书 | 多模态基础模型算法工程师 (Beijing, Shanghai), Agent/大模型算法工程师 - rednote. The multimodal role includes building domain evaluations | [R] Reposted 21 to 23 November 2026, no deadline. [Position 21008](https://job.xiaohongshu.com/campus/position/21008/apply) · [Position 21936](https://job.xiaohongshu.com/campus/position/21936/apply) |
-| Zhongke Tiansuan / 中科天算 | AI算法工程师（遥感图像多模态方向）, AI Agent工程师, and 天算星计划 for PhDs. On-orbit computing and multimodal models for remote-sensing imagery | [R] Published August 2026 as a joint campus and experienced-hire call. Cities are Shanghai, Beijing, Nanjing, and Hangzhou; the city of each role was not confirmed. [Repost](https://campus.niuqizp.com/job-vlY5zMZM5.html) |
-| Geespace (Geely) / 时空道宇 | 遥感影像算法工程师. AI algorithms for satellite remote-sensing applications | [O] Undated experienced-hire posting, listed under Shanghai. Remote sensing is a named major. Apply by email. [Careers](https://www.geespace.com/join) |
-| Tiankong Zhisuan / 天空智算 | 遥感数据处理工程师 (names ArcGIS, QGIS, and GDAL), AI算法工程师. Space digital twins for satellite internet and low-altitude flight | [R] Posted 16 September 2026, no deadline. A small Fudan spin-off. [Repost](https://campus.niuqizp.com/job-vml5nzzMN.html) |
-| Bilibili / 哔哩哔哩 | 算法工程师（多模态理解方向）【2027届】. The duties center on evaluation benchmarks for video-generation models | [R] Listed window 3 August to 31 December 2026. [Posting](https://jobs.bilibili.com/campus/resume?position=29906) |
-| Hesai / 禾赛科技 | 数据算法工程师 (spatial intelligence, 3D reconstruction, 4D generation), 计算机视觉算法工程师（三维重建方向）. Shanghai and Hangzhou | [R] Early batch closed 31 August 2026. Recheck in spring. [Portal](https://kwh0jtf778.jobs.feishu.cn/229043/) |
-| SenseTime / 商汤科技 | 无限原力 early batch: 模型研究, AI Infra, 模型应用开发. No SenseEarth or remote-sensing posting was found | [R] Closed 13 September 2026. Recheck in spring. [Careers](https://hr.sensetime.com/) |
-| AgiBot / 智元机器人 | 2027 优才计划 (top-talent track): embodied and physical intelligence, for PhDs graduating September 2026 to December 2027. Shanghai, Beijing, Shenzhen | [R] No deadline published; apply early. [Repost](https://www.wondercv.com/xiaozhao/agibot-elite-plan-2027-shanghai-beijing-shenzhen-ph-11529-df2566/) |
-| Geosophon / 时空智子大数据 | 2027 autumn drive: 高级算法工程师, 智能体工程师. Spatiotemporal big data; offices in Beijing, Shanghai, Guangzhou, Ningbo, Wuhan | [R] Reposted autumn 2026. [Repost](https://hicv.cn/xiaozhao/geosophon-2025-campus-recruitment-17210-b24adb) |
-| Momenta | Mstar 顶尖人才计划: 世界模型算法工程师, 端到端大模型算法工程师. Shanghai among five cities | [R] Autumn window reported as 25 July to 25 September 2026. [Repost](https://campus.niuqizp.com/job-vs85znNMz.html) |
-| Shanghai Qi Zhi Institute / 上海期智研究院 | Categories: 高级研究员, 研究员, 工程师 | [O] Category list only, undated. [Join](https://sqz.ac.cn/joinus) |
-
-Posts at other employers that list Shanghai: Baidu J99956 and Meituan 4533253122 ([Beijing table](#beijing-北京)); ByteDance Agent Harness, Tencent 元宝 evaluation, and DJI ([Shenzhen table](#shenzhen-深圳)); Ant Group and Alibaba Cloud ([Hangzhou table](#hangzhou-杭州)). Recheck in spring: NIO (closed 26 October), Horizon Robotics, miHoYo, AgiBot, and Trip.com.
-
-### Guangzhou 广州
-
-*广州的 AI 岗位明显少于其他四城，主力是自动驾驶和腾讯微信。没有查到 2027 届的遥感或 GeoAI 算法岗位。*
-
-| Employer and Team / 公司与团队 | Roles and Direction / 岗位与方向 | Recruitment / 招聘信息 |
-| --- | --- | --- |
-| Tencent (WeChat and other groups) / 腾讯 | 算法-多模态方向 (1282707403120699393), 算法-计算机视觉方向 (1283126465243980800). Pooled roles across business groups, WXG included | [O] Listed for Shenzhen, Beijing, Shanghai, and Guangzhou. Requires C/C++. [Portal](https://join.qq.com) |
-| Pony.ai / 小马智行 | 研发工程师-工程算法模型(27校招). Multimodal perception models, world models for simulation, HD mapping. Beijing, Shanghai, Guangzhou | [O] for the 2027 campus drive, with offers issued from November onward; [R] for the role. [Campus](https://campus.pony.ai) |
-| XPeng / 小鹏汽车 | 探索者计划: 通用智能, 数据智能, 智能机器人. Role titles were not readable | [R] Reposted 6 July 2026, no deadline. [Portal](https://xiaopeng.jobs.feishu.cn/campus) |
-| WeRide / 文远知行 | New Grads 2027 - Algorithm Software Engineer (Beijing/Guangzhou/Shanghai). Perception with VLMs, mapping and localization, simulation with 3D reconstruction | [O] for the careers board; the 2027 posting was read on a job-board preview. Stated window ends May 2027. Expects C++. [Careers](https://www.weride.ai/careers) |
-| ByteDance / 字节跳动 | 多模态应用算法工程师（即梦AI） - 剪映CapCut (7672774472748206389; Shenzhen, Beijing, Guangzhou) | [O] Listed. Seed does not list Guangzhou. [Portal](https://jobs.bytedance.com/campus/position) |
-| China Southern Power Grid, digital units / 南方电网数字化板块 | No 2027 full-time AI title was readable. Grid inspection imagery and disaster prevention | [R] Autumn batch closed 2 November 2026; no spring notice yet. [Portal](https://zhaopin.csg.cn) |
-| Guangzhou Institute of Geography, GDAS / 广东省科学院广州地理研究所 | 青年创新岗, 青年拔尖岗. Remote sensing and GIS; AI and geography are named disciplines | [R] The notice found is from the 2026 cycle. A public research institute, not a company. [Repost](https://campus.niuqizp.com/job-vly5NLnMM.html) |
-| Huya / 虎牙 | 多模态视频生成算法工程师, 大模型算法工程师, 图像算法工程师 | [R] Applications closed 31 October. [Portal](https://hr.huya.com) |
-| NetEase Games / 网易游戏 | 人工智能类 in the 2027 campus drive. Guangzhou, Hangzhou, Shanghai | [R] Opened 21 July 2026; reposts disagree on the closing date. [Portal](https://campus.game.163.com) |
-| CVTE / 视源股份 | 算法工程师, with a large-model direction reported for Guangzhou | [R] Notice dated 10 August 2026, no deadline. [Campus](https://campus.cvte.com) |
-| SHEIN / 希音 | 算法 and Agent开发 in the 2027 campus drive | [R] Opened 4 September 2026; postings close as they fill. [Repost](https://campus.niuqizp.com/job-vls5aaCa5.html) |
-| PCI Technology / 佳都科技 | 算法工程师. AI for urban rail and city traffic | [R] Closed 20 October 2026. The company ran a spring drive for the previous class. [Repost](https://campus.niuqizp.com/schedule-7kUYNaL5a.html) |
-| Hi-Target and South Surveying / 中海达、南方测绘 | SLAM算法工程师, 激光SLAM算法工程师. Sensor fusion and 3DGS reconstruction | [R] Posted September 2026. Listed pay is 10K to 20K per month. [Hi-Target repost](https://campus.niuqizp.com/job-vsU5C5LNN.html) |
-
-Pazhou Lab has posted no research or technical role since 2022; its only 2026 call requires 36 months of work after the PhD ([official page](https://www.pazhoulab.com/rczp/)).
-
-### Shenzhen 深圳
-
-| Employer and Team / 公司与团队 | Roles and Direction / 岗位与方向 | Recruitment / 招聘信息 |
-| --- | --- | --- |
-| Tencent 青云, Hunyuan and Robotics X / 腾讯青云计划 | 混元多模态-3D场景生成算法研究 (1277774706287944727), 面向真实物理世界的多模态大模型研究 (1274481034578500654), 混元基座模型-视觉理解大模型研究, ARC Lab-世界模型研究 | [O] Listed, no deadline. News reports give the window as January 2026 to December 2027. [Portal](https://join.qq.com) · [青云](https://join.qq.com/qingyun.html) |
-| Tencent 青云, agent harness and evaluation / 腾讯青云计划 | 混元-私人助理类智能体的Harness建设与自进化引擎研究 (1289994478656307201), 面向多模态生成的Agent和Harness系统研究 (1279259082272121857), GUIAgent Bench及数据构建方式研究 (1292723595709365260), 元宝-大模型效果评估的自我迭代与自动进化研究 (1291815825879448576), 基于大语言模型的评测轨迹自动追踪与异常根因定位研究 (1277774706287944732) | [O] Listed. Several topics also list Beijing, Shanghai, or Hangzhou. [Portal](https://join.qq.com) |
-| DJI 拓疆者 / 大疆 | 空间智能基础模型算法工程师, 世界模型算法工程师 (controllable generative digital twins, large-scale 3DGS and 4DGS), Agent 智能作业算法工程师. Shenzhen, Shanghai, Beijing | [O] Opened 25 June 2026, no deadline, closes when filled. The published timeline ends in late November. One application per person. [Hot jobs](https://careers.dji.com/zh-CN/campus/hot-jobs) |
-| Meituan 北斗, drones / 美团无人机 | 无人机地图算法工程师 (4535124316): city-scale 3DGS reconstruction from aerial, ground, and satellite imagery, with controllable generation. Also 世界模型算法工程师 (4734984182) and 无人机感知算法工程师 (4534253240). Beijing and Shenzhen | [O] Listed. Surveying and remote sensing is a named major on the map role. The world-model role expects CVPR-class papers. [Campus](https://zhaopin.meituan.com/web/campus) |
-| ByteDance Seed / 字节跳动 Seed | 多模态与世界模型算法研究员 (7622201871269464373), 图片生成算法研究员, 视频生成算法研究员, 多模态Agent算法研究员 | [O] Listed, published 28 March 2026, no deadline. [Portal](https://jobs.bytedance.com/campus/position) |
-| ByteDance, agent harness and safety / 字节跳动 | 豆包大模型Agent Harness算法工程师 - 火山方舟 (7668636414620141877), Agent Harness研发工程师 - Seed (7676057466433521973), Agent效果评测工程师 (7667106823808305413), 智能体安全研究员 (7668586666585917701) | [O] Listed, published July to August 2026. The first harness post states no restriction on major. Several also list Beijing, Shanghai, or Hangzhou. [Portal](https://jobs.bytedance.com/campus/position) |
-| Tencent, regular campus drive / 腾讯校招 | 算法-多模态方向, 算法-计算机视觉方向. The pooled route into CSIG, which houses Tencent Maps and Tencent Cloud | [O] Listed. No campus post exists under the names Tencent Maps, 数字孪生, 遥感, or 空间智能; the three Tencent Maps agent posts on the experienced-hire site ask for five years. [Portal](https://join.qq.com) |
-| IDEA / 粤港澳大湾区数字经济研究院 | 计算机视觉研究员 (J10589), VLA / World Model 研究员 (J10923) | [O] Listed; the vision role was last changed 27 November 2026. Asks for a first-author paper at a top venue. [Portal](https://idea.zhiye.com/) |
-| Peng Cheng Laboratory / 鹏城实验室 | 助理研究员 staff posts: 世界模型训练与微调, 大模型推理与应用, AI for Science研究 | [O] Published 27 May 2026, open-ended, PhD required. [Portal](https://hr.pcl.ac.cn/) |
-| Honor / 荣耀 | PhD-level campus posts: 多模态算法高级工程师, AIGC媒体生成算法高级工程师, 计算机视觉高级工程师 | [O] Published 18 August 2026; listed end date 6 December 2026. The multimodal post is limited to Chinese nationals. [Careers](https://www.honor.com/cn/career/) |
-| XGRIDS / 其域创新 | 三维重建算法工程师, SLAM算法工程师. Large-scene and real-time reconstruction with 3DGS | [O] for the experienced-hire posts; [R] for the 2027 campus batch, which closed 1 October 2026. Expects strong C++. [Portal](https://pecivkvtit.jobs.feishu.cn/index) |
-| Autel Robotics / 道通智能 | 世界模型算法工程师 (includes panorama generation), VLN算法工程师, Agent算法工程师 | [O] Experienced-hire posts published August 2025; confirm they are still live. [Portal](https://iwpirwbutbu.jobs.feishu.cn/index) |
-| AIRS / 深圳市人工智能与机器人研究院 | SLAM算法研究员/工程师 (J10578), 具身智能算法研究员/工程师（VLA） | [O] Listed. Surveying is a named major. Most posts on the portal are postdocs. [Portal](https://airs.zhiye.com/) |
-| Ping An Technology and Ping An P&C / 平安科技、平安产险 | 算法工程师（视觉） in the campus drive. Ping An P&C runs the 鹰眼 disaster-risk platform, but no posting names that team | [R] Campus window 24 August to 24 October 2026. Contact the disaster-risk team directly. [Portal](https://campus.pingan.com/tech/position) |
-| Zhuoyu (formerly DJI Automotive) / 卓驭 | 多模态大模型数据与评测算法工程师, 多模态大模型预训练算法工程师 | [R] Applications from 15 July 2026, likely closed. [Repost](https://campus.niuqizp.com/schedule-7kwU5MLMt.html) |
-| Insta360 / 影石 | The campus portal lists internships only | [O] 148 posts on 28 November 2026, none full-time. Recheck in spring. [Campus](https://arashivision.jobs.feishu.cn/campus/) |
-
-Recheck in spring: Huawei (the ICT window closed 17 October), DeepRoute.ai (closed 15 September), OPPO, SF Technology, and Lalamove. The Huawei Cloud 天才少年 page asks for three first-author CCF-A papers ([page](https://www.huaweicloud.com/lab/algorithm/talented_youth_recruitment.html)).
-
-### Hangzhou 杭州
-
-| Employer and Team / 公司与团队 | Roles and Direction / 岗位与方向 | Recruitment / 招聘信息 |
-| --- | --- | --- |
-| Manycore (Kujiale) / 群核科技 | 星核人才计划, six directions: 空间基础大模型, 生成式空间世界模型, 空间智能评测体系与世界模型基准, and three on simulation, reconstruction, and rendering. Also 科研算法 roles in the 2027 campus drive | [R] Reposted 31 July 2026, no deadline. Lists computer science, mathematics, and related majors. The separate 世界模型 posting on the national graduate job platform is offline. [Repost](https://campus.niuqizp.com/job-vkm5znM5M.html) |
-| Ant Group / 蚂蚁集团 | 2027 campus drive: AI Research, AI Safety, AI Applications, Model Training, Embodied AI | [R] Launched 10 August 2026; the notice states no fixed end date. The 2026 spring round was announced on 10 March. [Portal](https://talent.antgroup.com/campus) · [Repost](https://campus.niuqizp.com/job-v885zManM.html) |
-| Alibaba Cloud / 阿里云 | 算法工程师-AI Agent (Beijing, Hangzhou, Shanghai), AI安全研发工程师, 算法工程师-大模型应用, Agent Infra工程师 | [R] Reposted 8 September 2026, no deadline. No remote-sensing or digital-twin role is in the list. [Repost](https://campus.niuqizp.com/job-vll5CNM5L.html) |
-| AMap (Alibaba) / 高德地图 | The 2027 drive lists Hangzhou beside the Beijing headquarters | [R] The reposted notice does not split roles by city. See the [Beijing table](#beijing-北京) |
-| Tongyi and Qwen (Alibaba) / 通义、千问 | No full-time 2027 role list was found. News reports name 千问事业部 among the 16 Alibaba units hiring | [R] Apply through the [group portal](https://campus-talent.alibaba.com) and filter by unit |
-| DeepSeek / 深度求索 | 多模态理解研究员, 预训练 and 后训练研究员, Agent Infra研究工程师. Beijing or Hangzhou | [R] Rolling. [Portal](https://app.mokahr.com/social-recruitment/high-flyer/140576#/jobs) |
-| Hikvision / 海康威视 | 2027 campus drive: AI与大模型类算法, 视觉与图像算法, 感知与融合算法 | [R] Announced 21 August 2026; closes when filled. [Portal](https://campushr.hikvision.com/) · [Repost](https://campus.niuqizp.com/job-v8s5a5LCC.html) |
-| Taotian (Alibaba) / 淘天集团 | AI Agent优化工程师（数据/训练/评测）, AI应用算法工程师. Hangzhou and Beijing | [R] Opened 5 August 2026. [News](https://www.qbitai.com/2026/08/466998.html) |
-| Unitree / 宇树科技 | AI算法工程师（大模型）(J10033), 具身数据评估工程师, AI Infra工程师 | [O] General careers list, live on 28 November 2026; the class year is not named. [Careers](https://www.unitree.com/cn/careers) |
-| Dahua / 大华股份 | 顶尖人才招聘, a PhD track | [R] Dated 14 August 2026, no deadline. [Repost](https://campus.niuqizp.com/job-vkY5aL5Za.html) |
-| DeepRobotics / 云深处科技 | 2027 campus directions: 空间智能, 具身agent, VLA/WM | [O] The official campus page was empty on 28 November 2026, so the batch looks closed. [Campus](https://www.deeprobotics.cn/recruit/campus.html) |
-| NetEase / 网易 | 2027 campus drive; no Fuxi Lab or multimodal researcher posting was found | [R] Announced 21 August 2026. [Portal](https://campus.163.com) |
-| ArcSoft / 虹软科技 | 计算机视觉算法工程师, AIGC算法工程师, 三维视觉算法工程师, 智能视觉算法评测工程师 | [R] Closed 30 September 2026. Its PhD window is October 2026 to September 2027. [Repost](https://campus.niuqizp.com/job-vkY5aZtLn.html) |
-| Zhejiang Lab / 之江实验室 | No 2027 full-time notice was found; the June 2026 intern camp had a 太空计算 track | Check [Join](https://www.zhejianglab.org/joinus) and the WeChat account 之江实验室招聘 |
-
-Posts at other employers that list Hangzhou: ByteDance Agent Harness and Tencent 面向多模态生成的Agent和Harness系统研究 ([Shenzhen table](#shenzhen-深圳)), and Hesai ([Shanghai table](#shanghai-上海)). Closed programs to recheck: 阿里星 and T-Star (closed 23 August), Cainiao (closed 5 October), and Tonghuashun AIME (closed 9 August).
-
-### Gaps and Cautions / 空白与提醒
-
-*以下是这次没有找到的方向，以及使用本节时需要注意的地方。*
-
-- **Remote sensing and GeoAI are thin in industry.** No remote-sensing AI posting was found in Hangzhou or Guangzhou. DAMO Academy's 2027 阿里星 topics cover chips, medical AI, decision intelligence, and AI video, with no Earth-observation or weather topic. The geospatial roles found are at SuperMap and Siwei Shijing in Beijing and at small space companies in Shanghai.
-- **Catastrophe risk and insurance returned almost nothing.** Swiss Re's careers search showed no open position in Shanghai on 28 November 2026. No posting was found at Munich Re, CPIC, or Ping An P&C's disaster-risk team. China Re's notice page lists postdoc calls only.
-- **Map companies hire through pooled roles.** None of Baidu's 162 campus postings names maps. Tencent Maps has no campus post under its own name. AMap is the exception.
-- **Names that are easy to confuse.** The 2027 notices under 中科星图 belong to 中科星图测控 in Hefei and Xi'an, not the Beijing parent. Searches for 千寻位置 return 千寻智能, an embodied-AI company.
-- **PIESAT (航天宏图).** Its homepage on 28 November 2026 showed a pre-restructuring notice and no careers page. No 2027 campus drive was found.
-- **Coverage limits.** The search quota ran out during this pass. Weather and climate companies in Beijing, about twenty Shenzhen companies (vivo, UBTECH, RoboSense, and others), and the spring 2026 record of most smaller employers were not checked.
-- **City subsidies for a newly hired PhD.** Shenzhen pays ¥100,000 ([municipal page](https://www.sz.gov.cn/hdjl/ywzsk/rsj/rsrc/content/post_12601881.html), dated 15 January 2026). Hangzhou pays ¥100,000 plus a rent subsidy of ¥10,000 a year for up to three years ([municipal news](https://hznews.hangzhou.com.cn/chengshi/content/2025-09/02/content_9073915.htm), 2 September 2025). No city-wide cash subsidy was found for Beijing or Guangzhou; Shanghai's main benefit is the hukou route for returnees.
-
-[↑ Contents](#contents)
-
----
-
-## 5. Companies in Europe, Canada, Japan, and Remote
+## 8. Companies in Europe, Canada, Japan, and Remote
 
 <a id="inunda"></a>
 
@@ -1097,7 +1117,7 @@ This role emphasizes:
 
 ---
 
-## 6. Research Institutes and Fellowship Programs
+## 9. Research Institutes and Fellowship Programs
 
 <a id="texas-a-m-institute-for-a-disaster-resilient-texas"></a>
 
@@ -1235,7 +1255,7 @@ The program emphasizes:
 
 ---
 
-## 7. Reality Capture and Spatial Computing Company Map
+## 10. Reality Capture and Spatial Computing Company Map
 
 
 *Focus:* Reality Capture · Surveying · 3D Reconstruction · Digital Twins · Spatial Computing · Autonomous GeoAI Infrastructure
@@ -1333,12 +1353,3 @@ This company map collects firms and ecosystem organizations relevant to autonomo
   https://www.roboeye.ai/about.asp
 
 [↑ Contents](#contents)
-
----
-
-## 8. PhD and Academic Career Resources
-
-
-- **CSPhD.org (博士栈)** — A free, Chinese-speaking community for PhD students and early-career researchers in computer science, AI, electrical engineering, and statistics. It shares PhD and research-assistant opportunities, internships and full-time roles, postdoctoral and faculty resources, peer-review invitations, and conference networking opportunities.<br>
-  Rooted in North America and open to a global audience, it is a useful career and community resource for Autonomous GeoAI researchers navigating doctoral study and academic or industry transitions.<br>
-  https://csphd.org/index.html
