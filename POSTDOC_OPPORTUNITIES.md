@@ -5,11 +5,11 @@
 *Curated postdoctoral opportunities for GeoAI researchers, organized into two lines,
 **AI postdocs** (computer science, machine learning, agents) and **Geo postdocs**
 (GIScience, remote sensing, Earth systems, urban and disaster AI), each split into the
-United States and international, and Mainland China and Hong Kong. Fellowship schemes that
-fund either line come last. Check the official page before applying because deadlines and
+United States and international, and Mainland China and Hong Kong. The AI line comes first,
+then fellowship schemes that fund either line; the Geo line is the fallback and comes last. Check the official page before applying because deadlines and
 funding can change.*
 
-*按两条线整理：**AI 博后**和 **Geo 博后**，每条线分美国及海外、中国大陆与香港；两条线都能用的资助计划放在最后。*
+*按两条线整理：**AI 博后**和 **Geo 博后**，每条线分美国及海外、中国大陆与香港。AI 线在前，其次是两条线都能用的资助计划，Geo 线是保底，放在最后。*
 
 ## Contents
 
@@ -20,18 +20,18 @@ funding can change.*
 | | ↳ [AI Platforms, Vision, and Foundation Models](#ai-platforms-vision-and-foundation-models--ai-平台视觉与基础模型) | AI 平台、视觉与基础模型 | 10 |
 | | ↳ [Agents, Trustworthy AI, and AI + X](#agents-trustworthy-ai-and-ai--x--智能体可信-ai-与-ai--x) | 智能体、可信 AI 与 AI + X | 10 |
 | | ↳ [CS, AI, and Computer Vision Postdocs in Six Cities](#cs-ai-and-computer-vision-postdocs-in-six-cities) | 六城 CS、AI 与计算机视觉博士后 | 27 |
-| 2A | [Geo · US and International](#2a-geo--united-states-and-international--美国及海外) | Geo 博后：美国及海外的 GIScience、遥感、地球系统 | 15 |
-| 2B | [Geo · China and Hong Kong](#2b-geo--mainland-china-and-hong-kong--中国大陆与香港) | Geo 博后：中国大陆与香港 | 35 |
+| 2A | [China and Hong Kong Schemes](#2a-china-and-hong-kong-schemes--中国与香港资助计划) | 资助计划：JRFS、水木、博雅、博新、上海纽约等 | 7 |
+| 2B | [Open-Discipline Fellowships](#2b-open-discipline-fellowships--不限学科的海外奖学金) | 不限学科的海外博后奖学金 | 7 |
+| 3A | [Geo · US and International](#3a-geo--united-states-and-international--美国及海外) | Geo 博后（保底）：美国及海外的 GIScience、遥感、地球系统 | 15 |
+| 3B | [Geo · China and Hong Kong](#3b-geo--mainland-china-and-hong-kong--中国大陆与香港) | Geo 博后（保底）：中国大陆与香港 | 35 |
 | | ↳ [Spatial Intelligence, Urban AI, and Climate Agents](#spatial-intelligence-urban-ai-and-climate-agents--空间智能城市-ai-与气候智能体) | 空间智能、城市 AI 与气候智能体 | 10 |
 | | ↳ [GeoAI, Remote Sensing, and Disaster Intelligence](#geoai-remote-sensing-and-disaster-intelligence--geoai遥感与地理灾害) | GeoAI、遥感与地理灾害 | 25 |
-| 3A | [China and Hong Kong Schemes](#3a-china-and-hong-kong-schemes--中国与香港资助计划) | 资助计划：JRFS、水木、博雅、博新、上海纽约等 | 7 |
-| 3B | [Open-Discipline Fellowships](#3b-open-discipline-fellowships--不限学科的海外奖学金) | 不限学科的海外博后奖学金 | 7 |
 
 **Jump to a city in 1B / 按城市跳转：** [Beijing 北京](#beijing-北京) · [Shanghai 上海](#shanghai-上海) · [Guangzhou 广州](#guangzhou-广州) · [Shenzhen 深圳](#shenzhen-深圳) · [Hangzhou 杭州](#hangzhou-杭州) · [Hong Kong 香港](#hong-kong-香港)
 
-**Industry roles / 企业机会：** see [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md); full-time roles by city / 五城全职岗位: [section 4b](INDUSTRY_OPPORTUNITIES.md#4b-china-full-time-ai-roles-in-five-cities-fall-2027-start).
+**Industry roles / 企业机会：** see [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md); full-time roles by city / 五城全职岗位: [section 4](INDUSTRY_OPPORTUNITIES.md#4-china-full-time-ai-roles-in-five-cities-fall-2027-start).
 
-**One-page overview / 一页总览：** [CAREER_OVERVIEW_ZH.md](CAREER_OVERVIEW_ZH.md) sorts this list and the industry list into four lines (AI postdocs, Geo postdocs, AI jobs, Geo jobs), each split into the US and China. / 把本清单和企业清单按 AI 博后、Geo 博后、AI 岗位、Geo 岗位四条线重排，分中美。
+**One-page overview / 一页总览：** [CAREER_OVERVIEW_ZH.md](CAREER_OVERVIEW_ZH.md) sorts this list and the industry list into four lines: AI postdocs and AI jobs first, Geo postdocs and Geo jobs last as the fallback, each split into the US and China. / 把本清单和企业清单按四条线重排：AI 博后、AI 岗位在前，Geo 博后、Geo 岗位作为保底放最后，分中美。
 
 ### Upcoming Deadlines / 近期截止（as of 8 December 2026）
 
@@ -39,7 +39,7 @@ funding can change.*
 | --- | --- | --- |
 | Now, rolling / 现在，随到随审 | Cornell CEE hurricane-risk postdoc; HKUST(GZ) Hao Liu group (spring or fall 2027) | Geo |
 | Rolling to September 2027 / 滚动 | RIKEN AIP Geoinformatics Team, geospatial agentic AI for disaster risk | Geo / AI |
-| Now, by email / 现在，发邮件 | HKUST(GZ) AI Thrust, eight faculty: Hao Wang, Menglin Yang, Yixin Wu, Sihong Xie (AI, 1B); Zhidan Liu, Shuxin Zhong, Xiaowen Chu, Ziteng Cui (Geo, 2B) | AI / Geo |
+| Now, by email / 现在，发邮件 | HKUST(GZ) AI Thrust, eight faculty: Hao Wang, Menglin Yang, Yixin Wu, Sihong Xie (AI, 1B); Zhidan Liu, Shuxin Zhong, Xiaowen Chu, Ziteng Cui (Geo, 3B) | AI / Geo |
 | Early December 2026 / 12 月初 | NUS internal deadline for the Schmidt AI in Science Fellowship (Biljecki lab) | Geo / AI |
 | 11 December 2026 (reported) | Johns Hopkins DSAI 2027 cohort (unconfirmed) | AI |
 | 30 December 2026 | HKU iEarth / AI-enabled Earth Observation | Geo |
@@ -54,9 +54,6 @@ funding can change.*
 Closed this cycle / 本轮已截止: Columbia DSI (1 December 2026), Singapore NRF Fellowship (30 October 2026), RGC JRFS university nomination (30 October 2026).
 
 *Last updated 8 December 2026.*
-
----
-
 
 ## 1. AI Postdocs / AI 博后
 
@@ -258,9 +255,59 @@ Hong Kong's **2027/28 RGC Junior Research Fellow Scheme** university nomination 
 
 ---
 
-## 2. Geo Postdocs / Geo 博后
+## 2. Fellowship Schemes for Either Line / 博后资助计划（两条线通用）
 
-### 2A. Geo · United States and International / 美国及海外
+### 2A. China and Hong Kong Schemes / 中国与香港资助计划
+
+*These schemes are labels and funding packages rather than labs: secure a host group first (from the lists below), then apply through the scheme. All 2026 rounds have closed; the 2027 rounds open around January to March 2027 (Hong Kong JRFS: nominations around October), which fits a 2027 PhD completion.*
+
+*这些计划本身不是课题组，而是"头衔 + 经费"：先确定下面清单中的合作导师，再通过计划申请。2026 年各轮次均已截止，2027 年轮次约在 2027 年 1–3 月开放（香港 JRFS 约在 10 月提名），与 2027 年博士毕业时间吻合。*
+
+- **RGC Junior Research Fellow Scheme (JRFS, formerly the RGC Postdoctoral Fellowship Scheme)** *(Hong Kong government flagship; university nomination only)* — About 60 awards a year at roughly HK$430k per year for 24 months plus an optional 12, with a path to an Assistant Professor or Research Assistant Professor post and HK$140k per year of research funding; eligible if the PhD is conferred on or after 1 January 2023 or expected by 31 August 2027. Each UGC-funded university nominates up to 15 candidates (2027/28 nominations due to the UGC 30 October 2026), so line up a Hong Kong host well before the following October<br>中文：研资局初级研究员计划（原"研资局博士后奖学金计划"），香港政府旗舰博后项目，仅限大学提名：每年约 60 个名额，年薪约 43 万港币，为期 24 个月，可再续 12 个月，并有机会转为助理教授或研究助理教授，另有每年 14 万港币科研经费；2023 年 1 月 1 日后获得或预计 2027 年 8 月 31 日前获得博士学位即可申请。每所资助大学最多提名 15 人（2027/28 年度提名须于 2026 年 10 月 30 日前提交研资局），应提前一年联系香港合作导师<br>
+  https://www.ugc.edu.hk/eng/rgc/funding_opport/jrfs/
+- **Tsinghua University Shuimu Scholar Program** *(two rounds a year, around March and September)* — Tsinghua's flagship postdoc brand: ¥300k per year before tax for two to three years plus campus housing or a ¥42k annual housing allowance; can be paired with any Tsinghua host, including the Shenzhen International Graduate School (SIGS)<br>中文：清华大学"水木学者"计划，清华最高层次博后项目：税前年薪 30 万元，为期 2–3 年，另提供校内住房或每年 4.2 万元住房补贴；可与任一清华合作导师（含深圳国际研究生院）搭配申请<br>
+  https://postdoctor.tsinghua.edu.cn/info/zxtz/2174 · https://postdoctor.tsinghua.edu.cn/info/zxtz/2097
+- **Peking University Boya Postdoctoral Fellowship** *(next call expected around January 2027)* — Up to about 380 awards a year: ¥200k per year before tax plus a ¥60k housing allowance and a ¥30k–90k supervisor top-up, for 24 months; age 35 or under, PhD within three years, and in-progress PhDs may apply<br>中文：北京大学博雅博士后：每年最多约 380 个名额，税前年薪 20 万元，另有 6 万元住房补贴及合作导师 3–9 万元配套，为期 24 个月；35 岁以下、博士毕业 3 年内，在读博士亦可申请<br>
+  https://postdocs.pku.edu.cn/tzgg/f6f8ed4941c94e92ae8528edb7facc66.htm
+- **China Postdoctoral Science Foundation — Postdoctoral Innovative Talent Support Program (A tier of the National Funded Postdoctoral Researcher Program)** *(national; next call expected around February 2027)* — The most prestigious national postdoc label and it stacks on top of a host-group offer: Tier A ¥280k per year plus a one-off ¥80k research grant for two years (about 500 awards); Tier B ¥180k per year (about 1,000 awards); Tier C ¥120k per year; for candidates entering a postdoctoral station that year. The former international-exchange "introduction" track no longer appears in the 2026 notices, so overseas PhDs should apply through this program<br>中文：中国博士后科学基金会"博士后创新人才支持计划"（博新计划，即国家资助博士后研究人员计划 A 档）：国家级最高层次博后头衔，可与合作导师岗位叠加；A 档每年 28 万元，另有一次性 8 万元科研经费，为期 2 年（约 500 人）；B 档每年 18 万元（约 1000 人）；C 档每年 12 万元；须当年进站。2026 年通知中已不见原"国际交流计划引进项目"，海外博士宜通过本计划申请<br>
+  https://www.chinapostdoctor.org.cn/
+- **Westlake Fellows Program, Westlake University (Hangzhou)** *(spring call; next expected early 2027)* — Independent-PI fellowship for researchers within two years of the PhD, including those about to graduate: run your own small lab for three years (renewable for three more) without teaching duties, with AI an eligible area; Hangzhou adds postdoc and retention subsidies<br>中文：西湖大学 Westlake Fellows（西湖学者）计划：面向博士毕业 2 年内（含应届）的独立 PI 型项目，可独立组建小型实验室，为期 3 年，可续 3 年，无教学任务，AI 方向可申请；杭州另有博后生活补贴与留杭奖励<br>
+  https://westlakefellows.westlake.edu.cn/
+- **Zhejiang University Postdoctoral Program (including the Qiushi postdoc track)** *(Hangzhou; rolling, group-based)* — Group advertisements report ¥260k–450k per year for regular postdocs and higher packages for the Qiushi track, plus Hangzhou's retention award; confirm current figures with the host group<br>中文：浙江大学博士后（含"求是博士后"）：课题组招聘广告显示普通博后年薪约 26–45 万元，求是博后更高，另有杭州留杭奖励；具体待遇以课题组当期公告为准<br>
+  https://hr.zju.edu.cn/postdoctor/
+- **NYU Shanghai Postdoctoral Fellowship Program** *(deadline 12 February 2027; earliest start 1 September 2027; checked 26 November 2026)* — Up to twelve fellowships a year, open to all areas, for one- or two-year terms; PhD within three years and conferred by the start date. The application needs an endorsement letter from a full-time NYU Shanghai faculty mentor, so contact a host first<br>中文：上海纽约大学校级博士后项目：每年最多 12 个名额，不限学科，聘期 1–2 年；要求博士毕业 3 年内且入职前取得学位。申请材料须包含上纽全职教师的导师背书信，应先联系合作导师；2027 年 2 月 12 日截止，最早 2027 年 9 月 1 日入职<br>
+  https://apply.interfolio.com/198080
+
+### 2B. Open-Discipline Fellowships / 不限学科的海外奖学金
+
+- **Schmidt Science Fellows** — Highly selective interdisciplinary postdoctoral fellowship that asks fellows to pivot into a new discipline; a strong fit for GeoAI researchers moving toward AI4Science or Earth-system applications  
+  https://schmidtsciencefellows.org/
+- **Miller Research Fellowship (UC Berkeley)** — Three-year independent fellowship at the Miller Institute for Basic Research in Science; open to all sciences, including Earth and computational sciences  
+  https://miller.berkeley.edu/
+- **Branco Weiss Fellowship — Society in Science** — Up-to-five-year, globally portable fellowship for researchers pursuing unconventional ideas at the interface of science and society  
+  https://brancoweissfellowship.org/
+- **Marie Skłodowska-Curie Postdoctoral Fellowships (MSCA-PF)** — The EU's flagship postdoc scheme (European and Global tracks); host institutions across Europe include leading GIScience and Earth observation groups  
+  https://marie-sklodowska-curie-actions.ec.europa.eu/
+- **Alexander von Humboldt Research Fellowship** — Flexible 6–24 month fellowship for postdoctoral research at any institution in Germany  
+  https://www.humboldt-foundation.de/
+- **Royal Society Newton International Fellowships** — Two-year fellowship for early-career researchers moving to the UK in the natural sciences  
+  https://royalsociety.org/grants-schemes-awards/grants/newton-international/
+- **MBZUAI Ruwwad AI Scholars (RAIS) Postdoctoral Fellowship** — Two-year, fully funded postdoc placed at leading research institutions worldwide, run by Mohamed bin Zayed University of Artificial Intelligence to build the UAE's future AI faculty. Open to researchers from any discipline who want to bring AI and computational methods into their work, so prior AI specialization is not required. The fellowship covers stipend, research funds, insurance, relocation, and conference travel at no cost to the host. *Eligibility is restricted to UAE nationals* who completed their PhD between spring 2024 and spring 2026; applications for the second cohort are open. Contact: RAIS@mbzuai.ac.ae  
+  https://mbzuai.ac.ae/admissions/ruwwad-ai-scholars-postdoctoral-fellowship
+
+---
+
+### Industry Programs and Research Labs / 企业校招计划与产业研究院
+
+*Moved to [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md#3-china-top-phd-hiring-programs-and-industry-labs): top-PhD campus hiring programs, industry research labs, and companies to monitor.*
+
+*企业顶尖博士校招计划、产业研究院和持续观察的公司已移到 [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md#3-china-top-phd-hiring-programs-and-industry-labs)。*
+
+---
+
+## 3. Geo Postdocs (Fallback) / Geo 博后（保底）
+
+### 3A. Geo · United States and International / 美国及海外
 
 - **RIKEN AIP, Tokyo — Geoinformatics Team (Naoto Yokoya), Postdoc in Multimodal and Agentic AI for Geospatial Intelligence** *(rolling; a mirror lists acceptance until 11 September 2027, unconfirmed on JREC-IN; checked 8 December 2026)* — Builds multimodal and agentic AI for geospatial intelligence under the RIKEN BRIDGE project on geospatial agentic AI for disaster risk management. Asks for a PhD in computer science, machine learning, geoinformatics, or a related field (or one expected before employment) and a strong record at top venues such as CVPR, NeurIPS, or TPAMI; one-year contracts renewable to March 2029, salary from about ¥4 million a year plus allowances<br>中文：日本理化学研究所 AIP 横矢直人地理信息组博后：做面向地理空间智能的多模态与智能体 AI，隶属"地理空间智能体 AI 用于灾害风险管理"项目，方向几乎与 RAY、RAPID 一致。滚动招聘，要求顶会顶刊论文，年薪约 400 万日元起<br>
   https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126090916&ln=1
@@ -293,7 +340,7 @@ Hong Kong's **2027/28 RGC Junior Research Fellow Scheme** university nomination 
 - **Earthworks** *(job board)* — Long-running international job board for geoscience, remote sensing, and GIS positions  
   https://www.earthworks-jobs.com/
 
-### 2B. Geo · Mainland China and Hong Kong / 中国大陆与香港
+### 3B. Geo · Mainland China and Hong Kong / 中国大陆与香港
 
 #### Spatial Intelligence, Urban AI, and Climate Agents / 空间智能、城市 AI 与气候智能体
 
@@ -370,53 +417,3 @@ Hong Kong's **2027/28 RGC Junior Research Fellow Scheme** university nomination 
   https://umeplab.github.io/openings
 - **Southern University of Science and Technology — Zhan Tian Group** *(postdoc call dated September 2024, "valid until filled"; confirm it is live)* — Urban flood risk and AI-supported decision-making; the call asks for experience in WRF, hydrological or hydrodynamic modelling, storm surge, or risk assessment<br>中文：南方科技大学环境科学与工程学院田展课题组：城市洪涝风险与 AI 决策；2024 年 9 月的启事写明长期有效、聘满为止，要求具备 WRF、水文水动力建模、风暴潮或风险评估经验之一，需确认是否仍在招<br>
   https://ese.sustech.edu.cn/jobs/2935.html
-
----
-
-## 3. Fellowship Schemes for Either Line / 博后资助计划（两条线通用）
-
-### 3A. China and Hong Kong Schemes / 中国与香港资助计划
-
-*These schemes are labels and funding packages rather than labs: secure a host group first (from the lists below), then apply through the scheme. All 2026 rounds have closed; the 2027 rounds open around January to March 2027 (Hong Kong JRFS: nominations around October), which fits a 2027 PhD completion.*
-
-*这些计划本身不是课题组，而是"头衔 + 经费"：先确定下面清单中的合作导师，再通过计划申请。2026 年各轮次均已截止，2027 年轮次约在 2027 年 1–3 月开放（香港 JRFS 约在 10 月提名），与 2027 年博士毕业时间吻合。*
-
-- **RGC Junior Research Fellow Scheme (JRFS, formerly the RGC Postdoctoral Fellowship Scheme)** *(Hong Kong government flagship; university nomination only)* — About 60 awards a year at roughly HK$430k per year for 24 months plus an optional 12, with a path to an Assistant Professor or Research Assistant Professor post and HK$140k per year of research funding; eligible if the PhD is conferred on or after 1 January 2023 or expected by 31 August 2027. Each UGC-funded university nominates up to 15 candidates (2027/28 nominations due to the UGC 30 October 2026), so line up a Hong Kong host well before the following October<br>中文：研资局初级研究员计划（原"研资局博士后奖学金计划"），香港政府旗舰博后项目，仅限大学提名：每年约 60 个名额，年薪约 43 万港币，为期 24 个月，可再续 12 个月，并有机会转为助理教授或研究助理教授，另有每年 14 万港币科研经费；2023 年 1 月 1 日后获得或预计 2027 年 8 月 31 日前获得博士学位即可申请。每所资助大学最多提名 15 人（2027/28 年度提名须于 2026 年 10 月 30 日前提交研资局），应提前一年联系香港合作导师<br>
-  https://www.ugc.edu.hk/eng/rgc/funding_opport/jrfs/
-- **Tsinghua University Shuimu Scholar Program** *(two rounds a year, around March and September)* — Tsinghua's flagship postdoc brand: ¥300k per year before tax for two to three years plus campus housing or a ¥42k annual housing allowance; can be paired with any Tsinghua host, including the Shenzhen International Graduate School (SIGS)<br>中文：清华大学"水木学者"计划，清华最高层次博后项目：税前年薪 30 万元，为期 2–3 年，另提供校内住房或每年 4.2 万元住房补贴；可与任一清华合作导师（含深圳国际研究生院）搭配申请<br>
-  https://postdoctor.tsinghua.edu.cn/info/zxtz/2174 · https://postdoctor.tsinghua.edu.cn/info/zxtz/2097
-- **Peking University Boya Postdoctoral Fellowship** *(next call expected around January 2027)* — Up to about 380 awards a year: ¥200k per year before tax plus a ¥60k housing allowance and a ¥30k–90k supervisor top-up, for 24 months; age 35 or under, PhD within three years, and in-progress PhDs may apply<br>中文：北京大学博雅博士后：每年最多约 380 个名额，税前年薪 20 万元，另有 6 万元住房补贴及合作导师 3–9 万元配套，为期 24 个月；35 岁以下、博士毕业 3 年内，在读博士亦可申请<br>
-  https://postdocs.pku.edu.cn/tzgg/f6f8ed4941c94e92ae8528edb7facc66.htm
-- **China Postdoctoral Science Foundation — Postdoctoral Innovative Talent Support Program (A tier of the National Funded Postdoctoral Researcher Program)** *(national; next call expected around February 2027)* — The most prestigious national postdoc label and it stacks on top of a host-group offer: Tier A ¥280k per year plus a one-off ¥80k research grant for two years (about 500 awards); Tier B ¥180k per year (about 1,000 awards); Tier C ¥120k per year; for candidates entering a postdoctoral station that year. The former international-exchange "introduction" track no longer appears in the 2026 notices, so overseas PhDs should apply through this program<br>中文：中国博士后科学基金会"博士后创新人才支持计划"（博新计划，即国家资助博士后研究人员计划 A 档）：国家级最高层次博后头衔，可与合作导师岗位叠加；A 档每年 28 万元，另有一次性 8 万元科研经费，为期 2 年（约 500 人）；B 档每年 18 万元（约 1000 人）；C 档每年 12 万元；须当年进站。2026 年通知中已不见原"国际交流计划引进项目"，海外博士宜通过本计划申请<br>
-  https://www.chinapostdoctor.org.cn/
-- **Westlake Fellows Program, Westlake University (Hangzhou)** *(spring call; next expected early 2027)* — Independent-PI fellowship for researchers within two years of the PhD, including those about to graduate: run your own small lab for three years (renewable for three more) without teaching duties, with AI an eligible area; Hangzhou adds postdoc and retention subsidies<br>中文：西湖大学 Westlake Fellows（西湖学者）计划：面向博士毕业 2 年内（含应届）的独立 PI 型项目，可独立组建小型实验室，为期 3 年，可续 3 年，无教学任务，AI 方向可申请；杭州另有博后生活补贴与留杭奖励<br>
-  https://westlakefellows.westlake.edu.cn/
-- **Zhejiang University Postdoctoral Program (including the Qiushi postdoc track)** *(Hangzhou; rolling, group-based)* — Group advertisements report ¥260k–450k per year for regular postdocs and higher packages for the Qiushi track, plus Hangzhou's retention award; confirm current figures with the host group<br>中文：浙江大学博士后（含"求是博士后"）：课题组招聘广告显示普通博后年薪约 26–45 万元，求是博后更高，另有杭州留杭奖励；具体待遇以课题组当期公告为准<br>
-  https://hr.zju.edu.cn/postdoctor/
-- **NYU Shanghai Postdoctoral Fellowship Program** *(deadline 12 February 2027; earliest start 1 September 2027; checked 26 November 2026)* — Up to twelve fellowships a year, open to all areas, for one- or two-year terms; PhD within three years and conferred by the start date. The application needs an endorsement letter from a full-time NYU Shanghai faculty mentor, so contact a host first<br>中文：上海纽约大学校级博士后项目：每年最多 12 个名额，不限学科，聘期 1–2 年；要求博士毕业 3 年内且入职前取得学位。申请材料须包含上纽全职教师的导师背书信，应先联系合作导师；2027 年 2 月 12 日截止，最早 2027 年 9 月 1 日入职<br>
-  https://apply.interfolio.com/198080
-
-### 3B. Open-Discipline Fellowships / 不限学科的海外奖学金
-
-- **Schmidt Science Fellows** — Highly selective interdisciplinary postdoctoral fellowship that asks fellows to pivot into a new discipline; a strong fit for GeoAI researchers moving toward AI4Science or Earth-system applications  
-  https://schmidtsciencefellows.org/
-- **Miller Research Fellowship (UC Berkeley)** — Three-year independent fellowship at the Miller Institute for Basic Research in Science; open to all sciences, including Earth and computational sciences  
-  https://miller.berkeley.edu/
-- **Branco Weiss Fellowship — Society in Science** — Up-to-five-year, globally portable fellowship for researchers pursuing unconventional ideas at the interface of science and society  
-  https://brancoweissfellowship.org/
-- **Marie Skłodowska-Curie Postdoctoral Fellowships (MSCA-PF)** — The EU's flagship postdoc scheme (European and Global tracks); host institutions across Europe include leading GIScience and Earth observation groups  
-  https://marie-sklodowska-curie-actions.ec.europa.eu/
-- **Alexander von Humboldt Research Fellowship** — Flexible 6–24 month fellowship for postdoctoral research at any institution in Germany  
-  https://www.humboldt-foundation.de/
-- **Royal Society Newton International Fellowships** — Two-year fellowship for early-career researchers moving to the UK in the natural sciences  
-  https://royalsociety.org/grants-schemes-awards/grants/newton-international/
-- **MBZUAI Ruwwad AI Scholars (RAIS) Postdoctoral Fellowship** — Two-year, fully funded postdoc placed at leading research institutions worldwide, run by Mohamed bin Zayed University of Artificial Intelligence to build the UAE's future AI faculty. Open to researchers from any discipline who want to bring AI and computational methods into their work, so prior AI specialization is not required. The fellowship covers stipend, research funds, insurance, relocation, and conference travel at no cost to the host. *Eligibility is restricted to UAE nationals* who completed their PhD between spring 2024 and spring 2026; applications for the second cohort are open. Contact: RAIS@mbzuai.ac.ae  
-  https://mbzuai.ac.ae/admissions/ruwwad-ai-scholars-postdoctoral-fellowship
-
----
-
-### Industry Programs and Research Labs / 企业校招计划与产业研究院
-
-*Moved to [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md#4-china-top-phd-hiring-programs-and-industry-labs): top-PhD campus hiring programs, industry research labs, and companies to monitor.*
-
-*企业顶尖博士校招计划、产业研究院和持续观察的公司已移到 [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md#4-china-top-phd-hiring-programs-and-industry-labs)。*

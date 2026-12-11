@@ -20,9 +20,9 @@ covering theory, models, datasets, software, and applications in geospatial inte
 | **[Research Philosophy](RESEARCH_PHILOSOPHY.md)** | Vision, ambition, and guiding research principles | 研究愿景与原则 |
 | **[Research Philosophy Summary](RESEARCH_PHILOSOPHY_SUMMARY_ZH.md)** | Chinese summary of the core research view, the GeoAI framework, and paper positioning | 中文提炼版：核心科研观、GeoAI 框架与论文定位 |
 | **[Research Positioning](RESEARCH_POSITIONING_ZH.md)** | Chinese working notes on the dissertation and research entry points | 中文推演稿：博士代表作与研究入口 |
-| **[Career Overview](CAREER_OVERVIEW_ZH.md)** | One-page Chinese overview: AI postdocs, Geo postdocs, AI jobs, Geo jobs, each split US and China, plus a deadline timeline | 出路总览：AI 博后、Geo 博后、AI 岗位、Geo 岗位，分中美，附时间表 |
-| **[Postdoc Opportunities](POSTDOC_OPPORTUNITIES.md)** | Postdoc shortlists in two lines, AI and Geo, each split US and China, plus fellowship schemes and a deadline table | 博士后机会清单：AI 博后、Geo 博后，各分中美，附资助计划和截止表 |
-| **[Industry and Company Opportunities](INDUSTRY_OPPORTUNITIES.md)** | Internships, hiring programs, and company profiles in the United States, China, and elsewhere, with a company index | 企业与产业机会：中美及其他地区的实习、校招计划和公司介绍，附公司索引 |
+| **[Career Overview](CAREER_OVERVIEW_ZH.md)** | One-page Chinese overview: AI postdocs and AI jobs first, then fellowships and a deadline timeline, with the Geo line last as the fallback | 出路总览：AI 博后、AI 岗位在前，资助计划和时间表居中，Geo 线作为保底放最后 |
+| **[Postdoc Opportunities](POSTDOC_OPPORTUNITIES.md)** | Postdoc shortlists: AI line first, then fellowship schemes, Geo line last as the fallback; each split US and China, with a deadline table | 博士后机会清单：AI 博后在前，资助计划其次，Geo 博后作为保底放最后，各分中美，附截止表 |
+| **[Industry and Company Opportunities](INDUSTRY_OPPORTUNITIES.md)** | AI internships, hiring programs, and five-city AI roles first; Geo company profiles last as the fallback, with a company index | 企业与产业机会：AI 实习、校招计划和五城 AI 岗在前，Geo 公司作为保底放最后，附公司索引 |
 | **[Startup Opportunities](STARTUP_OPPORTUNITIES_ZH.md)** | Chinese survey of US and China startup paths: YC, MiraclePlus, NSF I-Corps and SBIR, Hong Kong, and visa notes | 中美初创机会调研：YC、奇绩创坛、NSF 资助、香港计划与身份合规 |
 | **[Paper Library](https://github.com/rayford295/papers-rayford-selected)** | Papers I collect and read closely, grouped into AI foundations, spatial intelligence, and disaster intelligence | 论文库：我收集和精读的论文，按 AI 基础、空间智能、灾害智能分类整理 |
 
@@ -733,15 +733,13 @@ sub-meter scenes. Adapted from a Chinese-language overview of public disaster-im
 
 Company and industry opportunities now live in their own file: **[INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md)**.
 
-企业与产业机会清单已单独放在 **[INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md)**，按美国、中国和其他地区分组，并附公司索引。
+企业与产业机会清单已单独放在 **[INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md)**：AI 岗在前，Geo 公司作为保底放在最后，并附公司索引。
 
 - [Big Tech AI/ML Research Internships](INDUSTRY_OPPORTUNITIES.md#1-big-tech-aiml-research-internships)
-- [Companies in the United States](INDUSTRY_OPPORTUNITIES.md#2-companies-in-the-united-states)
-- [Companies in China](INDUSTRY_OPPORTUNITIES.md#3-companies-in-china) and [China: Top-PhD Hiring Programs and Industry Labs](INDUSTRY_OPPORTUNITIES.md#4-china-top-phd-hiring-programs-and-industry-labs)
-- [China: Full-Time AI Roles in Five Cities (Fall 2027 Start)](INDUSTRY_OPPORTUNITIES.md#4b-china-full-time-ai-roles-in-five-cities-fall-2027-start)
-- [Companies in Europe, Canada, Japan, and Remote](INDUSTRY_OPPORTUNITIES.md#5-companies-in-europe-canada-japan-and-remote)
-- [Research Institutes and Fellowship Programs](INDUSTRY_OPPORTUNITIES.md#6-research-institutes-and-fellowship-programs)
-- [Reality Capture and Spatial Computing Company Map](INDUSTRY_OPPORTUNITIES.md#7-reality-capture-and-spatial-computing-company-map)
+- [United States: Current AI Research Openings for a 2027 PhD](INDUSTRY_OPPORTUNITIES.md#2-united-states-current-ai-research-openings-for-a-2027-phd)
+- [China: Top-PhD Hiring Programs and Industry Labs](INDUSTRY_OPPORTUNITIES.md#3-china-top-phd-hiring-programs-and-industry-labs)
+- [China: Full-Time AI Roles in Five Cities (Fall 2027 Start)](INDUSTRY_OPPORTUNITIES.md#4-china-full-time-ai-roles-in-five-cities-fall-2027-start)
+- Geo line, the fallback / Geo 线（保底）: [Companies in the United States](INDUSTRY_OPPORTUNITIES.md#6-companies-in-the-united-states), [Companies in China](INDUSTRY_OPPORTUNITIES.md#7-companies-in-china), [Europe, Canada, Japan, and Remote](INDUSTRY_OPPORTUNITIES.md#8-companies-in-europe-canada-japan-and-remote), [Research Institutes](INDUSTRY_OPPORTUNITIES.md#9-research-institutes-and-fellowship-programs), [Reality Capture Company Map](INDUSTRY_OPPORTUNITIES.md#10-reality-capture-and-spatial-computing-company-map)
 
 ---
 
@@ -753,9 +751,9 @@ The postdoc list now lives in its own file: **[POSTDOC_OPPORTUNITIES.md](POSTDOC
 
 - [1A. AI Postdocs · US and International](POSTDOC_OPPORTUNITIES.md#1a-ai--united-states-and-international--美国及海外)
 - [1B. AI Postdocs · Mainland China and Hong Kong](POSTDOC_OPPORTUNITIES.md#1b-ai--mainland-china-and-hong-kong--中国大陆与香港), including [CS, AI, and Computer Vision Postdocs in Six Cities](POSTDOC_OPPORTUNITIES.md#cs-ai-and-computer-vision-postdocs-in-six-cities)
-- [2A. Geo Postdocs · US and International](POSTDOC_OPPORTUNITIES.md#2a-geo--united-states-and-international--美国及海外)
-- [2B. Geo Postdocs · Mainland China and Hong Kong](POSTDOC_OPPORTUNITIES.md#2b-geo--mainland-china-and-hong-kong--中国大陆与香港)
-- [3. Fellowship Schemes for Either Line](POSTDOC_OPPORTUNITIES.md#3-fellowship-schemes-for-either-line--博后资助计划两条线通用)
+- [2. Fellowship Schemes for Either Line](POSTDOC_OPPORTUNITIES.md#2-fellowship-schemes-for-either-line--博后资助计划两条线通用)
+- [3A. Geo Postdocs (fallback) · US and International](POSTDOC_OPPORTUNITIES.md#3a-geo--united-states-and-international--美国及海外)
+- [3B. Geo Postdocs (fallback) · Mainland China and Hong Kong](POSTDOC_OPPORTUNITIES.md#3b-geo--mainland-china-and-hong-kong--中国大陆与香港)
 
 ---
 
