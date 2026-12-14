@@ -6,10 +6,10 @@
 **AI postdocs** (computer science, machine learning, agents) and **Geo postdocs**
 (GIScience, remote sensing, Earth systems, urban and disaster AI), each split into the
 United States and international, and Mainland China and Hong Kong. The AI line comes first,
-then fellowship schemes that fund either line; the Geo line is the fallback and comes last. Check the official page before applying because deadlines and
+then fellowship schemes that fund either line; the Geo line comes last. Check the official page before applying because deadlines and
 funding can change.*
 
-*按两条线整理：**AI 博后**和 **Geo 博后**，每条线分美国及海外、中国大陆与香港。AI 线在前，其次是两条线都能用的资助计划，Geo 线是保底，放在最后。*
+*按两条线整理：**AI 博后**和 **Geo 博后**，每条线分美国及海外、中国大陆与香港。AI 线在前，其次是两条线都能用的资助计划，Geo 线在后。*
 
 ## Contents
 
@@ -22,8 +22,8 @@ funding can change.*
 | | ↳ [CS, AI, and Computer Vision Postdocs in Six Cities](#cs-ai-and-computer-vision-postdocs-in-six-cities) | 六城 CS、AI 与计算机视觉博士后 | 27 |
 | 2A | [China and Hong Kong Schemes](#2a-china-and-hong-kong-schemes--中国与香港资助计划) | 资助计划：JRFS、水木、博雅、博新、上海纽约等 | 7 |
 | 2B | [Open-Discipline Fellowships](#2b-open-discipline-fellowships--不限学科的海外奖学金) | 不限学科的海外博后奖学金 | 7 |
-| 3A | [Geo · US and International](#3a-geo--united-states-and-international--美国及海外) | Geo 博后（保底）：美国及海外的 GIScience、遥感、地球系统 | 15 |
-| 3B | [Geo · China and Hong Kong](#3b-geo--mainland-china-and-hong-kong--中国大陆与香港) | Geo 博后（保底）：中国大陆与香港 | 35 |
+| 3A | [Geo · US and International](#3a-geo--united-states-and-international--美国及海外) | Geo 博后：美国及海外的 GIScience、遥感、地球系统 | 15 |
+| 3B | [Geo · China and Hong Kong](#3b-geo--mainland-china-and-hong-kong--中国大陆与香港) | Geo 博后：中国大陆与香港 | 35 |
 | | ↳ [Spatial Intelligence, Urban AI, and Climate Agents](#spatial-intelligence-urban-ai-and-climate-agents--空间智能城市-ai-与气候智能体) | 空间智能、城市 AI 与气候智能体 | 10 |
 | | ↳ [GeoAI, Remote Sensing, and Disaster Intelligence](#geoai-remote-sensing-and-disaster-intelligence--geoai遥感与地理灾害) | GeoAI、遥感与地理灾害 | 25 |
 
@@ -31,7 +31,7 @@ funding can change.*
 
 **Industry roles / 企业机会：** see [INDUSTRY_OPPORTUNITIES.md](INDUSTRY_OPPORTUNITIES.md); full-time roles by city / 五城全职岗位: [section 4](INDUSTRY_OPPORTUNITIES.md#4-china-full-time-ai-roles-in-five-cities-fall-2027-start).
 
-**One-page overview / 一页总览：** [CAREER_OVERVIEW_ZH.md](CAREER_OVERVIEW_ZH.md) sorts this list and the industry list into four lines: AI postdocs and AI jobs first, Geo postdocs and Geo jobs last as the fallback, each split into the US and China. / 把本清单和企业清单按四条线重排：AI 博后、AI 岗位在前，Geo 博后、Geo 岗位作为保底放最后，分中美。
+**One-page overview / 一页总览：** [CAREER_OVERVIEW_ZH.md](CAREER_OVERVIEW_ZH.md) sorts this list and the industry list into four lines: AI postdocs and AI jobs first, then Geo postdocs and Geo jobs, each split into the US and China. / 把本清单和企业清单按四条线重排：AI 博后、AI 岗位在前，Geo 博后、Geo 岗位在后，分中美。
 
 ### Upcoming Deadlines / 近期截止（as of 8 December 2026）
 
@@ -305,7 +305,7 @@ Hong Kong's **2027/28 RGC Junior Research Fellow Scheme** university nomination 
 
 ---
 
-## 3. Geo Postdocs (Fallback) / Geo 博后（保底）
+## 3. Geo Postdocs / Geo 博后
 
 ### 3A. Geo · United States and International / 美国及海外
 

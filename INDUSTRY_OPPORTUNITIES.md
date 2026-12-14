@@ -15,7 +15,7 @@
 | 3 | [China: Top-PhD Hiring Programs and Industry Labs](#3-china-top-phd-hiring-programs-and-industry-labs) | 中国头部企业顶尖博士校招计划和产业研究院 | 14 |
 | 4 | [China: Full-Time AI Roles in Five Cities (Fall 2027 Start)](#4-china-full-time-ai-roles-in-five-cities-fall-2027-start) | 北上广深杭全职 AI 岗位（2027 届、秋季入职），含春招观察表和毕业窗口 | 72 |
 | 5 | [PhD and Academic Career Resources](#5-phd-and-academic-career-resources) | 博士生职业资源 | 1 |
-| | **Geo line (fallback) / Geo 线（保底）** | [Company index / 公司索引](#company-index--公司索引) | |
+| | **Geo line / Geo 线** | [Company index / 公司索引](#company-index--公司索引) | |
 | 6 | [Companies in the United States](#6-companies-in-the-united-states) | 美国的 GeoAI、空间智能和气候风险公司 | 13 |
 | 7 | [Companies in China](#7-companies-in-china) | 中国的空间智能、遥感和基础模型公司 | 5 |
 | 8 | [Companies in Europe, Canada, Japan, and Remote](#8-companies-in-europe-canada-japan-and-remote) | 欧洲、加拿大、日本及远程团队 | 9 |
@@ -295,11 +295,11 @@ Posts at other employers that list Hangzhou: ByteDance Agent Harness and Tencent
 
 ---
 
-## Geo Line (Fallback) / Geo 线（保底）
+## Geo Line / Geo 线
 
-*Everything below is the Geo line: GeoAI, remote sensing, mapping, climate-risk, and reality-capture companies. The search targets the AI roles above first; these are the fallback.*
+*Everything below is the Geo line: GeoAI, remote sensing, mapping, climate-risk, and reality-capture companies.*
 
-*以下是 Geo 线：GeoAI、遥感、测绘、气候风险和实景采集公司。求职以上面的 AI 岗为主，Geo 是保底。*
+*以下是 Geo 线：GeoAI、遥感、测绘、气候风险和实景采集公司。*
 
 ### Company Index / 公司索引
 
