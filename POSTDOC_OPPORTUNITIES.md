@@ -16,10 +16,10 @@ funding can change.*
 | # | Section | 内容 | Entries |
 |---|---|---|---|
 | 1A | [AI · US and International](#1a-ai--united-states-and-international--美国及海外) | AI 博后：美国及海外的计算机、机器学习、数据科学项目 | 28 |
-| 1B | [AI · China and Hong Kong](#1b-ai--mainland-china-and-hong-kong--中国大陆与香港) | AI 博后：中国大陆与香港 | 47 |
+| 1B | [AI · China and Hong Kong](#1b-ai--mainland-china-and-hong-kong--中国大陆与香港) | AI 博后：中国大陆与香港 | 49 |
 | | ↳ [AI Platforms, Vision, and Foundation Models](#ai-platforms-vision-and-foundation-models--ai-平台视觉与基础模型) | AI 平台、视觉与基础模型 | 10 |
 | | ↳ [Agents, Trustworthy AI, and AI + X](#agents-trustworthy-ai-and-ai--x--智能体可信-ai-与-ai--x) | 智能体、可信 AI 与 AI + X | 10 |
-| | ↳ [CS, AI, and Computer Vision Postdocs in Six Cities](#cs-ai-and-computer-vision-postdocs-in-six-cities) | 六城 CS、AI 与计算机视觉博士后 | 27 |
+| | ↳ [CS, AI, and Computer Vision Postdocs in Six Cities](#cs-ai-and-computer-vision-postdocs-in-six-cities) | 六城 CS、AI 与计算机视觉博士后 | 29 |
 | 2A | [China and Hong Kong Schemes](#2a-china-and-hong-kong-schemes--中国与香港资助计划) | 资助计划：JRFS、水木、博雅、博新、上海纽约等 | 7 |
 | 2B | [Open-Discipline Fellowships](#2b-open-discipline-fellowships--不限学科的海外奖学金) | 不限学科的海外博后奖学金 | 7 |
 | 3A | [Geo · US and International](#3a-geo--united-states-and-international--美国及海外) | Geo 博后：美国及海外的 GIScience、遥感、地球系统 | 15 |
@@ -144,7 +144,7 @@ potential.*
   https://career.huawei.com/reccampportal/portal5/postdoc.html
 - **The Chinese University of Hong Kong — Multimedia Laboratory (MMLab)** *(postdoctoral openings advertised; verify current intake)* — One of the leading computer-vision and deep-learning labs in Hong Kong, with postdoctoral openings and research spanning computer vision, machine learning, multimodal perception, and medical imaging; a strong route for building core vision capability before moving into spatial or physical-world AI products<br>中文：香港中文大学多媒体实验室，长期深耕计算机视觉和深度学习，页面明确提到博士后招收，并覆盖计算机视觉、机器学习、多模态感知和医学影像；适合先强化核心视觉能力，再向空间智能或物理世界 AI 产品拓展<br>
   https://mmlab.ie.cuhk.edu.hk/join_us.html
-- **HKUST — Hong Kong Generative AI Research and Development Center** *(current Post-doctoral Fellow opening)* — LLMs, visual foundation models, generative AI, multimodal models, and intelligent agents; useful for building general-purpose AI and generative-visual capabilities before choosing a vertical market<br>中文：大语言模型、视觉基础模型、生成式 AI、多模态模型和智能体；适合先积累通用 AI 与生成视觉能力，再选择垂直创业场景<br>
+- **Hong Kong Generative AI Research and Development Center (HKGAI), led by HKUST** *(Post-doctoral Fellow, HKGAI0003; 1–2 years)* — LLMs, visual foundation models, generative AI, multimodal models, and intelligent agents<br>中文：港科大牵头的香港生成式 AI 研发中心招聘博士后，编号 HKGAI0003，聘期 1–2 年，方向包括大语言模型、视觉基础模型、生成式 AI、多模态和智能体<br>
   https://hkustcareers.hkust.edu.hk/hong-kong-generative-ai-research-and-development-center-limited/hkgai0003
 - **HKUST — Hong Kong Center for Construction Robotics** *(current Post-doctoral Fellow opening)* — Robotics SLAM, decision planning, computer vision, machine learning, and visual–LiDAR–IMU sensor fusion for physical-world systems; strong product potential in robotics, construction, inspection, and autonomous operations<br>中文：机器人 SLAM、决策规划、计算机视觉、机器学习和视觉–LiDAR–IMU 多传感器融合；在机器人、建筑、巡检和自主作业方向具有较强产品化潜力<br>
   https://hkustcareers.hkust.edu.hk/hong-kong-center-for-construction-robotics-limited/cr0003
@@ -165,13 +165,13 @@ potential.*
   https://ai.gzhu.edu.cn/info/1210/2512.htm
 - **ShanghaiTech University SIST — Yuexin Ma Group (Shanghai)** *(one postdoc; age 38 or under)* — Multimodal large models, embodied intelligence, and computer vision<br>中文：上海科技大学信息学院马月昕课题组：招 1 名博士后，多模态大模型、具身智能、计算机视觉，年龄 38 岁以下<br>
   https://www.ifegg.com/html/13217.html
-- **The Chinese University of Hong Kong — Xiangyu Yue (IE / MMLab)** *(postdoc opportunities stated on homepage; undated, checked 26 November 2026)* — Multimodal AI, agentic AI, embodied AI, and "AI + X"; a route into agent methods for applicants bringing a geospatial application<br>中文：香港中文大学岳翔宇（信息工程系 / MMLab）：多模态 AI、智能体 AI、具身智能和 "AI + X"；主页写明有博士后机会，适合带着地理空间应用去做智能体方法的申请人<br>
+- **The Chinese University of Hong Kong — Xiangyu Yue (IE / MMLab)** *(postdoc opportunities stated on homepage; checked 19 December 2026)* — Multimodal AI, agentic AI, embodied AI, and AI + X. The 2027 funded places on the same page are PhD places. Ask about postdoc funding and start dates by email<br>中文：香港中文大学岳翔宇（信息工程系 / MMLab）：多模态、智能体与具身 AI。主页列有博后机会。2027 年全额资助对应博士生，博后经费和入职时间需邮件确认<br>
   https://xyue.io
 - **Tsinghua University College of AI — Jia Li Group** *(recruiting postdoctoral researchers per homepage; page updated 11 November 2026)* — Trustworthy and safe AI agents and domain agents for scientific research; a new group, and a close match for work on agent accountability, evaluation, and harnesses<br>中文：清华大学人工智能学院李佳课题组：可信与安全的智能体，以及面向科研的领域智能体；新建课题组，主页写明招收博士后，与智能体问责、评测和 harness 方向契合<br>
   https://lj2lijia.github.io/ · https://collegeai.tsinghua.edu.cn/rydw/qzpi/lijia.htm
 - **Tsinghua University College of AI — Yiming Li Group** *(looking for postdocs per homepage; undated, checked 26 November 2026)* — Spatial intelligence, digital twins, and city-scale view extrapolation and visual localization; adjacent to street-view and satellite cross-view generation<br>中文：清华大学人工智能学院李一鸣课题组：空间智能、数字孪生、城市尺度的视角外推合成和视觉定位；与街景和卫星跨视角生成相邻，主页写明招博士后<br>
   https://yimingli-page.github.io/ · https://collegeai.tsinghua.edu.cn/rydw/qzpi/liyiming.htm
-- **Peking University School of Computer Science — "AI+X" Interdisciplinary Postdocs (Tengjiao Wang)** *(1–2 full-time postdocs; posted 23 April 2026, closes 31 December 2026)* — Cross-disciplinary "AI+X" research between AI and the humanities, social sciences, science, and engineering; the call explicitly welcomes applicants from science and engineering backgrounds with AI application skills<br>中文：北京大学计算机学院 "AI+X" 交叉领域全职博士后（王腾蛟）：招 1–2 人，面向人工智能与人文社科、理工交叉方向，明文接受有 AI 应用能力的理工科背景；2026 年 4 月 23 日发布，12 月 31 日截止<br>
+- **Peking University School of Computer Science — "AI+X" Interdisciplinary Postdocs (Tengjiao Wang)** *(1–2 full-time postdocs; closes 31 December 2026)* — Cross-disciplinary AI research. The appointment is through the School of Computer Science, with salary support from the Qingdao institute. Confirm the work location<br>中文：北京大学计算机学院 "AI+X" 交叉领域全职博士后（王腾蛟）：招 1–2 人，明文接受有 AI 应用能力的跨学科背景，12 月 31 日截止。培养挂靠北大计算机学院，青岛研究院提供配套薪酬，申请前确认常驻地点<br>
   https://postdocs.pku.edu.cn/zpxx/48a6cffb9c2e4441a58cf75ccfa78efb.htm
 - **The University of Hong Kong ECE — Edith Ngai / IoT Lab** *(multiple postdocs sought per lab page; undated, checked 26 November 2026)* — LLM-empowered smart systems, edge general intelligence, and AI for networking, with smart cities among the group's research areas<br>中文：香港大学电机电子工程系 Edith Ngai 物联网实验室：LLM 赋能的智能系统、边缘通用智能和网络 AI，研究方向含智慧城市；课题组页写明招多名博士后<br>
   https://web.ece.hku.hk/~iotlab/
@@ -186,7 +186,7 @@ potential.*
 
 *北京、上海、广州、深圳、杭州和香港的名校博士后。研究方向以通用计算机视觉、视觉语言模型、生成式 AI、机器学习和具身智能为主。*
 
-The shortlist covers Peking University, Tsinghua University, Fudan University, Shanghai Jiao Tong University, Zhejiang University, HKU, HKUST, and CUHK, with the employing institutions in Guangzhou and Shenzhen named separately. Sources checked **20 November 2026**. A dated posting gives the advertised terms. For lab and rolling calls, contact the supervisor to check funded vacancies and the start date.
+The shortlist covers Peking University, Tsinghua University, Fudan University, Shanghai Jiao Tong University, Zhejiang University, HKU, HKUST, and CUHK, with the employing institutions in Guangzhou and Shenzhen named separately. Sources first checked **20 November 2026**. Selected Beijing and Hong Kong entries were updated **19 December 2026**. A dated posting gives the advertised terms. For lab and rolling calls, contact the supervisor to check funded vacancies and the start date.
 
 名单按工作地点排列。注明具体日期的是公告所列时间。课题组招募和长期招聘请先确认有经费的名额、博士专业资格和入职时间。港科大（广州）与港中大（深圳）的岗位由相应学校发布。
 
@@ -196,7 +196,8 @@ The shortlist covers Peking University, Tsinghua University, Fudan University, S
 
 | Host / 合作单位 | Research / 研究方向 | Recruitment / 招聘信息 |
 | --- | --- | --- |
-| Peking University CS · Hao Tang / 北大计算机学院唐浩 | Generative AI, world models, and embodied intelligence / 生成式 AI、世界模型、具身智能 | The PI invites postdoc applications. Ask about the intake. [PI recruitment](https://ha0tang.github.io/) |
+| Peking University CS · Hao Tang / 北大计算机学院唐浩 | Generative AI, world models, and embodied intelligence / 生成式 AI、世界模型、具身智能 | The PI invites postdoc applicants to email a research idea, CV, and transcript. Ask about autumn 2027. [PI recruitment](https://ha0tang.github.io/) |
+| Peking University Wangxuan Institute · Yuxin Peng, MIPL / 北大王选所彭宇新 | Multimodal foundation models, image and video understanding, and cross-media analysis / 多模态大模型、图像和视频理解、跨媒体分析 | Current PhD students may send materials early. A PhD is required by appointment. Ask about 2027 vacancies. [Lab recruitment](https://mipl.pku.edu.cn/recruit/recruit.php?id=postdoctor) |
 | Peking University Wangxuan Institute · Wei Hu / 北大王选计算机研究所胡玮 | 3D vision, multimodal scene understanding, and 3D generation / 三维视觉、多模态场景理解与三维生成 | The PI invites postdocs to send a CV. [PI recruitment](https://www.wict.pku.edu.cn/huwei/) |
 | Tsinghua EE · Guijin Wang, Visual Computing Lab / 清华电子系王贵锦 | Multimodal object recognition and low-level image reconstruction / 多模态目标识别、低层图像重建 | The lab lists two research tracks. Check degree and project requirements. [Lab recruitment](https://image.ee.tsinghua.edu.cn/#join) |
 | Peking University CS · Tong Yang / 北大计算机学院杨仝 | VLMs, world models, multi-agent models, and efficient training and inference / 视觉语言模型、世界模型、多智能体、高效训推 | 2–3 posts, until filled. The call specifies a related PhD, a qualifying first-author paper, and distributed-training experience. [Official posting](https://postdocs.pku.edu.cn/zpxx/af7c4c5ece7a4af4ada427f05f3a101a.htm) |
@@ -245,9 +246,10 @@ For the next Boya round, [Yizhou Wang's PKU CVDA group](https://cfcs.pku.edu.cn/
 | Host / 合作单位 | Research / 研究方向 | Recruitment / 招聘信息 |
 | --- | --- | --- |
 | HKU School of Computing and Data Science · Kai Han, Visual AI Lab / 港大 Kai Han 视觉 AI 实验室 | VLMs, open-world visual learning, and grounded reasoning / 视觉语言模型、开放世界视觉学习、视觉证据推理 | The lab lists postdoc opportunities and asks for a CV and transcripts. [Lab recruitment](https://visual-ai.github.io/) |
+| HKU EEE and IDS · Xihui Liu / 港大 Xihui Liu | Generative, multimodal, and embodied AI, including video world models / 生成式、多模态和具身 AI，含视频世界模型 | The PI explicitly invites postdoctoral applicants to email. Ask about project funding and an autumn 2027 start. [PI recruitment](https://xh-liu.github.io/) |
 | HKUST CSE · Dan Xu / 港科大计算机系徐丹 | Multimodal representation learning and 2D/3D scene understanding / 多模态表征学习、二维与三维场景理解 | The PI lists postdoc opportunities for **spring and fall 2027**. [PI recruitment](https://www.danxurgb.net/) |
 | HKU EEE · Xiaojuan Qi / 港大齐晓娟 | Vision for robotics, 3D scene reconstruction, and multimodal spatial understanding / 机器人视觉、三维场景重建、多模态空间理解 | The PI lists one robotics-vision postdoc. Confirm the intake. [PI recruitment](https://xjqi.github.io/) |
-| HKU · Situated Reality Lab / 港大 Situated Reality 实验室 | Multimodal and embodied AI, XR, and interactive systems / 多模态与具身 AI、扩展现实与交互系统 | The lab advertises **1–2 funded postdoc positions starting in 2027**. Use the postdoc form on the page. [Lab recruitment](https://www.situated-reality.org/join-us/) |
+| HKU · Situated Reality Lab / 港大 Situated Reality 实验室 | Multimodal and embodied AI, XR, and interactive systems / 多模态与具身 AI、扩展现实与交互系统 | Rolling enquiries. Start dates are **1 September–1 November** each year. Email and submit the form at least eight months ahead to coordinate funding. [Lab recruitment](https://www.situated-reality.org/join-us/) |
 | CUHK · Multimedia Laboratory / 港中大多媒体实验室 | Computer vision and deep learning / 计算机视觉与深度学习 | The lab invites postdocs to email a CV. Confirm a supervisor and funded project. [Lab recruitment](https://mmlab.ie.cuhk.edu.hk/join_us.html) |
 | HKUST · Sai-Kit Yeung / 港科大 Sai-Kit Yeung 团队 | 3D reconstruction, 3D scene understanding, and image enhancement / 三维重建、三维场景理解、图像增强 | The lab advertises project postdocs. Its page lists immediate openings, so confirm whether the relevant project can start in 2027. [PI recruitment](https://saikit.org/opportunities.html) |
 
