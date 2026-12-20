@@ -118,7 +118,7 @@ This section lists full-time roles for a PhD who graduates in summer 2027 and st
 
 **How each row was checked / 核实标记**
 
-- **[O]** The employer's own careers page, or the job data that page loads, was read on 28 November 2026.
+- **[O]** The employer's own careers page, or the job data that page loads, was read on 28 November 2026 or on the later date given in the row.
 - **[R]** Only a repost of the employer's notice or a news article was readable. Confirm on the official portal before applying.
 - "Listed" means the posting was still shown on the portal that day. No portal showed a closing date unless the row gives one.
 - "Window" is the graduation window the employer states for the class of 2027. For graduates of overseas universities, Alibaba and Li Auto state that the date on the degree certificate counts.
@@ -161,18 +161,27 @@ A degree dated August 2027 falls inside the first three window types. It falls o
 
 ### Beijing 北京
 
+**2026-12-19 复核。** 下表标注日期的职位均读过雇主的招聘列表或职位详情。校招岗位按秋季到岗准备，社招或混合渠道需确认是否接受 2027 年应届及预计到岗日期。
+
+优先看美团 LongCat 的基座评测、百度 AIDU 的可审计智能体评测，以及字节 Seed 的实时多模态交互。如果主打工程，优先看百度 Agent Harness、DeepSeek Agent 平台和小米大模型智能体。
+
 | Employer and Team / 公司与团队 | Roles and Direction / 岗位与方向 | Recruitment / 招聘信息 |
 | --- | --- | --- |
-| Baidu, agent teams / 百度智能体 | 2027AIDU-智能体算法研究员 (J102506), Agent Harness 研发工程师 (J100815), 智能体算法工程师 (J101017). Auditable agent evaluation, sandbox and execution constraints, case replay | [O] Listed. J102506 asks for a PhD in computer science, AI, automation, operations research, or software engineering. [Official list](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) |
+| **Meituan LongCat / 美团 LongCat** | **基座评测与认知分析算法研究员**。Agent 能力方向做多阶段评测、日志归因和失败用例回归。多模态前沿交互方向做工具调用、GUI 和视觉交互评测 | [O] 12-19 核对，正式应届，北京、上海。官网注明可投 3 个岗位，同期只有 1 个流程，第一志愿优先。[Agent 能力评测 4531810116](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4531810116&highlightType=campus) · [多模态交互评测 4530490380](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4530490380&highlightType=campus) |
+| Meituan LongCat / 美团 LongCat | **基础模型通用 Agent 算法研究员**，做长任务强化学习与多模态交互。**基础模型–多模态**，做原生图像、视频与文本建模和训练 | [O] 12-19 核对，正式应届，均含北京。[通用 Agent 4531538373](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4531538373&highlightType=campus) · [基础模型多模态 4529954465](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4529954465&highlightType=campus) · [北京应届筛选](https://zhaopin.meituan.com/web/longcat?cityList=001001&hiringType=1_1-8) |
+| **Baidu, agent teams / 百度智能体** | 2027AIDU 智能体算法研究员做可审计的评估、失败模式识别和案例回放。Agent Harness 研发工程师做状态管理、执行约束和反馈闭环 | [O] 12-19 核对，北京校招。AIDU 研究岗列出计算机、AI、自动化、运筹优化、软件工程等相关专业。[研究员 J102506](https://talent.baidu.com/jobs/detail/GRADUATE/cbdc8a04-785e-483e-9037-43c2b7fa873e) · [Harness 研发 J100815](https://talent.baidu.com/jobs/detail/GRADUATE/8683fc23-9bff-4d25-84b2-f5ddce782c5a) |
 | Baidu, multimodal / 百度多模态 | 2027AIDU-多模态算法工程师 (J99956; Beijing, Shanghai), 多模态算法工程师 (J100765), 计算机视觉算法工程师 (J100771). Vision-language models, diffusion, video and 3D generation | [O] Listed. Top-venue papers are preferred, not required. [Official list](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) |
 | Baidu Apollo / 百度自动驾驶 | 2027AIDU-世界模型架构师 (J99982), 视觉-语言模型架构师 (J99980), 自动驾驶仿真世界模型算法工程师 (J100727). World models, 3DGS scene reconstruction | [O] Listed. J99982 expects papers at robotics or autonomous-driving venues. [Official list](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) |
 | Meituan 北斗 / 美团北斗计划 | 多模态大语言模型算法研究员, 多模态理解后训练与Agent算法研究员 (4534914406), 大模型算法研究员（Agent RL/RAG/多模态技术）(4533253122; Beijing, Shanghai). Multimodal agents and evaluation of factual consistency | [O] for 4534914406, [R] for the others. News reports say 北斗 recruits all year. [Program page](https://zhaopin.meituan.com/web/beidouprogram) |
-| ByteDance Seed / 字节跳动 Seed | Seed 大模型人才校招, six directions. 视觉智能 covers multimodal pretraining, evaluation of image and video models, and multimodal agents | [O] Program page live, no deadline. [Program](https://seed.bytedance.com/zh/seedearlycareer). Agent Harness and agent-safety posts that list Beijing are in the [Shenzhen table](#shenzhen-深圳) |
+| **ByteDance Seed / 字节跳动 Seed** | **多模态交互算法工程师**做实时视觉后训练、空间关系理解与工具调用。**AI 搜索算法工程师**做 VLM 搜索和供 Agent 使用的多模态检索 | [O] 12-19 核对，两条均为北京正式校招。Seed 应届毕业窗口为 2026-09 至 2027-08。[多模态交互 A109324](https://jobs.bytedance.com/campus/position/7685665306794969397/detail?spread=CYTY853) · [AI 搜索 A49670](https://jobs.bytedance.com/campus/position/7622888910424000773/detail?spread=CYTY853) · [官方计划](https://seed.bytedance.com/zh/seedearlycareer) |
 | Kuaishou / 快手 | 快Star 顶尖技术人才计划 and the 2027 autumn drive. Large models, audio and video; the Kling video-generation team sits here | [R] 快Star is described as open all year. No posting was read on the official portal. [Portal](https://campus.kuaishou.cn) |
-| DeepSeek / 深度求索 | Agent Harness team, 多模态理解研究员, 预训练 and 后训练研究员. Press reports place the Harness roles in Beijing only | [R] Rolling; the experienced-hire portal also takes new graduates. [Portal](https://app.mokahr.com/social-recruitment/high-flyer/140576#/jobs) |
+| **DeepSeek / 深度求索** | 原 **Agent Harness 团队**公告指向两个新入口。研究走**后训练（数据/算法）研究员**，负责模型及 Agent 评测、数据和强化学习。研发走 **Agent 平台开发工程师**，明确包含 Harness 全职方向 | [O] 12-19 核对，官方把北京和杭州都列为工作地。社招入口，2027 年应届及秋季到岗需确认。[旧公告及改投说明](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/8d40c764-d2b2-49b1-826c-e3f2adb75c01) · [后训练研究](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/5d75f4cd-f626-4f73-80c1-e53b2073de76) · [平台开发](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/2eb2e75d-29f3-47b5-bb10-39f12547d398) |
+| DeepSeek / 深度求索 | 多模态理解（数据、算法、具身）研究员 | [O] 12-19 官方列表列为北京、杭州，2027 年应届及到岗需确认。[岗位直链](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/7dcd6fde-84f1-4deb-890c-f1f275df0efc) · [官方招聘](https://talent.deepseek.com/) |
 | BAAI / 北京智源人工智能研究院 | 智星计划: 模型&智能体评测研究, AI安全研究, 世界模型研究, AI for Science研究; one posting is 研究员(世界模型-评测) | [R] Applications ran 28 July to 26 September 2026. Asks for AI papers at top venues. Recheck in spring. [Portal](https://app.mokahr.com/campus-recruitment/baai/42174#/jobs) |
 | Tencent 青云 / 腾讯青云计划 | Topics that list Beijing: 混元-私人助理类智能体的Harness建设与自进化引擎研究, GUIAgent Bench及数据构建方式研究, ARC Lab-世界模型研究 | [O] Listed. Details are in the [Shenzhen table](#shenzhen-深圳). [Portal](https://join.qq.com) |
-| Xiaomi / 小米 | 2027 global campus drive and a top-talent track (MiMo large model, AI Agents) | [R] Window reported as 10 August to 31 December 2026. [Portal](https://xiaomi.jobs.f.mioffice.cn/campus/) |
+| **Xiaomi / 小米** | **大模型推理增强研究员**做科学 benchmark、训练数据和多模态推理。**大模型智能体算法工程师**做记忆、搜索和自演进，明确要求相关项目及一作顶会论文 | [O] 12-19 核对，两条均为北京 2027 届正式校招。12 月 31 日为此前转载的整体校招时间，职位详情未单列截止日。[推理增强](https://xiaomi.jobs.f.mioffice.cn/campus/position/7668582520224844038/detail) · [智能体算法](https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923797172586795/detail) |
+| JD Explore Academy / 京东探索研究院 | 具身基础模型研究员做 VLA、世界动作模型和长任务规划。语音及全模态交互大模型算法研究员侧重音视频与实时交互 | [O] 12-19 核对，均列北京、上海及校招渠道。院方公开投递邮箱，2027 年秋季到岗需确认。[具身基础模型](https://research.joyai.com/career/embodied-foundation-models-researcher) · [全模态交互](https://research.joyai.com/career/speech-multimodal-interaction-llm-researcher) |
+| Moonshot AI / 月之暗面 | Kimi 主站 Agent 研发工程师，做状态管理、工作流编排、失败恢复和可观测性 | [O] 12-19 核对，北京全职，列于社招系统。2027 年应届及秋季到岗需确认。[主站 Agent 研发](https://app.mokahr.com/apply/moonshot/148506#/job/ba3ddca0-bf19-4a4f-910b-c4c548b0f450) · [校园招聘入口](https://careers.kimi.com/campus) |
 | BIGAI / 北京通用人工智能研究院 | 2027 global campus drive; role list not readable | [O] Notice on the homepage. [Careers](https://www.bigai.ai/career/) |
 | Zhongguancun Institute of AI / 中关村人工智能研究院 | Z-Star 校招计划 for PhDs in AI or a related interdisciplinary field; Applied AI Engineer | [O] Program level, undated. [Recruitment](https://www.zgci.ac.cn/recruitment) |
 | Microsoft Research Asia / 微软亚洲研究院 | Researcher (posted 1 September 2026), Senior Researcher in Physical AI and Robotics (26 October), Senior or Principal Researcher tagged computer vision (31 August). Beijing or Shanghai | [O] Listing read; job pages did not render. No class-year rule. The 2027 campus Researcher call was not found. [Opportunities](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/opportunities/) |
@@ -180,7 +189,7 @@ A degree dated August 2027 falls inside the first three window types. It falls o
 | AMap (Alibaba) / 高德地图 | 2027 campus drive with 阿里星 and π天才计划: 世界模型, 多模态, AI Agent, 具身智能. Spatial intelligence for maps and navigation | [R] Opened 5 August 2026, no deadline stated. Beijing headquarters and Hangzhou. [Portal](https://talent.amap.com/campus/home) · [Repost](https://campus.niuqizp.com/job-vYm5zMaMn.html) |
 | Siwei Shijing (China Siwei) / 四维世景 | 算法工程师, 数据工程师. Commercial satellite remote-sensing data and applications | [R] Reposted 6 September 2026. Remote sensing, GIS, and surveying are named majors. State-owned aerospace group. [Repost](https://campus.niuqizp.com/job-v8r5aMN5Z.html) |
 
-Recheck in spring: Horizon Robotics (closed 30 October), DiDi 未来精英 (closed in May), Li Auto 理想+ (degrees January 2026 to August 2027), JD TGT, Pony.ai, Zhipu, Moonshot ([careers.kimi.com](https://careers.kimi.com/)), and Galbot.
+Recheck in spring: Horizon Robotics (closed 30 October), DiDi 未来精英 (closed in May), Li Auto 理想+ (degrees January 2026 to August 2027), Pony.ai, Zhipu, and Galbot.
 
 ### Shanghai 上海
 
