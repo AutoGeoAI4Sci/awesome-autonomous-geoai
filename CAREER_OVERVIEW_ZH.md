@@ -34,13 +34,17 @@
 | AI 博后 | 北大计算机学院杨仝组 | 视觉语言模型、世界模型、多智能体、训推 | 招 2–3 人，招满即止。涉及相关专业、一作论文和分布式训练要求。[官方公告](https://postdocs.pku.edu.cn/zpxx/af7c4c5ece7a4af4ada427f05f3a101a.htm) |
 | AI 博后 | 北大计算机学院王腾蛟组 AI+X | 接受具备 AI 研究能力的跨学科背景 | **2026-12-31 截止**。培养挂靠北大计算机学院，青岛研究院提供配套薪酬，常驻地点需确认。[官方公告](https://postdocs.pku.edu.cn/zpxx/48a6cffb9c2e4441a58cf75ccfa78efb.htm) |
 | AI 工业 | **百度 AIDU 智能体算法研究员、Agent Harness 研发** | 可审计的智能体评测、执行约束、案例回放 | [研究员 J102506](https://talent.baidu.com/jobs/detail/GRADUATE/cbdc8a04-785e-483e-9037-43c2b7fa873e) · [研发 J100815](https://talent.baidu.com/jobs/detail/GRADUATE/8683fc23-9bff-4d25-84b2-f5ddce782c5a) |
-| AI 工业 | **DeepSeek Agent Harness 团队** | Harness、多模态理解 | 滚动 |
-| AI 工业 | 字节 Seed、美团北斗、快手快Star、MSRA、小米 | 多模态、智能体与评测；小米 **2026-12-31 截止** | 在招 |
+| AI 工业 | **美团 LongCat 基座评测** | Agent 长任务评测、真实日志故障归因、多模态交互评测 | 应届，北京或上海。[Agent 能力评测](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4531810116&highlightType=campus) · [多模态交互评测](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4530490380&highlightType=campus) |
+| AI 工业 | **字节 Seed 多模态交互** | 实时视觉理解、空间推理、长多轮工具调用 | 北京正式校招。[职位 A109324](https://jobs.bytedance.com/campus/position/7685665306794969397/detail?spread=CYTY853) |
+| AI 工业 | **小米大模型推理与智能体** | 科学推理评测、多模态数据、记忆和搜索 | 北京 2027 届正式校招。[推理增强](https://xiaomi.jobs.f.mioffice.cn/campus/position/7668582520224844038/detail) · [智能体算法](https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923797172586795/detail) |
+| AI 工业 | **DeepSeek Harness** | 后训练研究、Agent 平台开发 | 原岗位分成两个投递入口，均列北京、杭州。应届资格需确认。[后训练研究](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/5d75f4cd-f626-4f73-80c1-e53b2073de76) · [平台开发](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/2eb2e75d-29f3-47b5-bb10-39f12547d398) |
 | Geo 博后 | **北大遥感所 张帆组** | 街景–遥感融合、卫星到街景生成、智能体地理定位 | 项目博后或博雅，发邮件 |
 | Geo 博后 | 清华电子系 李勇 FIB Lab | 城市大模型智能体、跨视角城市多模态 | 常年，不低于 50 万 / 年 |
 | Geo 博后 | 北大城环 王哲成组 | 地理大数据多模态基础模型 | 在招，发邮件 |
 | Geo 博后 | 中科院地理所、中科院计算所"时空智能"特别研究助理、智源图科学实验室 | 洪旱灾害与地理知识发现；时空智能；时空基础模型 | 滚动 |
 | Geo 工业 | 高德地图（总部）、超图软件 | 空间智能与世界模型；调 GIS 操作、写空间 SQL 的智能体 | 在招 |
+
+更多直链和招聘要求见 [北京工业岗全表](INDUSTRY_OPPORTUNITIES.md#beijing-北京)，包括 LongCat 基础模型、百度多模态、京东探索研究院和月之暗面。
 
 ### 上海
 
@@ -175,9 +179,9 @@
 | 阿里 阿里星 / 高德 π天才计划 | 世界模型、多模态、AI Agent，高德做空间智能 | 在招 |
 | 美团北斗、蚂蚁 Plan A、快手快Star | 多模态智能体与评测；AI 研究与安全；视频生成 | 常年 / 在招 |
 | 华为天才少年、京东 TGT | 智能成像、世界模型 | 滚动，需核对 |
-| 小米 MiMo 顶尖人才 | 大模型、AI Agent | **2026-12-31 截止** |
+| 小米 2027 届校招与 MiMo 顶尖应届 | 大模型推理、AI Agent、训练与推理框架 | 12 月 31 日为转载所列校招时间，岗位页未单列截止日 |
 | 阶跃星辰 StepStar、拼多多云弧、MiniMax | 大模型、多模态、智能体 | 2027-07-01 / 2027-04-30 / 常年 |
-| DeepSeek、上海 AI 实验室、MSRA、IDEA、智源智星 | 研究院路线；DeepSeek 有 Harness 团队（北京） | 滚动；智源春季再看 |
+| DeepSeek、上海 AI 实验室、MSRA、IDEA、智源智星 | 研究院路线。DeepSeek 的 Harness 研究和研发入口均列北京、杭州 | DeepSeek 走社招入口，应届资格需确认。智源春季再看 |
 
 城市分表：[北京](INDUSTRY_OPPORTUNITIES.md#beijing-北京) · [上海](INDUSTRY_OPPORTUNITIES.md#shanghai-上海) · [广州](INDUSTRY_OPPORTUNITIES.md#guangzhou-广州) · [深圳](INDUSTRY_OPPORTUNITIES.md#shenzhen-深圳) · [杭州](INDUSTRY_OPPORTUNITIES.md#hangzhou-杭州)
 
@@ -203,7 +207,7 @@
 | 现在 | Cornell 飓风风险博后（随到随审）；NUS Schmidt AI in Science 校内截止在 12 月初；Amazon 博后、RIKEN AIP（滚动） | Geo / AI 博后 |
 | 2026-12-11 | 约翰霍普金斯 DSAI（第三方报道，待核实） | AI 博后 |
 | 2026-12-30 | 港大 iEarth | Geo 博后 |
-| 2026-12-31 | 港中大（深圳）GeoAI；北大 AI+X；港大 Junshi Xu 组；港中大（深圳）林天麟机器人博后；小米 2027 届 | Geo / AI 博后，AI 岗位 |
+| 2026-12-31 | 港中大（深圳）GeoAI；北大 AI+X；港大 Junshi Xu 组；港中大（深圳）林天麟机器人博后；小米 2027 届（转载日期） | Geo / AI 博后，AI 岗位 |
 | 2027-01-04 | Stanford SAIL 博后开始审（推荐信 01-10） | AI 博后 |
 | 2027-01 | 北大博雅；多伦多 DSI（01-22）；港大 Jun Ma 组（01-31） | 资助，AI / Geo 博后 |
 | 2027-02 | 博新计划；上海纽约大学（02-12）；春招开始（字节 2 月初，美团、蚂蚁 3 月初） | 资助，AI 岗位 |
