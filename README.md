@@ -765,6 +765,13 @@ The postdoc list now lives in its own file: **[POSTDOC_OPPORTUNITIES.md](POSTDOC
 
   *Keywords:* AI Community, NLP, Large Language Models, Agentic AI, Research Talks, Non-Profit
 
+- **MMIFusion (多模态信息融合)**  
+  https://mmifusion.github.io/  
+
+  A Chinese-language open academic community on multimodal information fusion, run by members of interest groups at several schools. The site indexes 300+ paper explainers on image fusion, 3D perception, and image registration; a catalog of 100+ datasets, mostly infrared-visible with a small remote sensing and spectral section; and a browser tool that computes image fusion metrics. It is a useful entry point for GeoAI readers who combine optical, thermal, and other sensor imagery.
+
+  *Keywords:* Multimodal Fusion, Image Fusion, Infrared-Visible, Image Registration, Datasets, Evaluation Metrics, Chinese-Language Community
+
 - **Google.org Impact Challenge: AI for Science**  
   https://google.org/impact-challenges/ai-science/  
 
