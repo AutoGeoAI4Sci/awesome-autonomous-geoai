@@ -16,10 +16,10 @@ funding can change.*
 | # | Section | 内容 | Entries |
 |---|---|---|---|
 | 1A | [AI · US and International](#1a-ai--united-states-and-international--美国及海外) | AI 博后：美国及海外的计算机、机器学习、数据科学项目 | 28 |
-| 1B | [AI · China and Hong Kong](#1b-ai--mainland-china-and-hong-kong--中国大陆与香港) | AI 博后：中国大陆与香港 | 49 |
+| 1B | [AI · China and Hong Kong](#1b-ai--mainland-china-and-hong-kong--中国大陆与香港) | AI 博后：中国大陆与香港 | 59 |
 | | ↳ [AI Platforms, Vision, and Foundation Models](#ai-platforms-vision-and-foundation-models--ai-平台视觉与基础模型) | AI 平台、视觉与基础模型 | 10 |
 | | ↳ [Agents, Trustworthy AI, and AI + X](#agents-trustworthy-ai-and-ai--x--智能体可信-ai-与-ai--x) | 智能体、可信 AI 与 AI + X | 10 |
-| | ↳ [CS, AI, and Computer Vision Postdocs in Six Cities](#cs-ai-and-computer-vision-postdocs-in-six-cities) | 六城 CS、AI 与计算机视觉博士后 | 29 |
+| | ↳ [CS, AI, and Computer Vision Postdocs in Six Cities](#cs-ai-and-computer-vision-postdocs-in-six-cities) | 六城 CS、AI 与计算机视觉博士后 | 39 |
 | 2A | [China and Hong Kong Schemes](#2a-china-and-hong-kong-schemes--中国与香港资助计划) | 资助计划：JRFS、水木、博雅、博新、上海纽约等 | 7 |
 | 2B | [Open-Discipline Fellowships](#2b-open-discipline-fellowships--不限学科的海外奖学金) | 不限学科的海外博后奖学金 | 7 |
 | 3A | [Geo · US and International](#3a-geo--united-states-and-international--美国及海外) | Geo 博后：美国及海外的 GIScience、遥感、地球系统 | 15 |
@@ -53,7 +53,7 @@ funding can change.*
 
 Closed this cycle / 本轮已截止: Columbia DSI (1 December 2026), Singapore NRF Fellowship (30 October 2026), RGC JRFS university nomination (30 October 2026).
 
-*Last updated 8 December 2026.*
+*Last updated 25 December 2026.*
 
 ## 1. AI Postdocs / AI 博后
 
@@ -167,7 +167,7 @@ potential.*
   https://www.ifegg.com/html/13217.html
 - **The Chinese University of Hong Kong — Xiangyu Yue (IE / MMLab)** *(postdoc opportunities stated on homepage; checked 19 December 2026)* — Multimodal AI, agentic AI, embodied AI, and AI + X. The 2027 funded places on the same page are PhD places. Ask about postdoc funding and start dates by email<br>中文：香港中文大学岳翔宇（信息工程系 / MMLab）：多模态、智能体与具身 AI。主页列有博后机会。2027 年全额资助对应博士生，博后经费和入职时间需邮件确认<br>
   https://xyue.io
-- **Tsinghua University College of AI — Jia Li Group** *(recruiting postdoctoral researchers per homepage; page updated 11 November 2026)* — Trustworthy and safe AI agents and domain agents for scientific research; a new group, and a close match for work on agent accountability, evaluation, and harnesses<br>中文：清华大学人工智能学院李佳课题组：可信与安全的智能体，以及面向科研的领域智能体；新建课题组，主页写明招收博士后，与智能体问责、评测和 harness 方向契合<br>
+- **Tsinghua University College of AI — Jia Li Group** *(recruiting postdoctoral researchers per homepage; page updated 24 December 2026)* — Trustworthy and safe AI agents and domain agents for scientific research; a new group, and a close match for work on agent accountability, evaluation, and harnesses<br>中文：清华大学人工智能学院李佳课题组：可信与安全的智能体，以及面向科研的领域智能体；新建课题组，主页写明招收博士后，与智能体问责、评测和 harness 方向契合<br>
   https://lj2lijia.github.io/ · https://collegeai.tsinghua.edu.cn/rydw/qzpi/lijia.htm
 - **Tsinghua University College of AI — Yiming Li Group** *(looking for postdocs per homepage; undated, checked 26 November 2026)* — Spatial intelligence, digital twins, and city-scale view extrapolation and visual localization; adjacent to street-view and satellite cross-view generation<br>中文：清华大学人工智能学院李一鸣课题组：空间智能、数字孪生、城市尺度的视角外推合成和视觉定位；与街景和卫星跨视角生成相邻，主页写明招博士后<br>
   https://yimingli-page.github.io/ · https://collegeai.tsinghua.edu.cn/rydw/qzpi/liyiming.htm
@@ -186,7 +186,7 @@ potential.*
 
 *北京、上海、广州、深圳、杭州和香港的名校博士后。研究方向以通用计算机视觉、视觉语言模型、生成式 AI、机器学习和具身智能为主。*
 
-The shortlist covers Peking University, Tsinghua University, Fudan University, Shanghai Jiao Tong University, Zhejiang University, HKU, HKUST, and CUHK, with the employing institutions in Guangzhou and Shenzhen named separately. Sources first checked **20 November 2026**. Selected Beijing and Hong Kong entries were updated **19 December 2026**. A dated posting gives the advertised terms. For lab and rolling calls, contact the supervisor to check funded vacancies and the start date.
+The shortlist covers Peking University, Tsinghua University, Fudan University, Shanghai Jiao Tong University, Zhejiang University, HKU, HKUST, and CUHK, with the employing institutions in Guangzhou and Shenzhen named separately. Sources first checked **20 November 2026**. Selected Beijing and Hong Kong entries were updated **19 December 2026**. Ten Peking University and Tsinghua University entries were added **25 December 2026**. A dated posting gives the advertised terms. For lab and rolling calls, contact the supervisor to check funded vacancies and the start date.
 
 名单按工作地点排列。注明具体日期的是公告所列时间。课题组招募和长期招聘请先确认有经费的名额、博士专业资格和入职时间。港科大（广州）与港中大（深圳）的岗位由相应学校发布。
 
@@ -197,12 +197,19 @@ The shortlist covers Peking University, Tsinghua University, Fudan University, S
 | Host / 合作单位 | Research / 研究方向 | Recruitment / 招聘信息 |
 | --- | --- | --- |
 | Peking University CS · Hao Tang / 北大计算机学院唐浩 | Generative AI, world models, and embodied intelligence / 生成式 AI、世界模型、具身智能 | The PI invites postdoc applicants to email a research idea, CV, and transcript. Ask about autumn 2027. [PI recruitment](https://ha0tang.github.io/) |
-| Peking University Wangxuan Institute · Yuxin Peng, MIPL / 北大王选所彭宇新 | Multimodal foundation models, image and video understanding, and cross-media analysis / 多模态大模型、图像和视频理解、跨媒体分析 | Current PhD students may send materials early. A PhD is required by appointment. Ask about 2027 vacancies. [Lab recruitment](https://mipl.pku.edu.cn/recruit/recruit.php?id=postdoctor) |
+| Peking University Wangxuan Institute · Yuxin Peng, MIPL / 北大王选所彭宇新 | Multimodal foundation models, image and video understanding, and cross-media analysis / 多模态大模型、图像和视频理解、跨媒体分析 | Current PhD students may send materials early. A PhD is required by appointment. The page lists both Boya and regular postdoc terms. Ask about 2027 vacancies. [Lab recruitment](https://mipl.pku.edu.cn/recruit/recruit.php?id=postdoctor) |
 | Peking University Wangxuan Institute · Wei Hu / 北大王选计算机研究所胡玮 | 3D vision, multimodal scene understanding, and 3D generation / 三维视觉、多模态场景理解与三维生成 | The PI invites postdocs to send a CV. [PI recruitment](https://www.wict.pku.edu.cn/huwei/) |
 | Tsinghua EE · Guijin Wang, Visual Computing Lab / 清华电子系王贵锦 | Multimodal object recognition and low-level image reconstruction / 多模态目标识别、低层图像重建 | The lab lists two research tracks. Check degree and project requirements. [Lab recruitment](https://image.ee.tsinghua.edu.cn/#join) |
 | Peking University CS · Tong Yang / 北大计算机学院杨仝 | VLMs, world models, multi-agent models, and efficient training and inference / 视觉语言模型、世界模型、多智能体、高效训推 | 2–3 posts, until filled. The call specifies a related PhD, a qualifying first-author paper, and distributed-training experience. [Official posting](https://postdocs.pku.edu.cn/zpxx/af7c4c5ece7a4af4ada427f05f3a101a.htm) |
 | Tsinghua CS · Minlie Huang, CoAI / 清华计算机系黄民烈 | Dialogue systems, language generation, question answering, and reasoning / 对话系统、语言生成、问答与推理 | The lab lists postdoc applications. Check its stated eligibility criteria. [Lab recruitment](https://hml.coai.cs.tsinghua.edu.cn/recruit) |
 | Tsinghua Institute for AI Industry Research · DISCOVER Lab / 清华智能产业研究院 DISCOVER 实验室 | Robot perception, planning, and simulation-to-real transfer / 机器人感知、规划与仿真到现实迁移 | Institute call includes postdocs. Ask which robotics projects have openings. [Institute posting](https://air.tsinghua.edu.cn/info/1029/2338.htm) |
+| Peking University Institute for AI · Haoxuan Li / 北大人工智能研究院李昊轩 | Trustworthy AI, causality, and logical consistency of LLMs / 可信 AI、因果推断、大模型逻辑一致性 | The homepage lists (Boya) postdocs among current openings and asks for strong coding ability. [PI recruitment](https://haoxuanli-pku.github.io) |
+| Peking University Intelligence Science · Yisen Wang / 北大智能学院王奕森 | Representation learning, LLM foundations, and AI safety / 表示学习、大模型基础、AI 安全 | The homepage states that postdocs are always recruited. [PI recruitment](https://yisenwang.github.io/) |
+| Peking University CS · Liangming Pan / 北大计算机学院潘亮铭 | Trustworthy LLMs and mechanistic interpretability / 可信大模型、机理可解释性 | The homepage states that the group is looking for postdocs. [PI recruitment](https://liangmingpan.bio/) |
+| Peking University Wangxuan Institute · Yadong Mu / 北大王选所穆亚东 | Multimodal learning, computer vision, and AI robotics / 多模态学习、计算机视觉、AI 机器人 | The homepage states that postdocs are always recruited. [PI recruitment](http://www.muyadong.com/) |
+| Tsinghua IIIS · Li Yi / 清华交叉信息研究院弋力 | 3D perception, spatial reasoning of VLMs, and humanoid robot learning / 三维感知、VLM 空间推理、人形机器人学习 | The homepage, updated July 2026, invites postdocs. [PI recruitment](https://ericyi.github.io/) |
+| Tsinghua IIIS · Hang Zhao, MARS Lab / 清华交叉信息研究院赵行 | Multimodal learning, robotics, and autonomous driving / 多模态学习、机器人、自动驾驶 | The homepage invites postdocs with a CS or EE background. [PI recruitment](https://hangzhaomit.github.io/) |
+| Tsinghua AIR · Hao Zhao / 清华智能产业研究院赵昊 | 3D scene understanding, reconstruction, and generation / 三维场景理解、重建与生成 | The homepage states that postdocs are actively sought. [PI recruitment](https://sites.google.com/view/fromandto) |
 
 For the next Boya round, [Yizhou Wang's PKU CVDA group](https://cfcs.pku.edu.cn/people/faculty/yizhouwang/) is a lead for computer vision and embodied perception. Ask about the next intake and check the [university's notices](https://postdocs.pku.edu.cn/tzgg/index.htm).
 
@@ -230,6 +237,9 @@ For the next Boya round, [Yizhou Wang's PKU CVDA group](https://cfcs.pku.edu.cn/
 | --- | --- | --- |
 | Peking University Shenzhen Graduate School · Jian Zhang, VILLA / 北大深圳研究生院张健 | Visual reconstruction, image and video generation, and AIGC provenance / 视觉重建、图像与视频生成、生成内容鉴伪 | The department lists a rolling two-year position. The PI also links to 2027 application information. [Official posting](https://www.ece.pku.edu.cn/jisuanjiboshihouzhaopinbiaoshijueneirongzhongjianyushengchengAIGCneironganquanfangxiangzhangjianketizu.pdf) · [PI recruitment](https://jianzhang.tech/cn/) |
 | Peking University Shenzhen Graduate School · Daquan Zhou / 北大深圳研究生院周大权 | Efficient multimodal large models for embodied intelligence / 面向具身智能的高效多模态大模型 | The school lists this track in its postdoc recruitment notice. Verify intake with the PI. [School posting](https://www.ece.pku.edu.cn/info/1008/2988.htm) |
+| Peking University Shenzhen Graduate School · Li Yuan / 北大深圳研究生院袁粒 | Multimodal learning, video generation, and AI for science / 多模态学习、视频生成、AI for Science | The homepage welcomes Boya postdoctoral fellows and invites people who build AI agents to send a project; no publication is needed to get in touch. [PI recruitment](https://yuanli2333.github.io/) |
+| Tsinghua SIGS · Xiaozhi Wang / 清华深圳国际研究生院王晓智 | Mechanistic interpretability, LLM safety, and data-centric methods / 机理可解释性、大模型安全、以数据为中心的方法 | The homepage states that the group continuously seeks postdocs. [PI recruitment](https://bakser.github.io/) |
+| Tsinghua SIGS · Yansong Tang, IVG@SZ / 清华深圳国际研究生院唐彦嵩 | Computer vision and pattern recognition / 计算机视觉、模式识别 | The linked call asks for at least two (co-)first-author CCF-A papers. [PI recruitment](https://andytang15.github.io/) |
 | CUHK (Shenzhen) · Junjie Hu / 港中大（深圳）胡俊杰 | Multisensor perception, robot navigation, and manipulation / 多传感器感知、机器人导航与操作 | The lab explicitly invites postdoc applicants. Confirm their start date separately with the PI. [Lab recruitment](https://earlab-cuhksz.github.io/) |
 | CUHK (Shenzhen) · Tin Lun Lam / 港中大（深圳）林天麟 | Multi-robot cooperative perception, SLAM, and mutual localization / 多机器人协同感知、SLAM 与相互定位 | Ref. PR2026/012/01, listed through **31 December 2026** and subject to filling. [Official posting](https://www.cuhk.edu.cn/zh-hans/recruitment/7966) |
 | CUHK (Shenzhen) · Haizhou Li, HLT Lab / 港中大（深圳）李海洲 | Speech agents and multimodal model compression, pretraining, and post-training / 语音智能体、多模态模型压缩、预训练与后训练 | Ref. PR2026/209/01, rolling applications under a three-year call. [Official posting](https://www.cuhk.edu.cn/zh-hans/recruitment/20378) |
