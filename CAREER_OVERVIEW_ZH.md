@@ -29,7 +29,7 @@
 | --- | --- | --- | --- |
 | AI 博后 | **清华人工智能学院李佳组** | 可信智能体、工具调用、多智能体协作、科研智能体 | 主页列有博后机会，发 CV。[导师主页](https://lj2lijia.github.io/) |
 | AI 博后 | **北大计算机学院唐浩组** ✉️ | 生成式 AI、世界模型、具身智能 | 主页列有博后机会，邮件附研究构想、CV 和成绩单。[导师主页](https://ha0tang.github.io/) |
-| AI 博后 | 北大王选所彭宇新组 ✉️ | 多模态大模型、图像和视频理解、跨媒体分析 | 接受在读博士先提交材料，受聘时须已获博士学位。[招聘页](https://mipl.pku.edu.cn/recruit/recruit.php?id=postdoctor) |
+| AI 博后 | 北大王选所彭宇新组 ✉️ 🔴 | 多模态大模型、图像和视频理解、跨媒体分析 | 接受在读博士先提交材料，受聘时须已获博士学位。[招聘页](https://mipl.pku.edu.cn/recruit/recruit.php?id=postdoctor) |
 | AI 博后 | 清华人工智能学院李一鸣组 ✉️ | 空间智能与视觉定位 | 主页列有博后机会。[导师主页](https://yimingli-page.github.io/) |
 | AI 博后 | 北大计算机学院杨仝组 | 视觉语言模型、世界模型、多智能体、训推 | 招 2–3 人，招满即止。涉及相关专业、一作论文和分布式训练要求。[官方公告](https://postdocs.pku.edu.cn/zpxx/af7c4c5ece7a4af4ada427f05f3a101a.htm) |
 | AI 博后 | 北大计算机学院王腾蛟组 AI+X | 接受具备 AI 研究能力的跨学科背景 | **2026-12-31 截止**。培养挂靠北大计算机学院，青岛研究院提供配套薪酬，常驻地点需确认。[官方公告](https://postdocs.pku.edu.cn/zpxx/48a6cffb9c2e4441a58cf75ccfa78efb.htm) |
