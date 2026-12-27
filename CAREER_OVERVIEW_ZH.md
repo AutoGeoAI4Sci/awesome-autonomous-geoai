@@ -81,7 +81,7 @@
 
 | 类型 | 单位 | 方向 | 时间 / 待遇 |
 | --- | --- | --- | --- |
-| AI 博后 | **北大深研院袁粒组** | 多模态学习、视频生成、AI for Science | 主页欢迎博雅博后；做 AI 智能体的可直接发项目，联系时不要求有论文。[导师主页](https://yuanli2333.github.io/) |
+| AI 博后 | **北大深研院袁粒组** ✉️ | 多模态学习、视频生成、AI for Science | 主页欢迎博雅博后；做 AI 智能体的可直接发项目，联系时不要求有论文。[导师主页](https://yuanli2333.github.io/) |
 | AI 工业 | **腾讯青云 混元智能体 Harness、GUI Agent 评测** | Harness 与自进化、评测轨迹追踪 | 在招，窗口到 2027-12 |
 | AI 工业 | **字节 豆包 / Seed Agent Harness、智能体评测与安全** | Harness、评测、智能体安全 | 在招 |
 | AI 工业 | **大疆 空间智能基础模型、世界模型**；美团无人机地图 | 大场景 3DGS / 4DGS；城市级航拍–卫星重建 | 在招，招满即止 |
@@ -109,7 +109,7 @@
 | 课题组 | 方向 | 招聘信息 |
 | --- | --- | --- |
 | **港科大徐丹** | 多模态表征、二维和三维场景理解 | 明确列出 **2027 春、秋季博后机会**，邮件附 CV。[导师主页](https://www.danxurgb.net/) |
-| **港大 Kai Han，Visual AI Lab** | 开放世界视觉、视觉基础模型、空间智能 | 主页列有博后机会，向导师确认秋季名额和经费。[实验室招聘页](https://visual-ai.github.io/) |
+| **港大 Kai Han，Visual AI Lab** ✉️ | 开放世界视觉、视觉基础模型、空间智能 | 主页列有博后机会，向导师确认秋季名额和经费。[实验室招聘页](https://visual-ai.github.io/) |
 | **港大 Xihui Liu** | 生成式与多模态 AI、具身智能、视频世界模型 | 导师主页明确欢迎博后邮件联系。[导师主页](https://xh-liu.github.io/) |
 | **港中文岳翔宇，信息工程系 / MMLab** ✉️ | 多模态推理、智能体、具身 AI | 主页列有博后机会。2027 年全额资助对应博士生，博后项目经费需确认。[导师主页](https://xyue.io/) · [MMLab 招聘页](https://mmlab.ie.cuhk.edu.hk/join_us.html) |
 | 港大 Situated Reality Lab | 多模态交互、空间智能与 XR | 滚动接受咨询。每年 **9 月 1 日至 11 月 1 日**到岗，至少提前八个月联系并提交申请表。[申请页](https://www.situated-reality.org/join-us/) |
